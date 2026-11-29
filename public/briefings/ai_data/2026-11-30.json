@@ -1,0 +1,102 @@
+{
+  "briefing": "ai_data",
+  "title": "AI·데이터 브리핑",
+  "date": "2026-11-30",
+  "dateLabel": "2026.11.30.(월)",
+  "window": {
+    "start": "2026-11-27T07:00+09:00",
+    "end": "2026-11-30T07:00+09:00",
+    "hours": 72
+  },
+  "generatedAt": "2026-11-30T07:17+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 2,
+    "prompt": 14910,
+    "completion": 10150,
+    "total": 25060
+  },
+  "stats": {
+    "raw": 289,
+    "official": 32,
+    "inWindow": 106,
+    "excludedByRule": 0,
+    "unique": 100,
+    "clusters": 85,
+    "failedQueries": 0,
+    "sources": {
+      "news": true,
+      "korea_kr": true,
+      "edu_news_alert": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C002",
+      "title": "개인정보위, 유출 긴급대응 및 점검지원 체계 가동",
+      "publisher": "개인정보보호위원회",
+      "org": "개인정보보호위원회",
+      "kind": "official",
+      "published": "2026-11-27T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791185",
+      "relatedCount": 3,
+      "headline": "AI 기반 해킹 급증에 따른 개인정보 유출 긴급 대응 체계 가동",
+      "stars": 3
+    },
+    {
+      "clusterId": "C032",
+      "title": "서울시교육청,울산·충북교육청과 AI 서·논술형 평가지원시스템(채움AI) 공동 운영 업무협약 체결",
+      "publisher": "서울특별시교육청",
+      "org": "서울특별시교육청",
+      "kind": "official",
+      "published": "2026-11-27T12:00+09:00",
+      "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192704&step1=3&step2=1",
+      "relatedCount": 1,
+      "headline": "전국 10개 시도교육청 AI 서논술형 평가지원시스템 공동 운영",
+      "stars": 3
+    },
+    {
+      "clusterId": "C006",
+      "title": "학교에서 시작된 인공지능(AI) 교육의 변화, 전국으로 확산한다",
+      "publisher": "교육부",
+      "org": "교육부",
+      "kind": "official",
+      "published": "2026-11-27T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791179",
+      "relatedCount": 2,
+      "headline": "전국 인공지능 중점학교 운영 성과 공유 및 우수사례 확산",
+      "stars": 2
+    },
+    {
+      "clusterId": "C033",
+      "title": "[중등교육과]경북교육청, 인공지능(AI)․스마트기기 활용 내신 부정행위 예방 총력",
+      "publisher": "경상북도교육청",
+      "org": "경상북도교육청",
+      "kind": "official",
+      "published": "2026-11-27T12:00+09:00",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1668234&bbsId=4744&mi=17643&searchCate=761",
+      "relatedCount": 1,
+      "headline": "AI 및 스마트기기 악용 내신 부정행위 예방 대책 강화",
+      "stars": 2
+    },
+    {
+      "clusterId": "C037",
+      "title": "대전시교육청, 충청권 교육감 정책협의회서'안전하고 신뢰할 수 있는 AI 교육환경' 조성 제안(교육정책과)",
+      "publisher": "대전광역시교육청",
+      "org": "대전광역시교육청",
+      "kind": "official",
+      "published": "2026-11-27T12:00+09:00",
+      "url": "https://www.dje.go.kr/boardCnts/view.do?boardSeq=3368017&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0",
+      "relatedCount": 1,
+      "headline": "AI 미래교육 보안 위협 대응을 위한 충청권 공동 협력 제안",
+      "stars": 2
+    }
+  ],
+  "text": "📚 AI·데이터 브리핑\n2026.11.30.(월)\n\n📌 오늘 한 줄\nAI 기반 보안 위협 대응과 시도교육청 간 AI 평가 및 교육 협력 체계 구축 본격화\n\n🏷 키워드\n#개인정보보호 #채움AI #AI중점학교 #부정행위예방 #정보보안\n\n📈 정책 흐름\nAI 기술의 급격한 확산에 따라 교육 현장의 AI 교육 및 평가 시스템 도입이 가속화되는 동시에 AI를 악용한 해킹과 부정행위 등 새로운 보안 위협이 급증하는 상황. 이에 따라 정부와 시도교육청은 초광역 협력체계를 구축하여 공동 시스템을 운영하고 긴급 보안 점검 및 예방 대책을 강화하는 등 안전하고 신뢰할 수 있는 AI 교육 환경 조성에 주력하는 흐름\n\n⭐⭐⭐ ① AI 기반 해킹 급증에 따른 개인정보 유출 긴급 대응 체계 가동\n(개인정보보호위원회, 11.27.)\n기사 핵심\n• 개인정보보호위원회가 AI 악용 해킹 및 개인정보 유출 사고 급증에 대응해 12월부터 3개월간 긴급 점검 및 대응 체계를 가동\n• 올해 1월부터 10월까지 개인정보 유출 신고는 1,019건으로 전년 전체 대비 2.3배 수준이며 공공 부문 유출의 주원인은 이메일 오발송 등 취급자 과실로 분석\n• 각 부처와 광역지자체는 부기관장 주도의 긴급점검팀을 구성해 소속 및 산하기관의 보안 조치 이행 여부를 집중 점검할 방침\n📌 왜 중요한가\n• AI 기술을 악용한 해킹의 자동화 및 고도화로 비전문가도 대규모 공격이 가능해짐에 따라 교육행정 시스템의 선제적 보안 점검과 취급자 교육이 시급한 상황\n• 공공 부문의 주요 유출 원인이 시스템 오류나 인적 과실인 만큼 데이터 취급 가이드라인 준수와 상시 모니터링 체계 마련 요구\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791185\n\n⭐⭐⭐ ② 전국 10개 시도교육청 AI 서논술형 평가지원시스템 공동 운영\n(서울특별시교육청, 11.27.)\n기사 핵심\n• 서울시교육청이 울산 및 충북교육청과 AI 서·논술형 평가지원시스템인 채움AI 공동 운영 업무협약을 체결\n• 이번 협약으로 서울, 전북, 전남광주 등을 포함한 전국 10개 시·도교육청이 참여하는 공동 협력체계를 구축\n• 참여 교육청들은 2027년부터 AI 채점 데이터 구축, 서·논술형 문항 공동 출제, 시스템 고도화 등의 협력 사업을 추진할 계획\n📌 왜 중요한가\n• 시도교육청 간 협력을 통해 AI 채점 데이터의 신뢰도를 높이고 시스템 개발 및 운영 예산을 절감하는 효과 기대\n• 공통의 평가 데이터 축적을 통해 AI 기반 맞춤형 학업성취도 평가의 객관성과 공정성을 확보하는 기반 마련\n🔗 https://enews.sen.go.kr/news/view.do?bbsSn=192704&step1=3&step2=1\n\n⭐⭐ ③ 전국 인공지능 중점학교 운영 성과 공유 및 우수사례 확산\n(교육부, 11.27.)\n기사 핵심\n• 교육부가 전국 1,141개 인공지능 중점학교의 운영 성과를 공유하고 우수사례를 시상하는 성과공유회를 개최\n• 정보 교과 수업 시수 확대, AI 기반 교과 융합교육, 공공데이터 활용 실생활 문제 해결 등 학교별 특화 교육과정 성과를 소개\n• 2027년 AI 중점학교의 주요 운영 방향을 안내하고 우수사례 포스터 전시를 통해 전국적인 확산을 도모\n📌 왜 중요한가\n• 학교 현장의 실질적인 AI 교육 모델과 데이터 활용 수업 사례를 발굴하여 체계적인 미래교육 체제 구축의 기초 자료로 활용\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791179\n\n⭐⭐ ④ AI 및 스마트기기 악용 내신 부정행위 예방 대책 강화\n(경상북도교육청, 11.27.)\n기사 핵심\n• 경북교육청이 AI와 스마트기기를 활용한 시험 부정행위를 막고 공정한 평가 환경을 만들기 위해 고등학교 대상 지원을 강화\n• 도내 182개 고등학교에 금속탐지기 구입 예산 1억 원을 지원하고 시험 전 전자기기 수거 및 별도 보관 수칙을 안내\n• 학교 관리자 대상 긴급 연수와 회의를 개최하고 현장지원단을 운영해 내신평가 관리의 공정성을 확보\n📌 왜 중요한가\n• 첨단 기기와 AI 기술의 개인화에 따른 새로운 형태의 부정행위 위협에 선제적으로 대응하여 공교육 평가의 신뢰도를 유지할 필요\n🔗 https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1668234&bbsId=4744&mi=17643&searchCate=761\n\n⭐⭐ ⑤ AI 미래교육 보안 위협 대응을 위한 충청권 공동 협력 제안\n(대전광역시교육청, 11.27.)\n기사 핵심\n• 대전시교육청이 충청권 교육감 정책협의회에서 정보보안과 교육데이터 보호를 위한 공동 협력 방안을 제시\n• 개별 교육청의 한계를 극복하기 위해 보안 경험과 사고 대응 절차를 공동 검토하는 실무 TF 운영을 제안\n• 외부 전문가 및 대학과 연계한 맞춤형 연수를 통해 보안 전문인력을 공동 양성하는 방안을 포함\n📌 왜 중요한가\n• AI 교육 도입에 따른 보안 위협에 개별 교육청 단위가 아닌 초광역 협력체계를 통해 전문성과 대응 역량을 효율적으로 강화하는 모델을 제시\n🔗 https://www.dje.go.kr/boardCnts/view.do?boardSeq=3368017&boardID=8&m=040201&s=dje&lev=0&searchType=null&statusYN=W&page=1&opType=N&prntBoardID=0&prntBoardSeq=0&prntLev=0\n\n💡 인사이트\n• AI 기반 해킹 및 개인정보 유출 사고 급증에 대응하여 교육청 및 산하기관의 개인정보 취급 실태를 자체 점검하고 이메일 오발송 등 인적 과실 예방을 위한 보안 교육 강화 필요\n• 전국 10개 교육청이 참여하는 채움AI 공동 운영 체계를 참고하여 교육행정 데이터 및 평가 데이터의 안전한 축적과 공동 활용을 위한 다기관 협력 모델 검토 필요\n• 스마트기기와 AI를 활용한 신종 부정행위 유형을 분석하고 도내 학교의 평가 공정성 확보를 위한 구체적인 관리 지침 및 인프라 지원 방안 마련 필요\n"
+}

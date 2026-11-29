@@ -1,0 +1,2040 @@
+{
+  "briefing": "edu_policy",
+  "collectedAt": "2026-11-30T07:05+09:00",
+  "window": {
+    "start": "2026-11-27T07:00+09:00",
+    "end": "2026-11-30T07:00+09:00",
+    "hours": 72
+  },
+  "stats": {
+    "raw": 289,
+    "official": 0,
+    "inWindow": 111,
+    "excludedByRule": 1,
+    "unique": 103,
+    "clusters": 87,
+    "failedQueries": 0,
+    "sources": {
+      "news": true
+    }
+  },
+  "clusters": [
+    {
+      "id": "C001",
+      "size": 5,
+      "official": false,
+      "publishers": [
+        "아시아투데이",
+        "위클리오늘",
+        "전국매일신문",
+        "파이낸셜뉴스"
+      ],
+      "articles": [
+        {
+          "title": "강원교육청, 고교학점제 성과 공유·교육과정 중앙 컨설팅 운영",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T15:47+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202611271446339171",
+          "direct": true,
+          "summary": "(평창=뉴스1) 한귀섭 기자 = 강원도교육청은 27~28일 평창 휘닉스호텔에서 '2026 고교학점제 성과 공유 및 교육과정 중앙 컨설팅'을 운영한다. 이번 행사는 고교학점제 전면 도입에 따른 교원 역량 강화와 학교별 교육과정 편제를 지원하기 위해 마련됐다."
+        },
+        {
+          "title": "[위클리오늘] 강원교육청, 고교학점제 미이수 예방 강화",
+          "publisher": "위클리오늘",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.weeklytoday.com/news/articleView.html?idxno=803826",
+          "direct": true,
+          "summary": "[강원 위클리오늘=박종국 기자] 강원특별자치도교육청이 고교학점제의 안정적인 정착과 학생들의 학점 미이수 예방을 위한 교육과정 컨설팅을 운영한다. 이와 함께 교육활동 침해 피해 교원과 심리적 소진을 호소하는 교원의 심리·정서 회복을 위한 집단상담 프로그램을 운영한다. ▌ 강원특별자치도교육청, 고교학점제 성과 공유 및 컨설팅 운영강원특별자치도교육청은 11월 2 ..."
+        },
+        {
+          "title": "강원교육청, 고교학점제 성과 공유·컨설팅 운영",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:34+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202611271534318890",
+          "direct": true,
+          "summary": "강원교육청, 고교학점제 성과 공유·컨설팅 운영 (평창=연합뉴스) 양지웅 기자 = 강원특별자치도교육청은 27∼28일 평창 휘닉스호텔에서 '2026 고교학점제 성과 공유 및 교육과정 중앙 컨설팅'을 운영한다."
+        },
+        {
+          "title": "강원교육청, 고교학점제 안착 총력…‘졸업 유예 제로’ 현장 컨설팅 가동",
+          "publisher": "아시아투데이",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T15:24+09:00",
+          "dateOnly": false,
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011020",
+          "direct": true,
+          "summary": "강원특별자치도교육청이 고교학점제 전면 시행에 발맞춰 학교 현장의 교육과정 운영 역량을 높이고, 학점 미이수에 따른 학생들의 졸업 유예를 원천 차단하기 위한 집중 지원에 나섰다.도교육청은 27일부터 28일까지 1박 2일간 평창 휘닉스호텔에서 도내 고등학교 교사와 고교학.."
+        },
+        {
+          "title": "강원교육청, 고교학점제 교육과정 운영 지원 강화",
+          "publisher": "전국매일신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T16:09+09:00",
+          "dateOnly": false,
+          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316844",
+          "direct": true,
+          "summary": "강원특별자치도교육청이 고교학점제 전면 도입에 따른 학교 교육과정 운영을 안정화하고 교원의 현장 대응 역량을 높이기 위한 지원에 나섰다.도교육청은 27일부터 28일까지 1박 2일간 평창 휘닉스호텔에서 ‘2026 고교학점제 성과 공유 및 교육과정 중앙 컨설팅’을 운영한다고 밝혔다. 이번 행사에는 도내 고등학교 교사와 고교학점제 종합지원단, 교육과정 현장지원단 ..."
+        }
+      ]
+    },
+    {
+      "id": "C002",
+      "size": 4,
+      "official": false,
+      "publishers": [
+        "경남일보",
+        "뉴스프리존",
+        "전국매일신문",
+        "쿠키뉴스 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "경남교육청, 학점 기반 교육과정 설계·운영 역량 강화 연수 개최",
+          "publisher": "경남일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T22:03+09:00",
+          "dateOnly": false,
+          "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=650451",
+          "direct": true,
+          "summary": "경상남도교육청 (교육감 권순기)은 27일 동부권을 시작으로 30일 서부권까지 도내 155개 일반고등학교 교감과 업무 담당자 460여 명을 대상으로 ‘2026년 2학기 학점 기반 교육과정 설계·운영을 위한 고등학교 교감 및 업무 담당자 연수’를 개최한다."
+        },
+        {
+          "title": "경남교육청, 학교 현장 맞춤형 지원 강화…내년도 정책 방향 모색",
+          "publisher": "뉴스프리존",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T11:29+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721878",
+          "direct": true,
+          "summary": "경상남도교육청이 학교 현장의 목소리를 반영한 맞춤형 지원체계를 강화하고 교원들이 교육활동에 전념할 수 있는 교육환경 조성에 나선다.경남교육청은 지난 27일부터 28일까지 이틀간 거제에서 경남혁신지원단과 학교통합지원센터 관계자 등 100여 명이 참석한 가운데 '2026년 현장 맞춤형 정 ..."
+        },
+        {
+          "title": "경남교육청, 현장 맞춤형 정책 지원 역량 강화 연수 개최",
+          "publisher": "전국매일신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T18:18+09:00",
+          "dateOnly": false,
+          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316948",
+          "direct": true,
+          "summary": "경남도교육청이 학교 현장의 다양한 요구를 교육정책에 반영하고 교원이 교육활동에 집중할 수 있는 환경을 조성하기 위해 현장 지원 역량 강화에 나섰다.경남교육청은 지난 27일부터 28일까지 이틀간 거제에서 경남혁신지원단과 학교통합지원센터 관계자 등 100여 명이 참여한 가운데 ‘2026년 현장 맞춤형 정책 지원 역량 강화 연수’를 진행했다.이번 연수는 학교 현 ..."
+        },
+        {
+          "title": "공주교대, 겨울방학 늘봄학교 강사 역량 강화 연수 개최",
+          "publisher": "쿠키뉴스 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T02:59+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/news/%EA%B3%B5%EC%A3%BC%EA%B5%90%EB%8C%80-%EA%B2%A8%EC%9A%B8%EB%B0%A9%ED%95%99-%EB%8A%98%EB%B4%84%ED%95%99%EA%B5%90-%EA%B0%95%EC%82%AC-%EC%97%AD%EB%9F%89-%EA%B0%95%ED%99%94-%EC%97%B0%EC%88%98-%EA%B0%9C%EC%B5%9C/ar-AA2is5Qv",
+          "direct": false,
+          "summary": "공주교육대학교는 28일 겨울방학 늘봄학교 프로그램의 내실 있는 운영을 위해 교내 청목관 정화홀과 강의실에서 ‘2026년 겨울방학 프로그램 강사 연수’를 개최했다고 밝혔다. 이번 연수는 충청남도 지역성장 인재양성체계(앵커) 늘봄학교 고도화 3권역 사업의 하나로, 겨울방학 프로그램 운영에 참여하는 강사들의 교수·학습 역량을 높이고 교육 프로그램 운영의 전문성을 ..."
+        }
+      ]
+    },
+    {
+      "id": "C003",
+      "size": 3,
+      "official": false,
+      "publishers": [
+        "메트로신문",
+        "에듀프레스",
+        "이투데이"
+      ],
+      "articles": [
+        {
+          "title": "APEC 11개국 교육당국, 서울서 AI 시대 교육정책 논의",
+          "publisher": "이투데이",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T10:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.etoday.co.kr/news/view/2654230",
+          "direct": true,
+          "summary": "한국과 일본, 호주 등 아시아태평양경제협력체(APEC) 11개국 교육당국이 서울에 모여 AI 확산에 따른 교육정책 방향을 논의한다. 각국의 학교 현장 사례를 공유하고 교사의 AI 활용 역량을 높이는 방안도 모색한다. 교육부는 30일부터 다음 달 2일까지 서울 마포구 호텔 나루에서 ‘2026년 APEC 교육 리더스 프로그램’을 개최한다고 29일 밝혔다. 교육 ..."
+        },
+        {
+          "title": "APEC 11개국 교육 정책가들, 서울서 AI 시대 미래교육 논의",
+          "publisher": "에듀프레스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T13:01+09:00",
+          "dateOnly": false,
+          "url": "https://www.edupress.kr/news/articleView.html?idxno=30690",
+          "direct": true,
+          "summary": "에듀프레스 장재훈 기자 = 아시아태평양경제협력체(APEC) 회원국의 교육 분야 고위 정책가들이 서울에 모여 인공지능(AI) 시대 미래교육의 방향을 논의한다. 교육부는 30일부터 12월 2일까지 서울 호텔나루에서 ‘2026 APEC 교육 리더스 프로그램’을 개최한다고 29일 밝혔다. 이번 프로그램은 APEC 회원국 교육부 실·국장 등 고위 정책가들을 초청해 ..."
+        },
+        {
+          "title": "교육부, 'APEC 교육 리더스 프로그램' 개최…11개국 서울 집결",
+          "publisher": "메트로신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T15:08+09:00",
+          "dateOnly": false,
+          "url": "https://www.metroseoul.co.kr/article/20261129500161",
+          "direct": true,
+          "summary": "인공지능(AI)이 교육 현장에 빠르게 확산하는 가운데 아시아태평양경제협력체(APEC) 회원국 교육 정책가들이 서울에 모여 교육체제 변화 방향을 논의한다. 교육부는 30일부터 다음 달 2일까지 서울 마포구 호텔나루에서 '2026 APEC 교육 리더스 프로그램'을 개최한다 ..."
+        }
+      ]
+    },
+    {
+      "id": "C004",
+      "size": 3,
+      "official": false,
+      "publishers": [
+        "글로벌뉴스통신GNA",
+        "전국매일신문",
+        "청주일보"
+      ],
+      "articles": [
+        {
+          "title": "도성훈 인천시교육감, 제110회 대한민국교육감협의회 총회 개최… 주요 교육 현안 논의",
+          "publisher": "전국매일신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T15:58+09:00",
+          "dateOnly": false,
+          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316603",
+          "direct": true,
+          "summary": "도성훈 인천시교육감은 지난 26일 IFEZ 송도국제도시 송도센트럴파크 호텔에서 전국 16개 시·도교육감 등이 참석한 가운데, 제110회 대한민국교육감협의회 총회를 개최하고 주요 교육 현안을 논의했다.이번 총회는 지방교육재정 개편과 인공지능(AI) 시대 교육의 공정성 확보 등 교육 현안이 대두되는 가운데 열렸으며, 교육감들은 공동 대응 방안과 미래 교육의 방 ..."
+        },
+        {
+          "title": "충북도교육청, 대한민국교육감협의회 총회서 교육 현안 해결 방안 제시",
+          "publisher": "청주일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T19:43+09:00",
+          "dateOnly": false,
+          "url": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188079",
+          "direct": true,
+          "summary": "【청주일보】 유미숙 기자 = 충북도교육청(교육감 윤건영)은 26일 인천 송도센트럴파크호텔에서 열린 에서 서‧논술형 평가 확대에 따른 평가전문교사제 도입 정책연구 결과를 발표하고, 정서‧행동 위기학생 지원을 위한 법령 개정 안건을 제안했다. ◆ 평가전문교사제 도입 방안 발표교육청은 서‧논술형 평가 확대 등 학생평가 환경 변화에 대응하고, 교원의 평가 전문성과 ..."
+        },
+        {
+          "title": "대한민국교육감협의회, 제110회 총회 개최",
+          "publisher": "글로벌뉴스통신GNA",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T21:36+09:00",
+          "dateOnly": false,
+          "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=507679",
+          "direct": true,
+          "summary": "[서울=글로벌뉴스통신] 대한민국교육감협의회 (회장 정근식 서울특별시교육감, 이하 협의회)는 11월 26일 (목) 인천광역시 연수구 송도센트럴파크호텔에서 제110회 총회를 개최했다. 이번 총회에는 전국 시·도교육감과 교육청 및 협의회 사무처 관계자 등 약 200명이 참석해 지방교육재정교부금 개편 대응 방향과 교육 현장의 안정 및 미래교육을 위한 주요 안건을 ..."
+        }
+      ]
+    },
+    {
+      "id": "C005",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "노컷뉴스",
+        "대전일보 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "전국교육장협의회, 지방교육재정 안정적 확보 촉구",
+          "publisher": "노컷뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T22:32+09:00",
+          "dateOnly": false,
+          "url": "https://www.nocutnews.co.kr/news/6613925",
+          "direct": true,
+          "summary": "전남광주통합특별시강진교육지원청을 비롯한 전국 교육지원청 교육장들로 구성된 전국교육장협의회는 27일 지방교육재정의 안정적 확보를 촉구하는 입장문'을 발표하고, 아이들의 배움과 성장을 위한 안정적인 교육재정 확보를 정부."
+        },
+        {
+          "title": "전국 교육장도 한목소리…\"지방교육재정 안정적 확보 촉구\"",
+          "publisher": "대전일보 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T16:50+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EC%A0%84%EA%B5%AD-%EA%B5%90%EC%9C%A1%EC%9E%A5%EB%8F%84-%ED%95%9C%EB%AA%A9%EC%86%8C%EB%A6%AC-%EC%A7%80%EB%B0%A9%EA%B5%90%EC%9C%A1%EC%9E%AC%EC%A0%95-%EC%95%88%EC%A0%95%EC%A0%81-%ED%99%95%EB%B3%B4-%EC%B4%89%EA%B5%AC/ar-AA2ist6S",
+          "direct": false,
+          "summary": "전국 교육장들이 안정적인 학교 운영과 지역 간 교육격차 해소를 위해 지방교육재정교부금의 내국세 연동률 유지를 촉구하고 나섰다.29일 전국 176개 교육지원청 교육장으로 구성된 전국교육장협의회는 성명을 내고 \"지난 55년간 유지돼 온 지방교육재정교부금 내국세 연동제가 모든 학생의 교육 기회를 보장하고, 안정적인 학교 운영과 지역 간 교육격차 해소에 기여해 왔 ..."
+        }
+      ]
+    },
+    {
+      "id": "C006",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "뉴스워커",
+        "스포츠서울"
+      ],
+      "articles": [
+        {
+          "title": "전남광주특별시교육청, 영암서 유보통합 현장 사례 공유",
+          "publisher": "스포츠서울",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T11:50+09:00",
+          "dateOnly": false,
+          "url": "https://www.sportsseoul.com/news/read/1652716",
+          "direct": true,
+          "summary": "[스포츠서울│조광태기자] 전남광주특별시교육청(교육감 김대중)이 유아교육과 보육의 연계·협력을 강화하고 현장 중심의 유보통합 기반 확산에 나섰다. 전남광주특별시교육청은 27일 영암에서 어린이집과 유치원, 초등학교 관계자 등 200여 명이 참석한 가운데 ‘유보통합 시범사업 사례나눔의 날 ..."
+        },
+        {
+          "title": "전남광주교육청, 영암서 '유보통합 시범사업 사례나눔'... 현장 기반 확산",
+          "publisher": "뉴스워커",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T17:21+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=516581",
+          "direct": true,
+          "summary": "전남광주통합특별시교육청(교육감 김대중)이 27일 영암에서 '유보통합 시범사업 사례나눔의 날'을 성황리에 열고 현장 중심의 유보통합 기반 확산에 본격적으로 나섰다고 밝혔다. 이번 사례 나눔의 날에는 관내 어린이집, 유치원, 초등학교 교원 및 유보통합 관계자 등 200여 명이 대거 참석했으며, 지난 1년 동안 실제 교육·돌봄 현장에서 차곡차곡 축적한 생생한 실 ..."
+        }
+      ]
+    },
+    {
+      "id": "C007",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "뉴시스",
+        "파이낸셜뉴스"
+      ],
+      "articles": [
+        {
+          "title": "교육장협의회 \"교육재정 안정 위해 내국세 연동 유지해야\"",
+          "publisher": "뉴시스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T12:57+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsis.com/view/NISX20261127_0003886089",
+          "direct": true,
+          "summary": "[세종=뉴시스]용윤신 기자 = 전국교육장협의회가 정부의 지방교육재정교부금 제도 개편에 우려를 표하며 내국세 연동률 20.79% 유지와 학교 현장의 현실을 반영한 교부금 산정을 촉구했다.전국교육장협의회는 27일 '지방교육재정의 안정적 확보를 촉구하는 입장문'을 발표하고 정부와 국회에 지방교육재정 확보를 위한 5대 요구사항을 전달했다. 전국 176개 교육지원청 ..."
+        },
+        {
+          "title": "교육장협의회 \"교육재정 안정 위해 내국세 연동 유지해야\"",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T12:58+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202611271158483499",
+          "direct": true,
+          "summary": "[세종=뉴시스]용윤신 기자 = 전국교육장협의회가 정부의 지방교육재정교부금 제도 개편에 우려를 표하며 내국세 연동률 20.79% 유지와 학교 현장의 현실을 반영한 교부금 산정을 촉구했다. 전국교육장협의회는 27일 '지방교육재정의 안정적 확보를 촉구하는 입장문'을 발표하고 정부와 국회에 지방교육재정 확보를 위한 5대 요구사항을 전달했다. 전국 176개 교육지원 ..."
+        }
+      ]
+    },
+    {
+      "id": "C008",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "한국미디어뉴스통신",
+        "호남교육신문"
+      ],
+      "articles": [
+        {
+          "title": "전남·광주 학교종합지원센터 연찬회…학교업무 경감 성과 공유",
+          "publisher": "호남교육신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T11:12+09:00",
+          "dateOnly": false,
+          "url": "https://ihopenews.com/news/articleView.html?idxno=258105",
+          "direct": true,
+          "summary": "전남광주통합특별시교육청(교육감 김대중)이 학교종합지원센터 간 협력을 강화하고 교직원의 업무 부담을 줄이기 위한 현장 맞춤형 학교지원 방안 마련에 나섰다.교육청은 26~27일 여수에서 전남·광주 학교종합지원센터 연찬회를 개최하고 학교업무 경감과제 추진 성과와 지역별 우수사례를 공유하는 한편, 학교지원 업무의 발전 방향을 모색했다.첫날에는 학교업무최적화팀의 2 ..."
+        },
+        {
+          "title": "전남광주특별시교육청, 전남·광주 학교종합지원센터 연찬회 개최",
+          "publisher": "한국미디어뉴스통신",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T11:27+09:00",
+          "dateOnly": false,
+          "url": "https://www.kmunews.co.kr/news/articleView.html?idxno=446192",
+          "direct": true,
+          "summary": "[한국미디어뉴스통신 김승현 기자] 전남광주통합특별시교육청은 26~27일 여수에서 ‘학교종합지원센터 연찬회’를 열어, 현장 중심의 학교 지원방안을 모색했다. 이번 연찬회는 전남 학교종합지원센터에서 추진한 학교업무 경감과제의 우수사례와 추진 성과를 공유하고, 학교종합지원센터 간 소통과 협력을 통해 학교 현장의 요구를 반영한 실효성 있는 학교지원 과제를 발굴하기 ..."
+        }
+      ]
+    },
+    {
+      "id": "C009",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "뉴스N제주"
+      ],
+      "articles": [
+        {
+          "title": "제주도교육청, 초등 교원 인사행정 부담 줄인다…최신 법령 반영 매뉴얼 보급",
+          "publisher": "뉴스N제주",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T10:56+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305721",
+          "direct": true,
+          "summary": "학교 현장에서 복잡한 인사 업무를 보다 쉽고 정확하게 처리할 수 있는 실무 지침서가 마련됐다. 최신 법령과 규정을 반영해 교직원의 행정 부담을 줄이고 인사 업무의 전문성을 높이기 위한 취지다.제주특별자치도교육청(교육감 고의숙)은 초등 교원의 인사 업무 처리 역량을 강화하기 위해 ‘교육공무원(초등) 인사실무 매뉴얼’을 제작해 지난 23일 보급했다고 밝혔다.◇ ..."
+        },
+        {
+          "title": "제주도교육청, 학교 인사행정 전문성 높인다…초등 인사실무 매뉴얼 보급",
+          "publisher": "뉴스N제주",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T10:56+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305728",
+          "direct": true,
+          "summary": "학교 인사 업무의 복잡한 절차와 잦은 법령 개정에 따른 현장의 어려움을 줄이기 위한 실무 안내서가 마련됐다.제주특별자치도교육청(교육감 고의숙)은 초등 교원의 인사 업무 처리 역량을 높이고 정확하고 효율적인 학교 인사행정을 지원하기 위해 ‘교육공무원(초등) 인사실무 매뉴얼’을 제작해 지난 23일 보급했다고 밝혔다.◇ 임용부터 복무·승급까지 인사 업무 체계화이 ..."
+        }
+      ]
+    },
+    {
+      "id": "C010",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "kyobit"
+      ],
+      "articles": [
+        {
+          "title": "수능 시험지 보관 5년 추진… 대학별고사도 보존 기간 맞추나",
+          "publisher": "kyobit",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T22:01+09:00",
+          "dateOnly": false,
+          "url": "https://www.kyobit.com/news/articleView.html?idxno=8428",
+          "direct": true,
+          "summary": "교육부가 대학수학능력시험 시험지 보관 기간을 1년에서 5년으로 늘리는 방안을 추진하면서 대학별고사에도 같은 기준을 적용하자는 요구가 국회에서 나왔다. 국회 교육위원회는 11월 27일 교육부 현안보고에서 논술과 면접을 치른 대학의 시험지·답안지 보관 기간을 명확히 해 달라고 요청했다. 이 자리에서는 지난해 수능 시험지 폐기 실태와 스마트안경 등 신종 부정행위 ..."
+        }
+      ]
+    },
+    {
+      "id": "C011",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "중앙일보 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "학생엔 종이·펜만 주고, 채점은 AI로…어느 교사의 ‘역발상 수업’",
+          "publisher": "중앙일보 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T21:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/national/%ED%95%99%EC%83%9D%EC%97%94-%EC%A2%85%EC%9D%B4-%ED%8E%9C%EB%A7%8C-%EC%A3%BC%EA%B3%A0-%EC%B1%84%EC%A0%90%EC%9D%80-ai%EB%A1%9C-%EC%96%B4%EB%8A%90-%EA%B5%90%EC%82%AC%EC%9D%98-%EC%97%AD%EB%B0%9C%EC%83%81-%EC%88%98%EC%97%85/ar-AA2iurl1",
+          "direct": false,
+          "summary": "생성형 AI로 학습지를 제작하고 채점하는 교사와 종이와 펜으로 답안을 작성하는 학생들의 모습을 AI로 재구성한 이미지. 챗gpt 경력 14년 차인 강원도의 한 고교 정보 교사 A씨는 매일 아침 인공지능(AI)을 활용해 학습지를 만든다. 학습지를 받은 학생들은 디지털 기기를 일절 사용하지 않고 종이에 펜으로 답안을 쓴다. A씨는 1~2주마다 학생들이 낸 학습 ..."
+        }
+      ]
+    },
+    {
+      "id": "C012",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "이투데이 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "'고강도 지출 구조조정' 경기도교육청, 홍보비 30억 잘렸다",
+          "publisher": "이투데이 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T20:28+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%A0%EA%B0%95%EB%8F%84-%EC%A7%80%EC%B6%9C-%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95-%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD-%ED%99%8D%EB%B3%B4%EB%B9%84-30%EC%96%B5-%EC%9E%98%EB%A0%B8%EB%8B%A4/ar-AA2it6BO",
+          "direct": false,
+          "summary": "경기도교육청의 2027년도 홍보예산 98억4639만원 가운데 30억원이 경기도의회 상임위원회 심사에서 잘렸다. 전체의 30.5%다. 도교육청은 고강도 지출구조조정을 거쳤다며 예산안을 냈고, 경기도의회 의회운영위원회는 광고비 효과 분석 미흡과 저조한 집행률을 이유로 그 예산을 다시 덜어냈다. 29일 이투데이 취재를 종합하면, 운영위는 25일 제395회 정례회 ..."
+        }
+      ]
+    },
+    {
+      "id": "C013",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "경북일보"
+      ],
+      "articles": [
+        {
+          "title": "경북교육청, 서·논술형 평가 확대…내년 초5·6·중1부터",
+          "publisher": "경북일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T19:50+09:00",
+          "dateOnly": false,
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092492",
+          "direct": true,
+          "summary": "경북교육청이 서·논술형 평가 확대를 앞두고 학교 현장의 의견을 수렴해 학생평가 대전환 정책의 실행력을 높인다.경북교육청은 오는 12월 2일까지 도내 초·중·고등학교 교원을 대상으로 서·논술형 평가 확대에 대한 의견 조사를 실시한다고 밝혔다.이번 조사는 2027학년도 초등학교 5·6학년 ..."
+        }
+      ]
+    },
+    {
+      "id": "C014",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "김해뉴스"
+      ],
+      "articles": [
+        {
+          "title": "김해 월산초·주석초 통폐합....타당성·추진 절차 논란",
+          "publisher": "김해뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T17:45+09:00",
+          "dateOnly": false,
+          "url": "https://www.gimhaenews.co.kr/news/articleView.html?idxno=54530",
+          "direct": true,
+          "summary": "김경수 도의원, 27일 도정질의서 문제 제기통합 후 폐교에 장유고 캠퍼스 조성학생 1인당 최대 1450만 원 지원 제시\"행정 편의 위해 학생 불편 감내 안 돼\"권순기 교육감, 추진 과정 일부 문제 인정경남교육청이 도내 최초로 초등학교 두 곳을 통합해 폐교에 고등학교 캠퍼스를 조성하는 사업을 추진 중인 가운데 김해 월산초등학교와 주석초등학교의 통폐합 추진 과 ..."
+        }
+      ]
+    },
+    {
+      "id": "C015",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "매일노동뉴스"
+      ],
+      "articles": [
+        {
+          "title": "한국 교사 정치기본권, ‘OECD 꼴찌’",
+          "publisher": "매일노동뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T17:30+09:00",
+          "dateOnly": false,
+          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237990",
+          "direct": true,
+          "summary": "최근 교사노조연맹 정책연구원이 발간한 ‘교사 정치기본권에 관한 종합 연구’(2026)에 참여해 외국 사례를 살펴볼 기회를 가졌다. 경제협력개발기구(OECD) 회원국과 대만·남아프리카공화국·브라질을 대상으로 공립 초·중등학교 교사의 법적 지위와 정치기본권을 살폈다. 정당 가입, 선거운동, 정치적 표현, 재직 중 공직 출마, 당선시 휴직, 공직 겸직, 정치자금 ..."
+        }
+      ]
+    },
+    {
+      "id": "C016",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "매일경제"
+      ],
+      "articles": [
+        {
+          "title": "서술형 문제도 AI가 ‘뚝딱’ … 수십만 명 지필고사 줄 세우기 수명 다해",
+          "publisher": "매일경제",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T16:30+09:00",
+          "dateOnly": false,
+          "url": "https://www.mk.co.kr/news/society/12220995",
+          "direct": true,
+          "summary": "11월 19일 한파 속 아침, 수능 고사장으로 들어가는 아이의 뒷모습을 바라보며 엄마인 나는 긴장감을 넘어 마음이 착잡했다. 시험 자체의 부담감만으로도 벅찬 아이들이 ‘AI 활용 부정행위’라는 초유의 이슈로 뒤숭숭한 분위기 속에서 시험을 치러야 했기 때문이다."
+        }
+      ]
+    },
+    {
+      "id": "C017",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "영남경제"
+      ],
+      "articles": [
+        {
+          "title": "국민의힘 구미시갑 당협, ‘11월 시민소통의 날’·교육위원회 발대식 개최",
+          "publisher": "영남경제",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T16:24+09:00",
+          "dateOnly": false,
+          "url": "https://www.ynenews.kr/news/articleView.html?idxno=85999",
+          "direct": true,
+          "summary": "국민의힘 구미시갑 당원협의회(위원장 구자근 국회의원)가 지역 주민들과의 현장 소통을 강화하고 당협 내 전문 위원회 출범을 통해 지역 현안 대응력을 높이는 행보에 나섰다. 구자근 국회의원은 최근 열린 ‘11월 시민소통의 날’ 행사에 참석해 지역 시민들과 직접 만나 인사를 나누고 생활 속 애로사항과 지역 발전을 위한 다양한 의견을 청취했다. 특히 이 ..."
+        }
+      ]
+    },
+    {
+      "id": "C018",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "전자신문 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "AI교육 외치는 정부, 에듀테크는 푸대접",
+          "publisher": "전자신문 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T16:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/ai%EA%B5%90%EC%9C%A1-%EC%99%B8%EC%B9%98%EB%8A%94-%EC%A0%95%EB%B6%80-%EC%97%90%EB%93%80%ED%85%8C%ED%81%AC%EB%8A%94-%ED%91%B8%EB%8C%80%EC%A0%91/ar-AA2isYrA",
+          "direct": false,
+          "summary": "인공지능(AI) 디지털교과서(AIDT)의 교과서 지위 상실로 국내 에듀테크 산업이 대폭 위축된 가운데 산업 육성을 위한 정부 정책이 실종됐고 법제화 작업마저 지지부진한 것으로 나타났다. 에듀테크 기업이 AIDT 불발로 개발자 인력을 감원한 데 이어 신규 채용과 신사업 투자를 줄이는 등 긴축 경영에 돌입한 상황에서 산업 생태계 회복을 위한 제도적 지원을 서둘 ..."
+        }
+      ]
+    },
+    {
+      "id": "C019",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "신아일보"
+      ],
+      "articles": [
+        {
+          "title": "영천교육지원청, 생성형 AI 활용 교원 연수…수업 전문성 강화·업무 부담 완화",
+          "publisher": "신아일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T15:54+09:00",
+          "dateOnly": false,
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089076",
+          "direct": true,
+          "summary": "신봉자 영천교육지원청 교육장은 “생성형 AI 등 디지털 기술을 교육 현장에 지혜롭게 활용하는 것은 교사의 행정 업무 부담을 줄이고 수업의 질을 높이는 중요한 열쇠”라며 “앞으로도 선생님들이 수업 전문성을 마음껏 발휘할 수 있도록 현장 맞춤형 디지털 역량 강화 연수를 지속해서 지원하겠다”고 말했다."
+        }
+      ]
+    },
+    {
+      "id": "C020",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "중부일보"
+      ],
+      "articles": [
+        {
+          "title": "“교육투자 감소 안돼”… 전국교육장협의회, 교부금 개편에 제동",
+          "publisher": "중부일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T15:35+09:00",
+          "dateOnly": false,
+          "url": "https://www.joongboo.com/news/articleView.html?idxno=363743854",
+          "direct": true,
+          "summary": "학생 수 감소를 근거로 지방교육재정 구조를 개편하려는 정부 움직임에 교육 현장의 우려가 커지고 있다. 김수진 안산교육지원청 교육장을 비롯해 전국 교육지원청 교육장들로 구성된 전국교육장협의회는 지난 27일 ‘지방교육재정의 안정적 확보를 촉구하는 입장문’을 발표하고 정부와 국회에 지방교육재정교부금 제도의 안정적 유지를 요구했다. 협의회는 특히 지난 55년간 유 ..."
+        }
+      ]
+    },
+    {
+      "id": "C021",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "미주중앙일보"
+      ],
+      "articles": [
+        {
+          "title": "\"조빈에 배신감\" 이혁 고백 난리났지만...노라조 \"불화설NO\" 재조명 [핫피플]",
+          "publisher": "미주중앙일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T14:50+09:00",
+          "dateOnly": false,
+          "url": "https://www.koreadaily.com/section/marketlist",
+          "direct": true,
+          "summary": "[OSEN=김수형 기자] 노라조 출신 이혁이 예상과 달랐던 팀 콘셉트를 회상한 가운데, 조빈 역시 과거 비슷한 데뷔 뒷이야기를 전하며 두 사람의 불화설을 부인했던 발언이 눈길을 끈다. 지난 28일 방송된 KBS 1TV ‘백투더뮤직 시즌2’에 출연한 이혁은 계약 전까지 노라조의 콘셉트를 정확히 알지 못했다고 밝혔다. 조빈에게 진지한 남성 듀오라는 설명을 듣고 ..."
+        }
+      ]
+    },
+    {
+      "id": "C022",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "제주도민일보"
+      ],
+      "articles": [
+        {
+          "title": "풍력발전시설 종사자 교육 사고 예방 강화",
+          "publisher": "제주도민일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T13:43+09:00",
+          "dateOnly": false,
+          "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402839",
+          "direct": true,
+          "summary": "[제주도민일보 최병근 기자] 제주도가 도내 풍력발전시설 유지보수 종사자의 현장 대응 능력을 높이고 중대재해를 예방하기 위해 추진한 ‘2026년 풍력발전시설 종사자 안전역량 강화 교육·훈련’을 마무리했다고 29일 밝혔다."
+        }
+      ]
+    },
+    {
+      "id": "C023",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아주경제"
+      ],
+      "articles": [
+        {
+          "title": "'고교 줄세우기' 부활 우려…2028 대입 첫 적용 고2 내신, 특목·자사고 A등급 일반고의 2배",
+          "publisher": "아주경제",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T13:36+09:00",
+          "dateOnly": false,
+          "url": "https://www.ajunews.com/view/20261129123104546",
+          "direct": true,
+          "summary": "지난 13일 부산 해운대구 벡스코 제2전시장에서 열린 '2026 부산 고교학점제 박람회'에서 참가 학생들이 고교학점제와 과목 선택, 진로·대입 관련 정보를 살펴보고 있다. [사진=연합뉴스] 2028학년도 대입 개편안이 처음 적용되는 현 고등학교 2학년의 내신 성취도에서 특목·자사고와 일반고 간 격차가 2배 이상 벌어지는 것으로 나타났다. 2028학년도부터 ..."
+        }
+      ]
+    },
+    {
+      "id": "C024",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "프레시안"
+      ],
+      "articles": [
+        {
+          "title": "[기획] 경기교육청, ‘지역참여형 교육장 공모제’로 진정한 교육자치로 실현",
+          "publisher": "프레시안",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T13:21+09:00",
+          "dateOnly": false,
+          "url": "https://www.pressian.com/pages/articles/2026112719141142243",
+          "direct": true,
+          "summary": "민선 6기 경기도교육청은 핵심가치로 제시한 ‘경기교육 대전환’의 실현을 위한 과감한 행보에 나섰다. 교육감과 본청의 기득권을 내려놓고, 정책 추진과 행정 및 인사에 대한 교육현장의 권한과 책임을 보장하는 진정한 의미의 ‘교육자치’ 환경 구축을 본격화 한 것이다. 도교육청은 이를 통해 본청 중심의 일방적·획일적인 하향식 정책구현의 시스템을 획기적으로 개선해 ..."
+        }
+      ]
+    },
+    {
+      "id": "C025",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "미주중앙일보"
+      ],
+      "articles": [
+        {
+          "title": "“여기가 상원이냐” 폭발한 장관…지역구 민원부터 챙긴 법사위",
+          "publisher": "미주중앙일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T13:18+09:00",
+          "dateOnly": false,
+          "url": "https://www.koreadaily.com/article/20261129120038612",
+          "direct": true,
+          "summary": "서영교(4선·서울 중랑갑) 국회 법제사법위원장과 박홍근(4선·서울 중랑을) 기획예산처 장관의 공개 충돌로 법사위 ‘상원(上院)’ 논란이 재점화됐다. 여당 4선 동료 의원이면서 지역구도 서로 맞대고 있는 두 사람 ..."
+        }
+      ]
+    },
+    {
+      "id": "C026",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "미주중앙일보"
+      ],
+      "articles": [
+        {
+          "title": "‘수능 창시자’의 충격 제언 “자격고사 안 되면 폐지해야”",
+          "publisher": "미주중앙일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T13:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.koreadaily.com/article/20261129120027109",
+          "direct": true,
+          "summary": "\" “만점자가 수만명 나와도 좋다. 수능은 원래 그런 시험이어야 했다.” \" ‘대학수학능력시험(수능) 창시자’로 불리는 박도순(84) 한국교육과정평가원 초대 원장은 중앙일보와 인터뷰에서 이렇게 말했다. 1993년 ..."
+        }
+      ]
+    },
+    {
+      "id": "C027",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "국민일보 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "예산 시한 사흘 앞⋯ 162조 미래기금 설계 곳곳 빈틈",
+          "publisher": "국민일보 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T11:27+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EC%98%88%EC%82%B0-%EC%8B%9C%ED%95%9C-%EC%82%AC%ED%9D%98-%EC%95%9E-162%EC%A1%B0-%EB%AF%B8%EB%9E%98%EA%B8%B0%EA%B8%88-%EC%84%A4%EA%B3%84-%EA%B3%B3%EA%B3%B3-%EB%B9%88%ED%8B%88/ar-AA2itQWL",
+          "direct": false,
+          "summary": "162조원 규모의 미래대응기금 신설을 둘러싼 여야 협상이 평행선을 달리고 있다. 야당은 기금 관련 예산의 ‘전액 삭감’을 요구하고 있다. 내년도 예산안 법정 처리 시한이 불과 사흘 앞으로 다가왔지만 이견이 좁히지 않고 있다. 과반 의석을 확보한 여당의 단독 처리 가능성이 거론된다. 국회 의결에 앞서 짚어야 할 쟁점이 적지 않다. 국회 재심의 없이 주요 지출 ..."
+        }
+      ]
+    },
+    {
+      "id": "C028",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "펜앤드마이크"
+      ],
+      "articles": [
+        {
+          "title": "교육시민단체, ‘9급 시험 고졸 수준’ 발언 정영란 前 부산인재개발원장 인권위 진정",
+          "publisher": "펜앤드마이크",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T10:39+09:00",
+          "dateOnly": false,
+          "url": "https://www.pennmike.com/news/articleView.html?idxno=133023",
+          "direct": true,
+          "summary": "9급 공무원 시험이 ‘고졸 수준’이라며 공무원들의 역량 부족을 지적해 논란을 빚은 정영란 전 부산시 인재개발원장이 국가인권위원회에 진정됐다.교육시민단체인 학벌없는사회를 위한 시민모임은 27일 정 전 원장과 부산시를 상대로 인권위에 진정을 제기했다고 밝혔다.시민모임은 “뿌리 깊은 학력 ..."
+        }
+      ]
+    },
+    {
+      "id": "C029",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "연합뉴스"
+      ],
+      "articles": [
+        {
+          "title": "'3년째 신입생 0명' 창녕 장마초, 2028년 인근 영산초와 통합",
+          "publisher": "연합뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T10:04+09:00",
+          "dateOnly": false,
+          "url": "https://www.yna.co.kr/view/AKR20261127139800052",
+          "direct": true,
+          "summary": "(창원·창녕=연합뉴스) 김동민 기자 = 최근 3년간 신입생이 없어 또래 관계 축소와 정상적인 수업 운영에 어려움을 겪던 경남 창녕군 장마초등학교가 2028년 3월 인근 영산초등학교와 통합된다."
+        }
+      ]
+    },
+    {
+      "id": "C030",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "파이낸셜뉴스"
+      ],
+      "articles": [
+        {
+          "title": "AI시대 학교 교육 어떻게 바꿀까… APEC 교육 정책가 서울서 논의",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T10:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202611281640226049",
+          "direct": true,
+          "summary": "인공지능(AI) 시대 교육의 변화 방향을 모색하기 위해 아시아·태평양 지역 교육 정책가들이 서울에 모인다. 각국 교육 정책을 논의하는 한편 한국의 AI 교육 선도학교와 대학 연구 현장을 방문해 수업과 연구에서 AI가 활용되는 사례를 살펴본다."
+        }
+      ]
+    },
+    {
+      "id": "C031",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "연합뉴스"
+      ],
+      "articles": [
+        {
+          "title": "APEC 11개국 고위정책가들, 서울서 '미래 AI교육' 논의한다",
+          "publisher": "연합뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T10:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.yna.co.kr/view/AKR20261127117600530",
+          "direct": true,
+          "summary": "서울대학교 인공지능 연구원의 교육 인공지능 협력연구센터에 들러 이공계 분야 첨단 연구 현장을 체험하는 일정도 예정돼 있다. 교육부는 이번에 논의된 주요 정책 사례와 시사점을 정책 요약서 (브리프)로 정리해 에이펙 회원국에 공유할 계획이다."
+        }
+      ]
+    },
+    {
+      "id": "C032",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "머니투데이 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "APEC 교육 리더 한자리에…AI 시대 교육혁신 논의",
+          "publisher": "머니투데이 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T10:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/apec-%EA%B5%90%EC%9C%A1-%EB%A6%AC%EB%8D%94-%ED%95%9C%EC%9E%90%EB%A6%AC%EC%97%90-ai-%EC%8B%9C%EB%8C%80-%EA%B5%90%EC%9C%A1%ED%98%81%EC%8B%A0-%EB%85%BC%EC%9D%98/ar-AA2is7jX",
+          "direct": false,
+          "summary": "교육부가 아시아태평양경제협력체(APEC) 회원국 교육부 고위 정책 담당자들을 초청해 인공지능(AI) 시대 교육 정책을 논의하는 국제 연수를 연다. 각국의 AI 교육 혁신 사례를 공유하고 회원국 간 정책 공조를 강화하기 위한 자리다. 교육부는 오는 30일부터 다음 달 2일까지 서울 호텔나루에서 '2026 APEC 교육 리더스 프로그램'을 개최한다고 29일 밝 ..."
+        }
+      ]
+    },
+    {
+      "id": "C033",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "충남일보"
+      ],
+      "articles": [
+        {
+          "title": "[충남일보-대전교육청 대전교육발전특구 공동캠페인④] 학교와 마을이 함께 만든 교육의 변화… 대전의 미래를 잇다",
+          "publisher": "충남일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T10:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=923590",
+          "direct": true,
+          "summary": "[충남일보 윤근호 기자] 대전교육청은 올해 행복이음교육지구를 통해 5개 자치구에서 65개 교육사업을 운영해 학생 2만여 명에게 배움의 기회를 제공하고, 마을교육공동체 21개 단체·팀·학교의 교육활동을 지원했다. 지역 특색을 반영한 교육과 학생 주도 활동을 내실화하고 학교와 지역사회가 함께 학생의 성장을 이끄는 마을교육생태계를 조성하고 있다.▲5개 자치구 6 ..."
+        }
+      ]
+    },
+    {
+      "id": "C034",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "kyobit"
+      ],
+      "articles": [
+        {
+          "title": "교원 육아휴직, 자녀 초2→초6 확대안…국회 교육위 통과",
+          "publisher": "kyobit",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T09:34+09:00",
+          "dateOnly": false,
+          "url": "https://www.kyobit.com/news/articleView.html?idxno=8436",
+          "direct": true,
+          "summary": "개정안에 따르면 자녀의 나이와 학년 가운데 한 가지 요건만 충족해도 된다. 자녀가 12세 이하면 초등학교를 졸업했어도 연령 기준을 충족하고, 12세가 넘었어도 초등학교 6학년 이하면 학년 기준에 해당한다. 다른 공무원에게는 이미 국회가 확대한 기준을 적용하고 있다. 두 개정안에는 난임치료를 위한 휴직 근거를 명확히 하는 내용도 담겼다. 교육위는 기존 규정으 ..."
+        }
+      ]
+    },
+    {
+      "id": "C035",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "대전일보 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "오석진 대전교육감, AI 교육환경 조성 제안… \"충청권 4개 시도 협력해야\"",
+          "publisher": "대전일보 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T06:49+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%98%A4%EC%84%9D%EC%A7%84-%EB%8C%80%EC%A0%84%EA%B5%90%EC%9C%A1%EA%B0%90-ai-%EA%B5%90%EC%9C%A1%ED%99%98%EA%B2%BD-%EC%A1%B0%EC%84%B1-%EC%A0%9C%EC%95%88-%EC%B6%A9%EC%B2%AD%EA%B6%8C-4%EA%B0%9C-%EC%8B%9C%EB%8F%84-%ED%98%91%EB%A0%A5%ED%95%B4%EC%95%BC/ar-AA2isLAn",
+          "direct": false,
+          "summary": "오석진 대전교육감이 빠르게 변화하는 인공지능(AI)에 대응하기 위해 충청권 4개 시도교육청이 협력해야 한다고 제안했다.시교육청은 27일 충북 청주오스코에서 열린 충청권 교육감 정책협의회에서 AI 미래교육의 추진 방향과 정보보안 및 교육데이터 보호를 위한 협력 방안을 논의했다고 밝혔다.교육감은 개별 교육청의 소수 전문 인력만으로는 빠르게 변화하는 AI 보안 ..."
+        }
+      ]
+    },
+    {
+      "id": "C036",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "경남신문 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "경남교육청, 학점기반 교육과정 설계·운영 역량강화 연수",
+          "publisher": "경남신문 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T06:06+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD-%ED%95%99%EC%A0%90%EA%B8%B0%EB%B0%98-%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95-%EC%84%A4%EA%B3%84-%EC%9A%B4%EC%98%81-%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94-%EC%97%B0%EC%88%98/ar-AA2is3ky",
+          "direct": false,
+          "summary": "경상남도교육청은 27·30일 양일간 도내 155개 일반고등학교 교감과 업무 담당자 460여 명을 대상으로 한 ‘2026년 2학기 학점 기반 교육과정 설계·운영을 위한 고등학교 교감 및 업무 담당자 연수’를 개최한다. 이번 연수는 2022 개정 교육과정 적용에 따라 학교의 교육과정 설계 역량을 높이고, 고교학점제가 현장에 안정적으로 자리 잡도록 돕기 위해서 ..."
+        }
+      ]
+    },
+    {
+      "id": "C037",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "중도일보 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "남서울교, 김도연 전 교과부장관 초청 'AI 시대 대학 교육 혁신' 특강 진행",
+          "publisher": "중도일보 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T05:53+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EB%82%A8%EC%84%9C%EC%9A%B8%EA%B5%90-%EA%B9%80%EB%8F%84%EC%97%B0-%EC%A0%84-%EA%B5%90%EA%B3%BC%EB%B6%80%EC%9E%A5%EA%B4%80-%EC%B4%88%EC%B2%AD-ai-%EC%8B%9C%EB%8C%80-%EB%8C%80%ED%95%99-%EA%B5%90%EC%9C%A1-%ED%98%81%EC%8B%A0-%ED%8A%B9%EA%B0%95-%EC%A7%84%ED%96%89/ar-AA2isq5v",
+          "direct": false,
+          "summary": "남서울대학교(총장 윤승용)는 26일 지식정보관 봉사홀에서 전체 교원과 직원을 대상으로 '2026년 교육과정 세미나'를 개최하고 김도연 전 교육과학기술부 장관을 초청해 특별 강연을 진행했다. 이번 세미나는 급속한 AI 기술 발전에 발맞.."
+        }
+      ]
+    },
+    {
+      "id": "C038",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "인천일보 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "[교권보호전담관 출범 100일] 드라마 속 '참교육' 현실로…경기교육청, 교권 침해 대응 교사 곁에 전담관 세웠다",
+          "publisher": "인천일보 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T03:17+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EA%B6%8C%EB%B3%B4%ED%98%B8%EC%A0%84%EB%8B%B4%EA%B4%80-%EC%B6%9C%EB%B2%94-100%EC%9D%BC-%EB%93%9C%EB%9D%BC%EB%A7%88-%EC%86%8D-%EC%B0%B8%EA%B5%90%EC%9C%A1-%ED%98%84%EC%8B%A4%EB%A1%9C-%EA%B2%BD%EA%B8%B0%EA%B5%90%EC%9C%A1%EC%B2%AD-%EA%B5%90%EA%B6%8C-%EC%B9%A8%ED%95%B4-%EB%8C%80%EC%9D%91-%EA%B5%90%EC%82%AC-%EA%B3%81%EC%97%90-%EC%A0%84%EB%8B%B4%EA%B4%80-%EC%84%B8%EC%9B%A0%EB%8B%A4/ar-AA2isn7b",
+          "direct": false,
+          "summary": "교권 침해와 악성 민원으로 무너진 교실에 전담 인력이 투입돼 문제를 해결하는 드라마 ‘참교육’. 드라마 속 이야기처럼 교사가 홀로 감당하던 교권 침해 대응을 교육청이 직접 맡는 제도가 경기도에서 출범했다.교권 침해 사안이 발생하면 초기 대응부터 법률 자문, 심리 상담, 사후 회복까지 전담 인력이 교사 곁에서 지원하는 경기도교육청의 ‘교권보호전담관’ 제도다."
+        }
+      ]
+    },
+    {
+      "id": "C039",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스핌"
+      ],
+      "articles": [
+        {
+          "title": "동부교육지원청, 학생이 만든 자살 예방 영상 10편 영화관서 상영",
+          "publisher": "뉴스핌",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T01:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.newspim.com/news/view/20261127001144",
+          "direct": true,
+          "summary": "[서울=뉴스핌] 송주원 기자 = 서울시동부교육지원청은 청소년 생명존중과 자살예방을 주제로 학생들이 직접 만든 영상을 선보이는 '2026 생명 온(ON) 영상축전'을 30일 서울 동대문구 롯데시네마 청량리에서 개최한다고 29일 밝혔다.지난해 처음 열린 영상축전은 ..."
+        }
+      ]
+    },
+    {
+      "id": "C040",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스핌"
+      ],
+      "articles": [
+        {
+          "title": "APEC 11개 회원국 서울서 AI 교육 논의…교원 연수부터 평생교육까지",
+          "publisher": "뉴스핌",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-29T01:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.newspim.com/news/view/20261127001205",
+          "direct": true,
+          "summary": "[서울=뉴스핌] 송주원 기자 = 교육부는 오는 30일부터 다음 달 2일까지 서울 마포구 호텔 나루 서울 앰갤러리 등에서 '2026년 아시아태평양경제협력체(APEC) 교육 리더스 프로그램'을 개최한다고 29일 밝혔다.교육부가 주최하고 APEC 국제교육협력원이 주 ..."
+        }
+      ]
+    },
+    {
+      "id": "C041",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "경기도민일보"
+      ],
+      "articles": [
+        {
+          "title": "전국 교육감협의회 총회, 미래 교육과 공정성 강화 논의",
+          "publisher": "경기도민일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T21:35+09:00",
+          "dateOnly": false,
+          "url": "https://www.kgdm.co.kr/news/articleView.html?idxno=2019042",
+          "direct": true,
+          "summary": "[경기도민일보미디어 박은구 기자] 인천광역시교육청 도성훈 교육감은 11월 26일 송도센트럴파크호텔에서 열린 제110회 대한민국교육감협의회 총회에 참석해 전국 16개 시·도교육감과 함께 주요 교육 현안에 대해 심도 깊은 토론을 진행했다. 이번 총회는 지방교육재정 개편과 인공지능 (AI) 시대에 걸맞은 교육의 공정성 확보 등 급변하는 교육 환경에 대응하기 위한 ..."
+        }
+      ]
+    },
+    {
+      "id": "C042",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스경남"
+      ],
+      "articles": [
+        {
+          "title": "제4차 ‘환경교육도시, 통영’ 협력실무회의 개최",
+          "publisher": "뉴스경남",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T20:17+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsgn.com/news/articleView.html?idxno=588475",
+          "direct": true,
+          "summary": "통영시(시장 강석주)는 환경교육 활성화 및 유관기관 간 유기적인 네트워크 구축을 위해 ‘2026년 제4차 통영시 환경교육 협력실무회의’를 열었다.통영시 환경교육 협력실무회의는‘환경교육도시, 통영’의 환경교육을 책임지고 운영하고 있는 각 기관?단체별 담당자로 구성됐으며, 이번 회의에는 ..."
+        }
+      ]
+    },
+    {
+      "id": "C043",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "파이낸셜뉴스"
+      ],
+      "articles": [
+        {
+          "title": "부산대 논술고사 1만291명 지원…부정행위 대책 대폭 강화",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T19:06+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202611281806370913",
+          "direct": true,
+          "summary": "김민지 기자 = 2027학년도 부산대학교 입학 수시모집 논술고사가 28일 진행됐다. 이날 부산대에 따르면 본교에서 오전에는 자연 계열(지원자 6078명), 오후에는 인문·사회 계열(4213명)의 논술고사가 진행됐다. 이번 논술고사의 총 지원자 수는 1만291명이다."
+        }
+      ]
+    },
+    {
+      "id": "C044",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "미디어인뉴스"
+      ],
+      "articles": [
+        {
+          "title": "학교비정규직 파업의 이면…교육교부금 개편에 '일자리 생존' 위기감",
+          "publisher": "미디어인뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T17:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.mediainnews.com/news/articleView.html?idxno=49219",
+          "direct": true,
+          "summary": "(미디어인뉴스=이현석 기자) 학교 급식과 돌봄을 담당하는 교육공무직 노동자들이 27일 총파업에 나섰다. 매년 반복되는 학교비정규직 파업이지만 올해는 양상이 다르다.임금 인상과 처우 개선뿐 아니라 정부가 추진하는 '지방교육재정교부금 개편 중단'을 핵심 요구로 내걸었다. 교육재정의 산정 방식이 바뀌면 고용안정과 임금 개선이 어려워질 수 있다는 위기감이 깔려 있 ..."
+        }
+      ]
+    },
+    {
+      "id": "C045",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "위키트리"
+      ],
+      "articles": [
+        {
+          "title": "AI로 수업 짜고 로봇 굴린다… 호남대 '초격차 늘봄 강사' 육성",
+          "publisher": "위키트리",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T16:59+09:00",
+          "dateOnly": false,
+          "url": "https://www.wikitree.co.kr/articles/1178523",
+          "direct": true,
+          "summary": "이어진 2부 순서에서는 차가운 이성에 뜨거운 재미를 더하는 창의·과학 융합 실습이 진행됐다. 주인공은 바로 코딩 교육용 스마트 로봇인 ‘카미봇’이었다. 참석자들은 2인 1조로 짝을 이뤄 스마트폰과 귀여운 로봇을 직관적으로 연동한 뒤, 다채로운 미션 맵과 카드를 활용해 직접 로봇을 제어해보는 짜릿한 체험에 몰두했다. 교구가 지닌 무한한 가능성을 강사가 먼저 ..."
+        }
+      ]
+    },
+    {
+      "id": "C046",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아시아경제"
+      ],
+      "articles": [
+        {
+          "title": "\"내년 교부금 9.5조 부족\"…교육장들, 내국세 연동제 유지 촉구",
+          "publisher": "아시아경제",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T16:50+09:00",
+          "dateOnly": false,
+          "url": "https://www.asiae.co.kr/article/2026112813324621710",
+          "direct": true,
+          "summary": "구체적으로는 ▲현행 내국세 연동률 20.79% 유지 및 세수 변동 부담의 국가·교육청 공동 분담 ▲새 산정 방식 도입 시 기준액 84조1,000억원 조정 및 학령인구 반영률 10% 하향 ▲2026년 교부금 정산분 (약 11조7,000억원)의 현행법 지급 부칙 명시 및 인건비 증가분 차액 국가 보전 ▲미래대응기금 교육·인재계정 가용 재원 ..."
+        }
+      ]
+    },
+    {
+      "id": "C047",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "한겨레"
+      ],
+      "articles": [
+        {
+          "title": "저출생에 좁아진 초등교사의 길…“진로 틀어야 할지” 교대생들 막막",
+          "publisher": "한겨레",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T16:14+09:00",
+          "dateOnly": false,
+          "url": "https://www.hani.co.kr/arti/society/society_general/1289528.html",
+          "direct": true,
+          "summary": "“다른 직업을 생각해 보기도 했는데, 교대가 특수목적 대학이다 보니 다른 직종을 알아보기가 굉장히 어려워요. 결국 고민하다가 기간제 교사로 돌아왔죠.” 인천의 한 초등학교에서 기간제 교사로 일하며 초등교원임용시험(임용고시)을 준비하는 정아무개(27)씨는 경인교대 졸업 ..."
+        }
+      ]
+    },
+    {
+      "id": "C048",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스경남"
+      ],
+      "articles": [
+        {
+          "title": "경남교육청, ‘질문·평가·현장 답사’ 아우르는 역사과 교원 직무 연수 운영",
+          "publisher": "뉴스경남",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T15:38+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsgn.com/news/articleView.html?idxno=588528",
+          "direct": true,
+          "summary": "경남교육청(교육감 권순기)은 지난 27일부터 28일까지 남해라피스호텔 세미나실과 남해 일원에서 도내 중·고등학교 역사 교사 20명 내외를 대상으로 ‘2026년 역사과 전문성 향상 직무 연수’를 운영한다.이번 연수는 2022 개정 교육과정이 추구하는 ‘깊이 있는 학습’과 과정 중심 평가 ..."
+        }
+      ]
+    },
+    {
+      "id": "C049",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "디지털타임스"
+      ],
+      "articles": [
+        {
+          "title": "아시아 최대 ‘동해 GS AI 데이터센터’ 첫 삽…총 2.4GW 최대 120조원 규모",
+          "publisher": "디지털타임스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T13:23+09:00",
+          "dateOnly": false,
+          "url": "https://www.dt.co.kr/article/12097698",
+          "direct": true,
+          "summary": "강원 동해시 북평제2일반산업단지에서 28일 ‘동해 GS 인공지능(AI) 데이터센터’ 착공식이 열렸다. 행사에는 이재명 대통령과 우상호 강원특별자치도지사, 배경훈 부총리 겸 과학기술정보통신부 장관, 이정학 동해시장, 허태수 GS그룹 회장, 도현수 GS AI인프라 대표, ..."
+        }
+      ]
+    },
+    {
+      "id": "C050",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "호남교육신문"
+      ],
+      "articles": [
+        {
+          "title": "무안교육지원청, 학부모자치 활성화·학교교육 참여 확대",
+          "publisher": "호남교육신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T12:43+09:00",
+          "dateOnly": false,
+          "url": "https://www.ihopenews.com/news/articleView.html?idxno=258138",
+          "direct": true,
+          "summary": "무안교육지원청(교육장 임도선)이 지난 27일 영재교육원 강당에서 관내 유·초·중·고등학교 학부모회 임원 60여 명이 참석한 가운데 ‘2026 무안학부모연합회 임시총회 및 학교 학부모회 소통·나눔’을 개최했다.이번 행사는 학교 학부모회 간 교류와 협력을 강화하고 학부모의 자치 역량 및 학교교육 참여 기회를 확대하기 위해 마련됐다. 이날 임시총회에서는 무안학부 ..."
+        }
+      ]
+    },
+    {
+      "id": "C051",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "파이낸셜뉴스"
+      ],
+      "articles": [
+        {
+          "title": "강은희 대구교육감 \"지방교육재정 안정성 지켜야\"",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T10:41+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202611280940388312",
+          "direct": true,
+          "summary": "(대구=뉴스1) 남승렬 기자 = 강은희 대구교육감이 정부의 지방교육재정교부금 제도 개편에 우려를 나타내며 교육재정의 안정적인 확보를 촉구했다. 28일 대구교육청에 따르면 강 교육감은 지방교육재정의 안정성을 확보하고 미래 교육 투자를 지속하기 위해 대한민국교육감협의회가 제안한 '지방교육재정 상생안'의 입법 필요성에 목소리를 내고 있다. 상생안은 55년간 유지 ..."
+        }
+      ]
+    },
+    {
+      "id": "C052",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "세계일보 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "초등생 줄자 5세부터 50대까지…학습지 회사들이 새 고객 찾아 나선 이유",
+          "publisher": "세계일보 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T09:10+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/money/topstories/%EC%B4%88%EB%93%B1%EC%83%9D-%EC%A4%84%EC%9E%90-5%EC%84%B8%EB%B6%80%ED%84%B0-50%EB%8C%80%EA%B9%8C%EC%A7%80-%ED%95%99%EC%8A%B5%EC%A7%80-%ED%9A%8C%EC%82%AC%EB%93%A4%EC%9D%B4-%EC%83%88-%EA%B3%A0%EA%B0%9D-%EC%B0%BE%EC%95%84-%EB%82%98%EC%84%A0-%EC%9D%B4%EC%9C%A0/ar-AA2inSgZ",
+          "direct": false,
+          "summary": "초등학생이 주요 고객이었던 학습지 회사들이 중고등학생은 물론 취학 전 유아와 50대 이상 중장년층으로 사업 영역을 넓히고 있다. 학령인구 감소로 신규 회원 확보가 어려워지면서 기존 회원의 학습 기간을 늘리고 새로운 연령대의 고객을 확보하려는 움직임이다. 28일 국가데이터처와 교육부의 ‘2025년 초중고 사교육비 조사 결과’에 따르면 지난해 전국 초중고 학생 ..."
+        }
+      ]
+    },
+    {
+      "id": "C053",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "이투데이 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "수능 파문에 장관 공석…교부금 개편까지 기로에 선 교육계",
+          "publisher": "이투데이 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-28T07:59+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EC%88%98%EB%8A%A5-%ED%8C%8C%EB%AC%B8%EC%97%90-%EC%9E%A5%EA%B4%80-%EA%B3%B5%EC%84%9D-%EA%B5%90%EB%B6%80%EA%B8%88-%EA%B0%9C%ED%8E%B8%EA%B9%8C%EC%A7%80-%EA%B8%B0%EB%A1%9C%EC%97%90-%EC%84%A0-%EA%B5%90%EC%9C%A1%EA%B3%84/ar-AA2iojkX",
+          "direct": false,
+          "summary": "수능 부정행위 조사·기말고사 감독 강화…직무대행 체제서 현안 대응 교부금 개편 놓고 정부·교육청 이견…국가교육발전계획 시안도 연기 교육계 “전문성 갖춘 장관 조속 인선”…사회부총리직 복원 요구도 대학수학능력시험(수능) 부정행위 대응 논란으로 최교진 교육부 장관이 물러난 지 일주일째. 교육부는 수능 부정행위 제보를 조사하는 동시에 기말고사를 앞둔 중·고교에 ..."
+        }
+      ]
+    },
+    {
+      "id": "C054",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "위클리서울"
+      ],
+      "articles": [
+        {
+          "title": "유보통합 3년, 부모는 여전히 묻는다…“어딜 보내도 돌봄은 같아야”",
+          "publisher": "위클리서울",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T20:44+09:00",
+          "dateOnly": false,
+          "url": "https://www.weeklyseoul.net/news/articleView.html?idxno=87717",
+          "direct": true,
+          "summary": "[위클리서울=하원휘 기자] 유치원과 어린이집을 하나의 체계로 묶는 유보통합이 추진된 지 3년이 지났지만 부모들이 일상에서 체감하는 변화는 아직 제한적이라는 지적이 나왔다.유치원과 어린이집의 운영시간부터 급간식, 교육·보육 비용, 부모와 교사 간 소통 방식까지 기관별 차이가 남아 있기 ..."
+        }
+      ]
+    },
+    {
+      "id": "C055",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아시아뉴스통신"
+      ],
+      "articles": [
+        {
+          "title": "대전시교육청, AI·디지털 기반 수업의 변화 모든 교실로 확산",
+          "publisher": "아시아뉴스통신",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T19:21+09:00",
+          "dateOnly": false,
+          "url": "https://www.anewsa.com/detail.php?number=3222422",
+          "direct": true,
+          "summary": "대전시교육청은 AI·디지털 활용 선도학교에서 시작된 수업의 변화와 혁신을 학교 현장으로 확산하기 위해 성과확산 거점학교별 특화 프로그램을 운영하고 27일 대전미래교육박람회와 연계한 성과공유회 ‘AI·Digital Edu Trip 2026’을 개최했다./사진제공=대전시교육청 [아시아뉴스통신=박희석 기자] 대.."
+        }
+      ]
+    },
+    {
+      "id": "C056",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "서울신문 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "국민의 상상력이 안전한 학교를 그리다… 한국교육시설안전원, 공모전 시상식 개최",
+          "publisher": "서울신문 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T18:41+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%AD%EB%AF%BC%EC%9D%98-%EC%83%81%EC%83%81%EB%A0%A5%EC%9D%B4-%EC%95%88%EC%A0%84%ED%95%9C-%ED%95%99%EA%B5%90%EB%A5%BC-%EA%B7%B8%EB%A6%AC%EB%8B%A4-%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EC%8B%9C%EC%84%A4%EC%95%88%EC%A0%84%EC%9B%90-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EC%8B%9C%EC%83%81%EC%8B%9D-%EA%B0%9C%EC%B5%9C/ar-AA2ilbj7",
+          "direct": false,
+          "summary": "- 총 2,663건 접수… 교육부장관상 10점 등 총 70점 시상- 손그림·인스타툰·숏폼으로 학교생활 속 위험과 안전 실천 메시지 전달- 수상작 작품집 발간 및 온라인 전시 홍보로 일상 속 안전문화 확산한국교육시설안전원(이하 안전원)은 11월 27일 안전원 청사에서 ..."
+        }
+      ]
+    },
+    {
+      "id": "C057",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "서울신문 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "경북도의회 교육위원회, 2027년도 경북교육청 예산안 수정가결",
+          "publisher": "서울신문 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T18:37+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%B6%81%EB%8F%84%EC%9D%98%ED%9A%8C-%EA%B5%90%EC%9C%A1%EC%9C%84%EC%9B%90%ED%9A%8C-2027%EB%85%84%EB%8F%84-%EA%B2%BD%EB%B6%81%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%98%88%EC%82%B0%EC%95%88-%EC%88%98%EC%A0%95%EA%B0%80%EA%B2%B0/ar-AA2illnO",
+          "direct": false,
+          "summary": "경북도의회 교육위원회(위원장 정한석)는 제367회 제2차 정례회 기간인 지난 24일부터 26일까지 2027년도 경북도교육비특별회계 예산안과 기금운용계획안을 심사하고, 26일 예산안은 수정가결하고 기금운용계획안은 원안가결했다. 세출예산 36개 항목에서 감액한 33억 ..."
+        }
+      ]
+    },
+    {
+      "id": "C058",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "이로운넷"
+      ],
+      "articles": [
+        {
+          "title": "강원특별자치도의회 교육위원회, 도교육청 본예산 38개 사업 224억 원 감액…내부유보금으로 조정",
+          "publisher": "이로운넷",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T18:35+09:00",
+          "dateOnly": false,
+          "url": "https://www.eroun.net/news/articleView.html?idxno=96755",
+          "direct": true,
+          "summary": "이로운넷 = 변병호 기자강원특별자치도의회 교육위원회는 지난 26일 강원특별자치도교육청이 제출한 총 3조 9653억 3800만 원 규모의 2027년도 교육비특별회계 세입·세출 예산안 및 기금운용 계획안에 대한 예비심사를 마무리했다.교육위원회는 지난 24~26일까지 도교육청이 제출한 예산 ..."
+        }
+      ]
+    },
+    {
+      "id": "C059",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "매일타임즈"
+      ],
+      "articles": [
+        {
+          "title": "교육부, 학교에서 시작된 인공지능(AI) 교육의 변화, 전국으로 확산한다",
+          "publisher": "매일타임즈",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T17:43+09:00",
+          "dateOnly": false,
+          "url": "https://www.mtime.co.kr/news/articleView.html?idxno=77204",
+          "direct": true,
+          "summary": "대상을 받은 서울 반포고등학교는 인공지능 (AI)·정보 교육과정 편성, 교육환경 개선, 교원 협력을 통해 학교 전체의 교육활동을 변화시킨 과정과 성과를 소개한다. 우수상을 받은 전북 익산가온초등학교는 교과 성취기준과 연계한 지능형 농장 (스마트팜)·로봇 축구 수업 및 학생 주도 연구과제 (프로젝트)를 공유한다. 전남광주 조선대학교부속중학교는 정보 교과 시수 ..."
+        }
+      ]
+    },
+    {
+      "id": "C060",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "굿모닝충청"
+      ],
+      "articles": [
+        {
+          "title": "‘AI콘텐츠가 일상’인 시대...세종유아교육, ‘지혜’를 키운다",
+          "publisher": "굿모닝충청",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T17:12+09:00",
+          "dateOnly": false,
+          "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=456683",
+          "direct": true,
+          "summary": "새롬유치원, ‘디지털 기반 시범유치원’ 운영‘교육과정 기반’ 통해 디지털 문해력 키워활용 기술보다 AI개념과 윤리적 측면 강조학부모·교원의 디지털교육 지원 역량 강화도[굿모닝충청 신상두 기자]“지피티에게 물어봐요!”, “제미나이가 그려줬어요!”“어제 엄마가 AI로 내 사진 예쁘게 꾸며 ..."
+        }
+      ]
+    },
+    {
+      "id": "C061",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "충남일보"
+      ],
+      "articles": [
+        {
+          "title": "대전교육청, AI·디지털 활용 선도학교 성과공유회 진행",
+          "publisher": "충남일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T17:11+09:00",
+          "dateOnly": false,
+          "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=923428",
+          "direct": true,
+          "summary": "[충남일보 윤근호 기자] 대전교육청이 27일 대전컨벤션센터에서 대전미래교육박람회와 연계해 AI·디지털 활용 선도학교 성과공유회 ‘AI·Digital Edu Trip 2026’을 진행한다.이날 성과공유회에는 선도학교와 일반학교 교원 61명이 참여했다. 전문가 특별강연과 학교급별 우수학교 사례 공유, 미래교실 체험, AI-On 티처스 체험존 등을 통해 수업 혁 ..."
+        }
+      ]
+    },
+    {
+      "id": "C062",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "프레시안"
+      ],
+      "articles": [
+        {
+          "title": "경북도의회 교육위, 내년도 교육청 예산 5조 8447억 원 수정가결",
+          "publisher": "프레시안",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T17:10+09:00",
+          "dateOnly": false,
+          "url": "https://www.pressian.com/pages/articles/2026112715370364819",
+          "direct": true,
+          "summary": "도의회 교육위원회는 제367회 제2차 정례회 기간인 지난 24일부터 26일까지 2027년도 경상북도교육비특별회계 예산안과 기금운용계획안을 심사해 각각 수정가결과 원안가결했다. 교육위는 세출예산 36개 항목에서 33억 8672만 1000원을 삭감해 일반예비비로 돌렸다. 이에 따라 전체 예산 규모는 경북교육청이 제출한 5조 8447억 원으로 유지됐다."
+        }
+      ]
+    },
+    {
+      "id": "C063",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아주경제"
+      ],
+      "articles": [
+        {
+          "title": "안민석 교육감, 교육부 교권보호 법 개정 방침 환영...국회 입법 촉구",
+          "publisher": "아주경제",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T17:03+09:00",
+          "dateOnly": false,
+          "url": "https://www.ajunews.com/view/20261127154900879",
+          "direct": true,
+          "summary": "안민석 경기도교육감이 교원의 정당한 교육활동과 생활지도를 원칙적으로 아동학대 규정 적용 대상에서 제외하고 정서적 학대 기준을 법률에 명시하겠다는 교육부의 방침을 환영하며 국회의 신속한 입법과 교육부의 변화를 촉구했다. 안민석 교육감은 26일 자신의 사회관계망서비스(SNS)를 통해 ‘만시지탄(晩時之歎)이지만, 환영합니다’라는 제목의 글을 올리고 교육부의 교권 ..."
+        }
+      ]
+    },
+    {
+      "id": "C064",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴시스"
+      ],
+      "articles": [
+        {
+          "title": "법무부, 100년 방치된 '미등기 사정 토지' 정비…특별법 제정 간담회",
+          "publisher": "뉴시스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:56+09:00",
+          "dateOnly": false,
+          "url": "https://www.newsis.com/view/NISX20261127_0003886476",
+          "direct": true,
+          "summary": "[서울=뉴시스]박선정 기자 = 법무부가 100년 이상 방치된 63만 필지의 '미등기 사정 토지'에 대한 특별법 제정에 나선다. 법무부는 27일 서울 종로구 정부서울청사에서 '미등기 사정 토지 정비를 위한 특별법' 제정 추진 간담회를 열었다고 밝혔다. 미등기 사정 토지는 일제강점기 토지 조사 당시 소유자가 정해졌지만 소유자의 사망이나 월북 등의 이유로 100 ..."
+        }
+      ]
+    },
+    {
+      "id": "C065",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "연합뉴스"
+      ],
+      "articles": [
+        {
+          "title": "강원도의회, 내년 교육예산 예비 심사 마무리…224억여원 삭감",
+          "publisher": "연합뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:41+09:00",
+          "dateOnly": false,
+          "url": "https://www.yna.co.kr/view/AKR20261127120800062",
+          "direct": true,
+          "summary": "(춘천=연합뉴스) 양지웅 기자 = 강원특별자치도의회 교육위원회는 도 교육청이 제출한 총 3조9천653억3천800만원 규모의 내년도 교육비 특별회계 세입·세출 예산안 및 기금운용 계획안에 대한 예비 심사를 마무리했다고 27일 밝혔다."
+        }
+      ]
+    },
+    {
+      "id": "C066",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "unipress.co.kr"
+      ],
+      "articles": [
+        {
+          "title": "국립대 39곳 양성평등 평가…제주대 등 10개교 ‘우수’",
+          "publisher": "unipress.co.kr",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:22+09:00",
+          "dateOnly": false,
+          "url": "https://www.unipress.co.kr/news/articleView.html?idxno=15696",
+          "direct": true,
+          "summary": "전국 국립대학 39곳의 양성평등 추진 실적을 평가한 결과 제주대와 국립경국대, 공주교대 등 10곳이 ‘우수’ 등급을 받았다. 서울대와 부산대 등 19곳은 ‘보통’ 등급을, 충남대 등 10곳은 가장 낮은 ‘노력’ 등급을 받았다.교육부는 27일 서울 엘타워에서 '국립대학 양성평등 추진 성과공유회'를 열고, 국립대학 및 국립대학법인 39개교의 ‘양성평등 조치계획 ..."
+        }
+      ]
+    },
+    {
+      "id": "C067",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스핌"
+      ],
+      "articles": [
+        {
+          "title": "교육부, AI 중점학교 2028년 2000개 목표…성과 공유·시상식",
+          "publisher": "뉴스핌",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:20+09:00",
+          "dateOnly": false,
+          "url": "https://www.newspim.com/news/view/20261127000063",
+          "direct": true,
+          "summary": "[서울=뉴스핌] 송주원 기자 = 교육부는 오는 28일 서울 성북구 고려대 인촌기념관에서 '2026년 인공지능(AI) 중점학교 성과공유회'를 열고 전국 1141개교의 운영 성과와 우수 수업 사례를 공유한다고 27일 밝혔다.AI 중점학교는 초·중등 단 ..."
+        }
+      ]
+    },
+    {
+      "id": "C068",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스핌"
+      ],
+      "articles": [
+        {
+          "title": "한수원, 체코 원전사업 '가속'…발주사와 현지 협력 강화",
+          "publisher": "뉴스핌",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:20+09:00",
+          "dateOnly": false,
+          "url": "https://www.newspim.com/news/view/20261127000932?sicode=01",
+          "direct": true,
+          "summary": "[세종=뉴스핌] 최영수 선임기자 = '시공사 교체'로 홍역을 치른 한국수력원자력이 체코 두코바니원전 건설사업에 속도를 높이고 있다.한국수력원자력(사장 김회천)은 최일경 사업총괄부사장이 지난 24일부터 27일까지(현지시간) 체코를 방문해 체코 원전사업을 점점했다 ..."
+        }
+      ]
+    },
+    {
+      "id": "C069",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "주간한국 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "도성훈 인천교육감, 미래 교육 두 축 제시…재정 안정과 인간 판단력",
+          "publisher": "주간한국 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T16:15+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EB%8F%84%EC%84%B1%ED%9B%88-%EC%9D%B8%EC%B2%9C%EA%B5%90%EC%9C%A1%EA%B0%90-%EB%AF%B8%EB%9E%98-%EA%B5%90%EC%9C%A1-%EB%91%90-%EC%B6%95-%EC%A0%9C%EC%8B%9C-%EC%9E%AC%EC%A0%95-%EC%95%88%EC%A0%95%EA%B3%BC-%EC%9D%B8%EA%B0%84-%ED%8C%90%EB%8B%A8%EB%A0%A5/ar-AA2il9M2",
+          "direct": false,
+          "summary": "[경기인천본부=주간한국 최연훈 기자] 인공지능이 지식을 전달하는 시대에 학교는 무엇을 가르쳐야 하며, 변화하는 교육을 뒷받침할 재원은 어떻게 마련해야 할까.도성훈 인천광역시교육감이 전국 교육 수장들과 함께 이러한 교육계의 당면 과제에 대한 해법 찾기에 나섰다.26일 인천 송도센트럴파크호텔에서 열린 대한민국교육감협의회 제110차 총회에는 전국 16개 시·도교 ..."
+        }
+      ]
+    },
+    {
+      "id": "C070",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "seoultimes"
+      ],
+      "articles": [
+        {
+          "title": "이중근 부영그룹 회장, 창신대 학교법인 우정학원 이사장 취임",
+          "publisher": "seoultimes",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T15:44+09:00",
+          "dateOnly": false,
+          "url": "https://www.seoultimes.news/news/article.html?no=2000102813",
+          "direct": true,
+          "summary": "[서울타임즈뉴스 = 허성미 기자] 창신대학교를 운영하는 학교법인 우정학원은 이사회를 열고 신희범 전 이사장의 후임으로 이중근 부영그룹 회장을 선임했다고 27일 밝혔다. 이 회장의 이사장 취임은 학령인구 감소와 급변하는 교육 환경에 신속히 대처하고 부영그룹이 2019년 창신대 재정기여자로 참여한 이후 펼쳐온 교육사업에 힘을 싣기 위한 것이다. 부영그룹은 창신 ..."
+        }
+      ]
+    },
+    {
+      "id": "C071",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "호남교육신문"
+      ],
+      "articles": [
+        {
+          "title": "전남광주특별시교육청 ‘유보통합사례 공유’ 현장 안착 모색",
+          "publisher": "호남교육신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T14:49+09:00",
+          "dateOnly": false,
+          "url": "https://ihopenews.com/news/articleView.html?idxno=258112",
+          "direct": true,
+          "summary": "전남광주통합특별시교육청(교육감 김대중)이 유보통합 시범사업의 현장 실천 경험을 공유하고 내년도 사업 개편 방향을 안내하는 등 현장 중심의 유보통합 기반 강화에 나섰다.전남광주특별시교육청은 27일 영암에서 어린이집, 유치원, 초등학교 및 유보통합 관계자 등 200여 명이 참석한 가운데 ‘유보통합 시범사업 사례나눔의 날’을 개최했다.이번 행사는 지난 1년간 교 ..."
+        }
+      ]
+    },
+    {
+      "id": "C072",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "M이코노미뉴스"
+      ],
+      "articles": [
+        {
+          "title": "정부, 스마트안경 탐지 기술 상용화 추진...AI 시험 부정행위 대응 강화",
+          "publisher": "M이코노미뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T14:32+09:00",
+          "dateOnly": false,
+          "url": "https://www.m-economynews.com/news/article.html?no=73678",
+          "direct": true,
+          "summary": "인공지능(AI)을 활용한 시험 부정행위가 국가적 문제로 떠오른 가운데 정부가 스마트안경 탐지 기술 개발을 완료하고 상용화를 추진하고 있다. 다만 인터넷 연결 없이 기기 자체에서 AI를 구동하는 ‘온디바이스 AI’를 활용한 부정행위에 대해서는 추가적인 기술 개발이 필요한 것으로 나타났다. 최은옥 교육부 장관 권한대행은 27일 국회 교육위원회 전체회의에서 고민 ..."
+        }
+      ]
+    },
+    {
+      "id": "C073",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "공생공사닷컴"
+      ],
+      "articles": [
+        {
+          "title": "자치인재원, 장기교육과정 389명 수료식",
+          "publisher": "공생공사닷컴",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T14:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.public25.com/news/articleView.html?idxno=59187",
+          "direct": true,
+          "summary": "퍼블릭타임스=행정안전부 지방자치인재개발원은 27일 전북도 완주군 이서면 반교로에 위치한 자치인재원 대강당에서 지방공무원 389명에 대한 ‘2026년 장기교육과정’ 수료식을 개최했다고 밝혔다. 고위정책과정 63명, 고급리더과정 123명, 중견리더과정 131명, 지방의회리더과정 7명, 글로벌리더과정 22명, 여성리더양성과정 43명으로 나뉜다."
+        }
+      ]
+    },
+    {
+      "id": "C074",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "포쓰저널"
+      ],
+      "articles": [
+        {
+          "title": "삼척시, 산학협력으로 지역인재 취업 기회 확대",
+          "publisher": "포쓰저널",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T13:47+09:00",
+          "dateOnly": false,
+          "url": "https://www.4th.kr/news/articleView.html?idxno=2122846",
+          "direct": true,
+          "summary": "삼척시가 지역 대학, 발전기업과 협력해 발전산업 전문인력 양성에 힘쓰고 있다.발전기업의 인력 수요와 대학의 교육과정을 연계해 지역인재의 취업 기회를 확대하기 위한 사업이다.삼척시는 '발전분야 전문인력 양성프로그램'의 일환으로 26일 강원대학교 삼척캠퍼스 학생들을 대상으로 삼척블루파워 발전소 현장견학을 실시했다고 밝혔다.이번 프로그램은 지난 9월 16일 삼척 ..."
+        }
+      ]
+    },
+    {
+      "id": "C075",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "베리타스알파"
+      ],
+      "articles": [
+        {
+          "title": "광주여자대학교 초등특수교육과, 졸업생 특수교사 7명 초청 특강..'선배에게 듣는 특수교사의 하루'",
+          "publisher": "베리타스알파",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T13:16+09:00",
+          "dateOnly": false,
+          "url": "https://www.veritas-a.com/news/articleView.html?idxno=639763",
+          "direct": true,
+          "summary": "[베리타스알파=김하연 기자] 광주여자대학교 초등특수교육과가 재학생의 현장 실무역량 강화와 진로 탐색을 돕기 위해 졸업생 초청 특강 시리즈를 열었다. 11일부터 26일까지 '선배에게 듣는, 특수교사의 하루'를 주제로 진행했다고 27일 밝혔다.특강에는 여러 특수교육 현장에서 일하는 졸업생 ..."
+        }
+      ]
+    },
+    {
+      "id": "C076",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아주경제"
+      ],
+      "articles": [
+        {
+          "title": "전남광주교육청, 학교업무 경감 우수사례 공유…현장 중심 지원체계 강화",
+          "publisher": "아주경제",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T13:02+09:00",
+          "dateOnly": false,
+          "url": "https://www.ajunews.com/view/20261127115623191",
+          "direct": true,
+          "summary": "> 전남광주통합특별시교육청이 교직원의 행정업무 부담을 줄이고 교육활동에 전념할 수 있는 학교 환경 조성을 위해 현장 중심의 학교지원체계 강화에 나섰다. 전남광주통합특별시교육청 (교육감 김대중)은 26일부터 27일까지 이틀간 여수에서 ‘학교종합지원센터 연찬회’를 개최하고 학교업무 경감 우수사례 공유와 실효성 있는 지원방안 마련에 나섰다고 밝혔다. 이번 연찬회 ..."
+        }
+      ]
+    },
+    {
+      "id": "C077",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "연합뉴스"
+      ],
+      "articles": [
+        {
+          "title": "교육부, AI 중점학교 성과공유회 개최…우수사례 시상도",
+          "publisher": "연합뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T13:01+09:00",
+          "dateOnly": false,
+          "url": "https://www.yna.co.kr/view/AKR20261127061700530",
+          "direct": true,
+          "summary": "(세종=연합뉴스) 고상민 기자 = 교육부는 28일 고려대학교 인촌기념관에서 '2026년 인공지능(AI) 중점학교 성과공유회'를 개최한다고 27일 밝혔다. 성과공유회에는 전국 'AI 중점학교' 교원과 관리자, 시도교육청 담당자 등 약 700명이 참석해 초·중등학교의 AI·정보교육 확대를 위한 주요 운영 성과를 공유한다. AI 중점학교는 초·중등학교의 AI·정 ..."
+        }
+      ]
+    },
+    {
+      "id": "C078",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "제주도민일보"
+      ],
+      "articles": [
+        {
+          "title": "제주도·교육청 2027년도 예산 대폭 손질",
+          "publisher": "제주도민일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T12:29+09:00",
+          "dateOnly": false,
+          "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402808",
+          "direct": true,
+          "summary": "[제주도민일보 최병근 기자] 제주도가 제출한 예산안을 제주도의회 각 상임위원회가 계수조정을 마쳤다. 제주도의회는 26일 오후까지 계수조정을 마치고 최종 결과를 27일 오전 공개했다. 행정자치위원회는 70개 사업에서 126억4100만원을 감액했다. 주요 감액사업과 금액을 보면 직원용 임차관사 보증금 지원 5억원, 제2청사 주차장 및 외부공간 개선사업 2억원, ..."
+        }
+      ]
+    },
+    {
+      "id": "C079",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "티티엘뉴스"
+      ],
+      "articles": [
+        {
+          "title": "충북도교육청, 학교 지원 중심 조직개편...안전총괄과 신설",
+          "publisher": "티티엘뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T11:31+09:00",
+          "dateOnly": false,
+          "url": "https://www.ttlnews.com/news/articleView.html?idxno=3166533",
+          "direct": true,
+          "summary": "먼저, 본청 조직은 학교 안전·안심 기능을 강화하는 방향으로 재편한다. 기존 기획국은 기획안전국으로, 교육국은 교육안심국으로 변경하고, 교육활동 보호와 학교안전, 보건·급식 기능을 연계한 안전총괄과를 신설한다."
+        }
+      ]
+    },
+    {
+      "id": "C080",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "스페셜타임스"
+      ],
+      "articles": [
+        {
+          "title": "시립금천청소년센터, 4학년 대상 디지털 탐정 수업·만족도 4.77점",
+          "publisher": "스페셜타임스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T11:20+09:00",
+          "dateOnly": false,
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490918",
+          "direct": true,
+          "summary": "시립금천청소년센터(관장 임종화)는 11월 16일 천왕초등학교 4학년 빛반·들반·샘반을 대상으로 교과 연계 프로그램 ‘디지털 약속 프로젝트’를 진행했다. 친구 사진을 단체 채팅방에 올리거나 인공지능(AI) 답변을 참고하는 일이 일상화되면서, 디지털 공간에서도 타인의 의사를 존중하고 정보 ..."
+        }
+      ]
+    },
+    {
+      "id": "C081",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "hnlife.kr"
+      ],
+      "articles": [
+        {
+          "title": "대전시교육청, 유보통합 실행 기반 강화 ‘영유아 도서 지원 사업’ 도서 보급 실시",
+          "publisher": "hnlife.kr",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T10:28+09:00",
+          "dateOnly": false,
+          "url": "https://www.hnlife.kr/news/articleView.html?idxno=349753",
+          "direct": true,
+          "summary": "[코리아방송 최병열 기자] 대전시교육청은 유보통합 실행 기반 강화 사업의 일환으로 어린이집 도서 지원 사업을 추진하고, 0~2세 영아가 재원 중인 어린이집에 도서 배송을 시작한다고 밝혔다. 이번 사업은 관내 0~2세 영아가 재원 중인 어린이집 568개소를 대상으로 연령별 발달에 적합한 도서 각 30권을 지원하는 사업이다. 영유아기부터 그림책을 친숙하게 접하 ..."
+        }
+      ]
+    },
+    {
+      "id": "C082",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "파이낸셜뉴스"
+      ],
+      "articles": [
+        {
+          "title": "김석준 부산교육감, '교육재정 상생안' 학부모 설득 나서",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T10:24+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202611270924502625",
+          "direct": true,
+          "summary": "(부산=뉴스1) 임순택 기자 = 김석준 부산시교육감은 정부의 지방교육재정교부금 제도 개편에 따른 교육 현장의 우려와 안정적인 재정 확보의 필요성을 알리기 위해 학부모들에게 가정통신문을 발송했다고 26일 부산시교육청이 밝혔다."
+        }
+      ]
+    },
+    {
+      "id": "C083",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아시아투데이"
+      ],
+      "articles": [
+        {
+          "title": "정근식 교육감협의회장 “아이들 교육재정 지켜달라”…국회에 4대 요구",
+          "publisher": "아시아투데이",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T10:04+09:00",
+          "dateOnly": false,
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261127000853159",
+          "direct": true,
+          "summary": "대한민국교육감협의회가 지방교육재정교부금 개편안과 관련해 교부금 산정 기준액 현실화와 2026년 정산분 보장 등 4대 요구사항을 국회에 제시했다. 국회 법안 심사 기한을 나흘 앞두고 안정적인 교육재정을 확보해 학교 운영과 학생들의 배움을 지켜야 한다는 취지다.협의회는 2.."
+        }
+      ]
+    },
+    {
+      "id": "C084",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "교육언론[창]"
+      ],
+      "articles": [
+        {
+          "title": "조용식 울산교육감, 기간제 교원 임용 시도 자율성 확대 제안",
+          "publisher": "교육언론[창]",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T08:12+09:00",
+          "dateOnly": false,
+          "url": "https://www.educhang.co.kr/news/articleView.html?idxno=10466",
+          "direct": true,
+          "summary": "울산시교육청은 조용식 교육감이 26일 대한민국교육감협의회 총회에서 중등 교과 교사 수급 불균형 해소를 위해 시도교육청이 기간제 교사를 자체 임용할 수 있도록 제도 개선을 제안했다고 밝혔다.조 교육감은 이날 인천 송도에서 열린 '제110회 교육감협의회 총회'에 참석해 이 같이 제안했다."
+        }
+      ]
+    },
+    {
+      "id": "C085",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아이뉴스24 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "“충북자치연수원 제천시 이전, 매년 경제효과 100억”",
+          "publisher": "아이뉴스24 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T08:02+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EC%B6%A9%EB%B6%81%EC%9E%90%EC%B9%98%EC%97%B0%EC%88%98%EC%9B%90-%EC%A0%9C%EC%B2%9C%EC%8B%9C-%EC%9D%B4%EC%A0%84-%EB%A7%A4%EB%85%84-%EA%B2%BD%EC%A0%9C%ED%9A%A8%EA%B3%BC-100%EC%96%B5/ar-AA2ilwQ2",
+          "direct": false,
+          "summary": "충북도자치연수원 제천시 이전으로 지역에 매년 100억원에 가까운 경제 활성화 효과가 기대된다는 분석이 나왔다.충북도자치연수원은 27일 회의실에서 김종기 원장과 정진자 제천부시장, 충북개발공사 등 관계기관이 참석한 ..."
+        }
+      ]
+    },
+    {
+      "id": "C086",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아이뉴스24 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "대전교육청, AI·디지털 수업혁신 성과 공유…일반학교 확산 추진",
+          "publisher": "아이뉴스24 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T07:47+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EC%A0%84%EA%B5%90%EC%9C%A1%EC%B2%AD-ai-%EB%94%94%EC%A7%80%ED%84%B8-%EC%88%98%EC%97%85%ED%98%81%EC%8B%A0-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EC%9C%A0-%EC%9D%BC%EB%B0%98%ED%95%99%EA%B5%90-%ED%99%95%EC%82%B0-%EC%B6%94%EC%A7%84/ar-AA2iklJu",
+          "direct": false,
+          "summary": "[아이뉴스24 강일 기자] 대전시교육청이 AI·디지털 활용 선도학교의 수업 혁신 사례를 공유하고 일반학교 확산에 나섰다. 대전시교육청은 27일 대전컨벤션센터에서 대전미래교육박람회와 연계해 'AI·Digital Edu Trip 2026' 성과공유회를 개최했다. 올해 운영한 AI ..."
+        }
+      ]
+    },
+    {
+      "id": "C087",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "세계일보"
+      ],
+      "articles": [
+        {
+          "title": "AI커닝 대응 서·논술형 확대… ‘평가전문교사제’ 띄운 충북",
+          "publisher": "세계일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-11-27T07:00+09:00",
+          "dateOnly": false,
+          "url": "https://www.segye.com/newsView/20261126515990",
+          "direct": true,
+          "summary": "내신과 대학수학능력시험 등 각종 시험·평가에서 인공지능(AI)을 활용한 부정행위 논란이 일고 있는 가운데 충북도교육청이 서·논술형 평가 확대를 위한 ‘평가전문교사제’ 도입을 제안했다. 도교육청은 26일 인천 송도에서 열린 ‘제110회 대한민국교육감협의회 총회’에서 서·논술형 평가 확대에 따른 평가전문교사제 도입 정책연구 결과를 발표했다. 이번 제안은 도교육 ..."
+        }
+      ]
+    }
+  ]
+}
