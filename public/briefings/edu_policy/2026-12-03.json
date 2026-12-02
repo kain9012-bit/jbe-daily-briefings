@@ -1,0 +1,100 @@
+{
+  "briefing": "edu_policy",
+  "title": "교육정책 동향 브리핑",
+  "date": "2026-12-03",
+  "dateLabel": "2026.12.03.(목)",
+  "window": {
+    "start": "2026-12-02T07:00+09:00",
+    "end": "2026-12-03T07:00+09:00",
+    "hours": 24
+  },
+  "generatedAt": "2026-12-03T07:08+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 3,
+    "prompt": 44812,
+    "completion": 16334,
+    "total": 61146
+  },
+  "stats": {
+    "raw": 891,
+    "official": 0,
+    "inWindow": 672,
+    "excludedByRule": 11,
+    "unique": 523,
+    "clusters": 341,
+    "failedQueries": 0,
+    "sources": {
+      "news": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C008",
+      "title": "교육계 반발 속… 교부금 55년 만에 내국세 연동 폐지 수순",
+      "publisher": "세계일보",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-02T19:40+09:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10b0x3d2VJcmxuNXE3MVBoSld2TElkWE9xVUVDdTZYZUc1cFd5VHhIQjZfaUo4YTROWjNZVXQwRV8zRDVVdlN2cllPMVBGc08zenBvMHpsVTg4UzlvWnZWNjVUYkpwckFselRv0gFUQVVfeXFMTTJoRUthaXViVGNsaHVmLWtXOWR5cElxTERwX09zZk9GY3Rtbnd1S09jOXFwLUtGbWhoNGR6OWk5VGNGOUJVbktkdS1wX095V0V2Z3g5?oc=5",
+      "relatedCount": 8,
+      "headline": "지방교육재정교부금 내국세 연동제 55년 만에 폐지",
+      "stars": 3
+    },
+    {
+      "clusterId": "C010",
+      "title": "교육감협의회, 교육재정 개편 반발…11조 7,000억 교부금 정산 촉구",
+      "publisher": "newswhoplus",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-02T23:00+09:00",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=76085",
+      "relatedCount": 5,
+      "headline": "전국시도교육감협의회 지방교육재정 개편 반발 및 대책 촉구",
+      "stars": 3
+    },
+    {
+      "clusterId": "C017",
+      "title": "세종 중학교 피습에…교육부, 학교 방문예약 의무화 추진",
+      "publisher": "뉴스핌",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-02T14:44+09:00",
+      "url": "https://www.newspim.com/news/view/20261202000679",
+      "relatedCount": 4,
+      "headline": "교육부 세종 중학교 피습 사건 후속 학교안전 강화 방안 보고",
+      "stars": 3
+    },
+    {
+      "clusterId": "C001",
+      "title": "'수능 부정행위' 최대 10년 응시 제한…국회 교육위 통과",
+      "publisher": "더팩트",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-02T12:44+09:00",
+      "url": "https://news.tf.co.kr/read/ptoday/2395938.htm",
+      "relatedCount": 16,
+      "headline": "수능 중대 부정행위자 응시 제한 최대 10년 법안 교육위 통과",
+      "stars": 2
+    },
+    {
+      "clusterId": "C014",
+      "title": "농림축산식품부·교육부, 농어촌유학 활성화 토론회(포럼) 공동 개최",
+      "publisher": "서울Pn",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-02T04:06+09:00",
+      "url": "https://go.seoul.co.kr/news/prnewsView.php?id=460187",
+      "relatedCount": 5,
+      "headline": "교육부 농식품부 농어촌유학 활성화 공동 토론회 개최",
+      "stars": 2
+    }
+  ],
+  "text": "📚 교육정책 동향 브리핑\n2026.12.03.(목)\n\n📌 오늘 한 줄\n지방교육재정교부금 내국세 연동 폐지 및 학교 안전·대입 부정행위 규제 강화 국회·정부 동향\n\n🏷 키워드\n#지방교육재정 #학교안전 #수능부정행위 #농어촌유학\n\n📈 정책 흐름\n지방교육재정교부금의 내국세 연동제 폐지로 교육 재정의 구조적 변화가 본격화되는 가운데, 학교 안전망 강화와 대입 공정성 확보를 위한 법적·제도적 정비가 신속히 추진됨. 아울러 학령인구 감소에 대응하여 농어촌유학 등 지역 교육 활성화를 위한 부처 간 협력이 확대되는 흐름임.\n\n⭐⭐⭐ ① 지방교육재정교부금 내국세 연동제 55년 만에 폐지\n(세계일보, 12.2.)\n기사 핵심\n• 국회 본회의에서 지방교육재정교부금법 등 교육재정 3법 개정안 의결\n• 내국세의 20.79%를 자동 배정하던 방식에서 명목 국내총생산 증가율과 학령인구 변화율을 반영하는 방식으로 산정 기준 변경\n📌 왜 중요한가\n• 학령인구 감소를 이유로 한 교육재정 축소 우려와 교육계의 강한 반발 직면\n• 시도교육청의 안정적인 재원 확보 및 중장기 재정 계획 수립에 직접적인 영향 초래\n🔗 https://news.google.com/rss/articles/CBMia0FVX3lxTE10b0x3d2VJcmxuNXE3MVBoSld2TElkWE9xVUVDdTZYZUc1cFd5VHhIQjZfaUo4YTROWjNZVXQwRV8zRDVVdlN2cllPMVBGc08zenBvMHpsVTg4UzlvWnZWNjVUYkpwckFselRv0gFUQVVfeXFMTTJoRUthaXViVGNsaHVmLWtXOWR5cElxTERwX09zZk9GY3Rtbnd1S09jOXFwLUtGbWhoNGR6OWk5VGNGOUJVbktkdS1wX095V0V2Z3g5?oc=5\n\n⭐⭐⭐ ② 전국시도교육감협의회 지방교육재정 개편 반발 및 대책 촉구\n(newswhoplus, 12.2.)\n기사 핵심\n• 대한민국시도교육감협의회에서 지방교육재정 개편에 대한 유감 표명 및 입장문 발표\n• 지난해 미정산액 923억 원과 올해 정산 예상액 약 11조 7천억 원에 대한 지급 대책 마련 요구\n• 교직원 인건비, 급식 인력 확충 등 국가 정책에 따른 필수 교육경비의 정부 부담 촉구\n📌 왜 중요한가\n• 교부금 정산분 미지급 시 학교 운영 및 교육환경 개선 재원의 심각한 축소 우려\n• 미래대응기금의 초중등 교육 지원 근거를 법률에 명시하도록 요구하는 등 교육청 재정 방어 필요성 증대\n🔗 https://www.newswhoplus.com/news/articleView.html?idxno=76085\n\n⭐⭐⭐ ③ 교육부 세종 중학교 피습 사건 후속 학교안전 강화 방안 보고\n(뉴스핌, 12.2.)\n기사 핵심\n• 학교 방문예약제 의무화 및 외부인 대상 금속탐지기 검사 도입을 위한 법적 근거 마련 추진\n• 재난안전관리 특별교부금을 활용한 지능형 출입통제 설비, 경찰 직통 비상벨, CCTV 설치 지원\n• 학교보안관 전 학교 배치 및 배움터지킴이 확대, 연내 학교별 출입관리 현황 전수조사 실시\n📌 왜 중요한가\n• 외부인 무단 침입에 따른 교직원 사망 사고 재발 방지를 위한 강력한 출입 통제 조치 요구\n• 학교 현장의 보안 인력 확보 및 안전 인프라 구축을 위한 교육청 차원의 예산·행정 지원 시급\n🔗 https://www.newspim.com/news/view/20261202000679\n\n⭐⭐ ④ 수능 중대 부정행위자 응시 제한 최대 10년 법안 교육위 통과\n(더팩트, 12.2.)\n기사 핵심\n• 국회 교육위원회에서 수능 중대 부정행위자의 응시 자격을 최대 10년간 제한하는 고등교육법 개정안 의결\n• 대리시험, 문제 사전 유출, IT 기기 및 인공지능 활용 답안 작성 등을 중대 부정행위로 규정하여 제재 수위 차등화\n• 고의·중과실 없는 감독관이 소송 등의 대상이 될 경우 법률 상담 및 소송 대리 등 지원 의무화\n📌 왜 중요한가\n• 첨단 기기를 악용한 부정행위 차단으로 대입 시험의 공정성과 신뢰도 회복 도모\n• 시험 감독관에 대한 법적 보호 조치 의무화로 교원의 감독 업무 부담 및 심리적 위축 완화 기대\n🔗 https://news.tf.co.kr/read/ptoday/2395938.htm\n\n⭐⭐ ⑤ 교육부 농식품부 농어촌유학 활성화 공동 토론회 개최\n(서울Pn, 12.2.)\n기사 핵심\n• 정부세종컨벤션센터에서 농어촌학교와 지역의 지속 가능한 미래를 주제로 공동 포럼 개최\n• 최근 2년 새 참여 학생 수가 약 2.8배 이상 급증함에 따라 안정적인 운영 지원 방안 모색\n• 지자체, 교육청, 학교, 마을 공동체 간의 협력 체계 구축 및 현장 애로사항 개선 과제 논의\n📌 왜 중요한가\n• 학령인구 감소 지역의 학교 폐교 위기 극복 및 도시 학생 대상 대안적 교육 기회 제공\n• 지자체와 교육청의 유기적 협력을 통한 정주 여건 개선 및 재정 지원 모델 정립 필요\n🔗 https://go.seoul.co.kr/news/prnewsView.php?id=460187\n\n💡 인사이트\n• 지방교육재정교부금 산정 방식 개편에 대응하여 자체 재원 분석 및 중장기 재정 운용 계획의 전면 재검토 필요\n• 학교 방문예약제 의무화 및 금속탐지기 도입 등 강화되는 학교 안전 대책의 현장 안착을 위한 예산 확보 및 가이드라인 정비 추진\n• 농어촌유학 활성화를 위해 지자체와의 협력 체계를 강화하고 정주 여건 개선 및 프로그램 다양화 방안 마련\n"
+}
