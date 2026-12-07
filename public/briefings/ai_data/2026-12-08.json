@@ -1,0 +1,102 @@
+{
+  "briefing": "ai_data",
+  "title": "AI·데이터 브리핑",
+  "date": "2026-12-08",
+  "dateLabel": "2026.12.08.(화)",
+  "window": {
+    "start": "2026-12-07T07:00+09:00",
+    "end": "2026-12-08T07:00+09:00",
+    "hours": 24
+  },
+  "generatedAt": "2026-12-08T07:11+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 2,
+    "prompt": 37098,
+    "completion": 11432,
+    "total": 48530
+  },
+  "stats": {
+    "raw": 1258,
+    "official": 14,
+    "inWindow": 1077,
+    "excludedByRule": 9,
+    "unique": 900,
+    "clusters": 541,
+    "failedQueries": 0,
+    "sources": {
+      "news": true,
+      "korea_kr": true,
+      "edu_news_alert": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C008",
+      "title": "내 개인정보는 내 뜻대로, 내년 2월부터 본인전송요구권 민간 전 분야 본격 시행!",
+      "publisher": "개인정보보호위원회",
+      "org": "개인정보보호위원회",
+      "kind": "official",
+      "published": "2026-12-07T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792519",
+      "relatedCount": 12,
+      "headline": "마이데이터 본인전송요구권 민간 전 분야 확대 시행",
+      "stars": 3
+    },
+    {
+      "clusterId": "C028",
+      "title": "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다",
+      "publisher": "과학기술정보통신부",
+      "org": "과학기술정보통신부",
+      "kind": "official",
+      "published": "2026-12-07T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792608",
+      "relatedCount": 4,
+      "headline": "정부 기술 창업기업의 AI 기반 공공 서비스 혁신",
+      "stars": 3
+    },
+    {
+      "clusterId": "C021",
+      "title": "AI 활용 부정행위 방지 가이드라인 배포, 공공기관 채용시험 대응 강화",
+      "publisher": "재정경제부",
+      "org": "재정경제부",
+      "kind": "official",
+      "published": "2026-12-07T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792619",
+      "relatedCount": 5,
+      "headline": "공공기관 채용시험 AI 부정행위 방지 가이드라인 배포",
+      "stars": 2
+    },
+    {
+      "clusterId": "C029",
+      "title": "현장의 아이디어가 인공지능(AI)을 만나 재난안전의 미래를 바꾸다",
+      "publisher": "행정안전부",
+      "org": "행정안전부",
+      "kind": "official",
+      "published": "2026-12-07T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792491",
+      "relatedCount": 4,
+      "headline": "현장 공무원 직접 개발 AI 재난안전 시스템 확산",
+      "stars": 2
+    },
+    {
+      "clusterId": "C005",
+      "title": "조달청, 2027년도 예산 3,749억원 확정",
+      "publisher": "조달청",
+      "org": "조달청",
+      "kind": "official",
+      "published": "2026-12-07T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792505",
+      "relatedCount": 13,
+      "headline": "조달청 내년 예산 확정 및 공공조달 AI 전환 투자",
+      "stars": 2
+    }
+  ],
+  "text": "📚 AI·데이터 브리핑\n2026.12.08.(화)\n\n📌 오늘 한 줄\n마이데이터 민간 확대와 공공 부문 AI 도입 및 보안 가이드라인 제정 본격화\n\n🏷 키워드\n#마이데이터 #공공AI #개인정보보호 #행정혁신\n\n📈 정책 흐름\n정부의 마이데이터 제도 민간 전 분야 확대와 공공 행정 현장의 AI 기술 실증 및 예산 지원 강화 추세. AI 기술 악용 부정행위 방지와 안전한 데이터 활용을 위한 가이드라인 제정 등 제도적 보완 장치 마련 병행.\n\n⭐⭐⭐ ① 마이데이터 본인전송요구권 민간 전 분야 확대 시행\n(개인정보보호위원회, 12.7.)\n기사 핵심\n• 내년 2월 20일부터 기존 보건의료, 통신, 에너지 분야에 적용되던 본인전송요구권이 민간 전 분야로 본격 확대\n• 매출액 1,800억 원 초과 및 100만 명 이상 정보주체 개인정보 보유 기업 등이 전송 요구 대응 의무 대상으로 지정\n📌 왜 중요한가\n• 개인정보 주체의 권리 강화와 함께 교육행정 영역에서도 마이데이터 연계 서비스 개발 및 정보 주체 권리 보장 체계 마련 필요성 증대\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792519\n\n⭐⭐⭐ ② 정부 기술 창업기업의 AI 기반 공공 서비스 혁신\n(과학기술정보통신부, 12.7.)\n기사 핵심\n• 과학기술정보통신부 주관 GovTech 창업경진대회에서 맞춤형 돌봄 지도 CareOS와 연안 안전 관제 서비스 등 우수사례 선정\n• 안산시청의 28개 언어 지원 다국어 행정 민원 솔루션 실증을 통해 민원 처리 시간을 기존 15분에서 3분으로 단축\n📌 왜 중요한가\n• 인공지능과 공공데이터를 결합한 돌봄 수요 분석 및 다국어 민원 처리 등 교육행정 서비스 혁신을 위한 벤치마킹 모델 제시\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792608\n\n⭐⭐ ③ 공공기관 채용시험 AI 부정행위 방지 가이드라인 배포\n(재정경제부, 12.7.)\n기사 핵심\n• 재정경제부가 공공기관 채용시험 내 AI 기술 악용 부정행위 대응을 위한 가이드라인 배포 및 후속대책 추진\n• 시험장 내 금속탐지 및 전파탐지 강화와 함께 부정행위 방지 성과를 공공기관 경영평가에 반영 예정\n📌 왜 중요한가\n• 교육청 주관 채용시험 및 평가 업무에서 발생 가능한 첨단 기기 활용 부정행위 예방과 시험 공정성 확보 방안 마련의 시급성 환기\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792619\n\n⭐⭐ ④ 현장 공무원 직접 개발 AI 재난안전 시스템 확산\n(행정안전부, 12.7.)\n기사 핵심\n• 행정안전부가 생성형 AI 기반 코딩 도구를 활용해 현장 공무원이 직접 개발한 재난안전 업무시스템 경진대회 개최\n• 드론 구조대상자 자동 탐지 및 사회재난 피해지원 대응자료 통합관리시스템 등 최종 4개 우수사례 선정 및 시상\n📌 왜 중요한가\n• 전문 개발자 없이도 현장 담당자가 AI를 활용해 행정 문제를 해결하는 상향식 디지털 혁신의 가능성 확인\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792491\n\n⭐⭐ ⑤ 조달청 내년 예산 확정 및 공공조달 AI 전환 투자\n(조달청, 12.7.)\n기사 핵심\n• 조달청 2027년도 예산이 올해 대비 26.1% 증가한 3,749억 원으로 국회 본회의에서 최종 확정\n• 혁신제품 시범구매 예산을 1,130억 원으로 확대하고 공공조달의 AI 및 디지털 전환에 재정 집중 투입\n📌 왜 중요한가\n• 교육행정 시스템 및 학교 현장에 필요한 혁신 기술 제품의 공공조달 기회 확대와 AI 기반 조달 서비스 도입 기반 마련\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792505\n\n💡 인사이트\n• 마이데이터 민간 확대에 발맞추어 교육행정 데이터의 안전한 전송 요구 대응 체계 점검 및 학생·학부모 대상 개인정보 자기결정권 지원 방안 검토\n• 타 지자체의 다국어 민원 솔루션 및 돌봄 지도 서비스 사례를 참고하여 다문화 가정 대상 교육행정 서비스 및 돌봄 공백 분석에 AI와 공공데이터 접목 시도\n• 현장 공무원이 생성형 AI 코딩 도구를 활용해 업무 도구를 직접 개발하는 상향식 혁신 사례를 벤치마킹하여 교육행정 담당자 대상 AI 실무 활용 교육 과정 개설 추진\n"
+}
