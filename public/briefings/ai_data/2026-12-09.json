@@ -1,0 +1,102 @@
+{
+  "briefing": "ai_data",
+  "title": "AI·데이터 브리핑",
+  "date": "2026-12-09",
+  "dateLabel": "2026.12.09.(수)",
+  "window": {
+    "start": "2026-12-08T07:00+09:00",
+    "end": "2026-12-09T07:00+09:00",
+    "hours": 24
+  },
+  "generatedAt": "2026-12-09T07:11+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 2,
+    "prompt": 36526,
+    "completion": 9180,
+    "total": 45706
+  },
+  "stats": {
+    "raw": 1322,
+    "official": 25,
+    "inWindow": 1125,
+    "excludedByRule": 12,
+    "unique": 974,
+    "clusters": 546,
+    "failedQueries": 0,
+    "sources": {
+      "news": true,
+      "korea_kr": true,
+      "edu_news_alert": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C008",
+      "title": "인공지능 \"진로쌤\"으로 더 촘촘해지는 학교 진로·학업설계 상담",
+      "publisher": "교육부",
+      "org": "교육부",
+      "kind": "official",
+      "published": "2026-12-08T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792727",
+      "relatedCount": 9,
+      "headline": "교육부 AI 기반 맞춤형 진로상담 시스템 진로쌤 운영",
+      "stars": 3
+    },
+    {
+      "clusterId": "C023",
+      "title": "인천광역시교육청, 인공지능 (AI) 논·서술형 평가지원시스템 채점기준 구체화 나서",
+      "publisher": "인천광역시교육청",
+      "org": "인천광역시교육청",
+      "kind": "official",
+      "published": "2026-12-08T12:00+09:00",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3391079&bbsId=1519&mi=11620",
+      "relatedCount": 6,
+      "headline": "인천교육청 AI 논서술형 평가지원시스템 채점기준 구체화",
+      "stars": 3
+    },
+    {
+      "clusterId": "C012",
+      "title": "충남교육청, ‘4차산업혁명교육진흥위원회’ 열고 2027년 인공지능·정보 교육 청사진 다듬어",
+      "publisher": "충청남도교육청",
+      "org": "충청남도교육청",
+      "kind": "official",
+      "published": "2026-12-08T12:00+09:00",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830642",
+      "relatedCount": 8,
+      "headline": "충남교육청 2027년 인공지능 및 정보 교육 청사진 마련",
+      "stars": 2
+    },
+    {
+      "clusterId": "C021",
+      "title": "행안부와 지방정부, 정보보호 역량 강화 위해 '지방정부 정보보안 실무협의회' 개최",
+      "publisher": "행정안전부",
+      "org": "행정안전부",
+      "kind": "official",
+      "published": "2026-12-08T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792737",
+      "relatedCount": 6,
+      "headline": "행안부 지방정부 정보보안 실무협의회 개최를 통한 보안 강화",
+      "stars": 3
+    },
+    {
+      "clusterId": "C022",
+      "title": "세종교육문화원, 인공지능(AI)·가상현실(VR) 활용 기획강좌 시범 운영(교육문화원)",
+      "publisher": "세종특별자치시교육청",
+      "org": "세종특별자치시교육청",
+      "kind": "official",
+      "published": "2026-12-08T12:00+09:00",
+      "url": "https://www.sje.go.kr/sje/na/ntt/selectNttInfo.do?nttSn=3076169&bbsId=1039263&mi=52234",
+      "relatedCount": 6,
+      "headline": "세종교육문화원 AI 및 VR 활용 평생교육 기획강좌 시범 운영",
+      "stars": 2
+    }
+  ],
+  "text": "📚 AI·데이터 브리핑\n2026.12.09.(수)\n\n📌 오늘 한 줄\n교육계와 공공 부문의 AI 맞춤형 서비스 도입 및 보안·평가 기준 정비 본격화\n\n🏷 키워드\n#AI진로상담 #논서술형평가 #정보보안 #디지털교육 #평생학습\n\n📈 정책 흐름\n교육부의 AI 진로쌤 도입과 시도교육청의 AI 평가지원시스템 채점 기준 구체화 등 교육 현장의 AI 맞춤형 서비스 고도화 흐름. 동시에 행정안전부의 정보보안 협의회 개최 등 AI 기술 발전에 따른 사이버 위협 대응과 보안 역량 강화 움직임 병행.\n\n⭐⭐⭐ ① 교육부 AI 기반 맞춤형 진로상담 시스템 진로쌤 운영\n(교육부, 12.8.)\n기사 핵심\n• 교육부의 인공지능 기반 진로·학업설계 상담 시스템인 진로쌤 본격 개시\n• 학생 맞춤형 학습 전략 추천 및 상담 예약 기능 제공을 통한 학교 진로 설계 지원\n📌 왜 중요한가\n• 학생의 누적 데이터를 기반으로 한 맞춤형 진로 설계 지원 및 교사의 상담 업무 효율성 제고\n• 공공 교육 데이터의 AI 융합을 통한 개인 맞춤형 교육 서비스 구현 사례\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792727\n\n⭐⭐⭐ ② 인천교육청 AI 논서술형 평가지원시스템 채점기준 구체화\n(인천광역시교육청, 12.8.)\n기사 핵심\n• 인천광역시교육청의 AI 논·서술형 평가지원시스템 표준문항 채점 조정 협의회 개최\n• 실제 학생 답안 분석을 통한 부분 점수 인정 범위 및 예시 답안 외 표현의 채점 기준 구체화\n📌 왜 중요한가\n• AI 기반 평가의 신뢰도와 일관성 확보를 위한 인간 교사의 채점 기준 조정 프로세스 정립\n• 평가 데이터의 객관성 확보를 통한 AI 교육 평가 시스템의 현장 수용성 제고\n🔗 https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3391079&bbsId=1519&mi=11620\n\n⭐⭐ ③ 충남교육청 2027년 인공지능 및 정보 교육 청사진 마련\n(충청남도교육청, 12.8.)\n기사 핵심\n• 충남교육청의 4차산업혁명교육진흥위원회 자문회의 개최를 통한 2027년 핵심 정책 논의\n• 인공지능 교육 진흥과 함께 인터넷 및 스마트폰 과의존 예방을 위한 건강한 디지털 환경 조성 자문 수행\n📌 왜 중요한가\n• 조례에 기반한 외부 전문가 참여 유도로 AI 교육 정책의 전문성 및 실행력 확보\n• AI 기술 도입과 디지털 역기능 예방 정책의 균형 있는 추진 도모\n🔗 https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=830642\n\n⭐⭐⭐ ④ 행안부 지방정부 정보보안 실무협의회 개최를 통한 보안 강화\n(행정안전부, 12.8.)\n기사 핵심\n• 행정안전부 주관의 2026년 제3회 지방정부 정보보안 실무협의회 12월 10일 개최\n• 지방정부 대상 주요 사이버 침해 사례 공유 및 AI 활용 해킹 등 최신 위협 대응 방안 논의\n📌 왜 중요한가\n• AI 기술 발전에 따른 고도화된 사이버 위협에 대응하기 위한 선제적 보안 체계 구축 필요성 증대\n• 지방정부 및 공공기관 간 긴밀한 협력을 통한 예방 중심의 정보보호 활동 강화\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792737\n\n⭐⭐ ⑤ 세종교육문화원 AI 및 VR 활용 평생교육 기획강좌 시범 운영\n(세종특별자치시교육청, 12.8.)\n기사 핵심\n• 세종특별자치시교육청 교육문화원의 세종시민 대상 AI 인문융합실 활용 강좌 운영\n• AI 추억 사진관 및 VR 세계미술관 도슨트 등 체험과 실습 중심의 2개 과정 진행\n📌 왜 중요한가\n• 첨단 ICT 기자재를 활용한 지역 주민의 디지털 리터러시 역량 강화 및 평생학습 기회 확대\n• 인문·예술 분야와 AI·VR 기술의 융합을 통한 공공 교육 서비스의 다양화 도모\n🔗 https://www.sje.go.kr/sje/na/ntt/selectNttInfo.do?nttSn=3076169&bbsId=1039263&mi=52234\n\n💡 인사이트\n• AI 기반 진로상담 및 논·서술형 평가 도입에 대비하여 학생 데이터의 안전한 관리와 채점 기준의 객관성 확보 방안 마련 필요\n• AI 기술을 활용한 사이버 위협에 대응하기 위해 교육청 자체 정보보안 점검 체계를 강화하고 예방 중심의 보안 수칙 전파 요구됨\n• 지역 주민과 학생의 디지털 격차 해소를 위해 첨단 기자재를 활용한 융합형 디지털 교육 프로그램의 지속적인 개발 필요\n"
+}
