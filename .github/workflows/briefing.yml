@@ -33,9 +33,14 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
+      # 항상 main 최신본을 받는다. 실패한 실행을 'Re-run' 하면 기본값은 처음 실행 때의
+      # 옛 커밋이라, 이미 올라간 오늘 브리핑을 못 보고 다시 만들다가 push가 충돌했다
+      # (2026-11-24, 11-26 재실행).
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -74,6 +79,19 @@ jobs:
         if: always()
         with:
           path: public
+      # 올린 직후 배포를 부르면 깃허브가 아직 파일 묶음을 못 찾아 실패하는 일이 잦다
+      # ("No artifacts named github-pages were found", 11-24·11-25·11-26·12-09 실패).
+      # 잠깐 기다렸다 배포하고, 그래도 실패하면 한 번 더 기다렸다 다시 배포한다.
+      - name: Wait for artifact
+        if: always()
+        run: sleep 15
       - id: deployment
         if: always()
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retry
+        if: always() && steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - id: deployment_retry
+        if: always() && steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
