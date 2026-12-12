@@ -58,6 +58,13 @@
 
   .card { background: #fff; border: 1px solid var(--slate-200); border-radius: 10px; }
   .copybar { margin: 16px 0; }
+  .actions { display: flex; gap: 8px; }
+  .actions .btn { flex: 1; }
+  .btn-kakao { background: #fee500; color: #191919; border: 0; }
+  .btn-kakao:hover { background: #f5dc00; }
+  .btn-copy.btn-sub { background: #fff; color: var(--slate-700); border: 1px solid var(--slate-300); }
+  [hidden] { display: none !important; }
+  .nowrap { white-space: nowrap; }
   .text { padding: 22px 20px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 16px; line-height: 1.75; }
   .text a { word-break: break-all; }
   .badge { display: inline-block; padding: 1px 8px; border-radius: 4px; border: 1px solid; font-size: 12px; font-weight: 700; }
@@ -123,7 +130,10 @@
   <div id="body"><div class="skeleton" aria-label="불러오는 중"></div></div>
 </main>
 
-<div class="mobile-copy"><button class="btn btn-main btn-copy" type="button" data-copy disabled>카톡용 복사</button></div>
+<div class="mobile-copy"><div class="actions">
+  <button class="btn btn-kakao btn-copy" type="button" data-share hidden disabled>카톡으로 보내기</button>
+  <button class="btn btn-main btn-copy" type="button" data-copy disabled>카톡용 복사</button>
+</div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <button class="totop" id="totop" type="button" aria-label="맨 위로">↑</button>
 
@@ -141,7 +151,8 @@
   const params = new URLSearchParams(location.search);
 
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const linkify = (s) => esc(s).replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+  // 화면 표시용: 「#」와 키워드가 줄 끝에서 갈라지지 않게 묶는다(복사 내용은 그대로).
+  const linkify = (s) => esc(s).replace(/(^|[ \t])(#[^\s<#]+)/gm, '$1<span class="nowrap">$2</span>').replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
   const fmtDay = (iso) => { const d = new Date(iso); return `${d.getMonth() + 1}.${d.getDate()}.`; };
   const fmtTime = (iso) => { const d = new Date(iso); return `${d.getMonth() + 1}.${d.getDate()}. ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`; };
 
@@ -151,7 +162,19 @@
     return res.json();
   }
 
-  function setCopyEnabled(on) { document.querySelectorAll("[data-copy]").forEach((b) => (b.disabled = !on)); }
+  // 휴대폰 공유창(Web Share)이 있는 기기에서만 「카톡으로 보내기」를 보인다. PC 브라우저는 대개 없음.
+  const canShare = typeof navigator.share === "function";
+  function setupButtons() {
+    document.querySelectorAll("[data-share]").forEach((b) => { b.hidden = !canShare; b.onclick = share; });
+    document.querySelectorAll("[data-copy]").forEach((b) => {
+      b.onclick = copy;
+      // 보내기 버튼이 있으면 복사는 보조 버튼으로
+      b.classList.toggle("btn-main", !canShare);
+      b.classList.toggle("btn-sub", canShare);
+      if (canShare) b.textContent = "복사";
+    });
+  }
+  function setCopyEnabled(on) { document.querySelectorAll("[data-copy], [data-share]").forEach((b) => (b.disabled = !on)); }
 
   function showState(kind, title, desc, retry) {
     setCopyEnabled(false);
@@ -191,7 +214,10 @@
       $("asof").textContent = `생성 ${fmtTime(b.generatedAt)}`;
       const notes = (b.verify?.notes || []).map((n) => `<span class="badge slate">${esc(n)}</span>`).join(" ");
       $("body").innerHTML = `
-        <div class="copybar"><button class="btn btn-main btn-copy" type="button" data-copy>카톡용 복사</button></div>
+        <div class="copybar"><div class="actions">
+          <button class="btn btn-kakao btn-copy" type="button" data-share hidden>카톡으로 보내기</button>
+          <button class="btn btn-main btn-copy" type="button" data-copy>카톡용 복사</button>
+        </div></div>
         <div class="card text" id="text">${linkify(b.text)}</div>
         <div class="facts">
           <span class="badge green">검증 통과</span>${notes}
@@ -203,7 +229,7 @@
           <ol>${b.items.map((it) => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
             <span class="by">${it.kind === "official" ? '<span class="badge green">공식</span> ' : ""}${esc(it.org || it.publisher)} · ${fmtDay(it.published)}${it.relatedCount > 1 ? ` · 관련 자료 ${it.relatedCount}건` : ""}</span></li>`).join("")}</ol>
         </section>`;
-      document.querySelectorAll("[data-copy]").forEach((btn) => (btn.onclick = copy));
+      setupButtons();
       setCopyEnabled(true);
     } catch (e) {
       showState("error", "브리핑을 불러오지 못함", "잠시 뒤 다시 시도", loadBriefing);
@@ -227,6 +253,17 @@
     state.date = state.dates.some((d) => d.date === wanted) ? wanted : state.dates[0].date;
     params.delete("d");
     loadBriefing();
+  }
+
+  async function share() {
+    try {
+      // text만 보낸다. title을 같이 주면 앱에 따라 제목이 글 앞에 한 번 더 붙는다.
+      await navigator.share({ text: state.text });
+    } catch (e) {
+      if (e && e.name === "AbortError") return; // 공유창을 닫은 경우
+      await copy();
+      toast("공유가 안 되어 복사함 — 카톡에 붙여넣기");
+    }
   }
 
   async function copy() {
