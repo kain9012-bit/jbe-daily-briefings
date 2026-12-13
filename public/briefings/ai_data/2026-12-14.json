@@ -1,0 +1,102 @@
+{
+  "briefing": "ai_data",
+  "title": "AI·데이터 브리핑",
+  "date": "2026-12-14",
+  "dateLabel": "2026.12.14.(월)",
+  "window": {
+    "start": "2026-12-11T07:00+09:00",
+    "end": "2026-12-14T07:00+09:00",
+    "hours": 72
+  },
+  "generatedAt": "2026-12-14T07:10+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 2,
+    "prompt": 39252,
+    "completion": 10611,
+    "total": 49863
+  },
+  "stats": {
+    "raw": 1315,
+    "official": 21,
+    "inWindow": 1137,
+    "excludedByRule": 9,
+    "unique": 969,
+    "clusters": 609,
+    "failedQueries": 0,
+    "sources": {
+      "news": true,
+      "korea_kr": true,
+      "edu_news_alert": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C119",
+      "title": "수능 대학별고사 중대 부정행위자 응시 제한 10년 적용",
+      "publisher": "뉴스클레임",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-11T21:03+09:00",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086605",
+      "relatedCount": 2,
+      "headline": "스마트기기 대입 부정행위자 최대 10년 응시 제한 법안 통과",
+      "stars": 3
+    },
+    {
+      "clusterId": "C135",
+      "title": "[단독] 학교폭력 잡겠다며 만든 AI…학습 데이터는 해외 성인 범죄 영상",
+      "publisher": "경향신문",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-13T17:06+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBET1NLQm53bEtxVUJqMzNKb0lfYXVqbnVvWXpKMzZDVEtyY0NhMW1XZHYwclJlbDUtM0tqU1lKSFJFZXhyWUItUWh1Y0hOTGtpbmVBaVRzSjNQYjFseTdn?oc=5",
+      "relatedCount": 3,
+      "headline": "충북교육청 학교폭력 감지 AI의 부적절한 학습 데이터 활용 논란",
+      "stars": 3
+    },
+    {
+      "clusterId": "C025",
+      "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출",
+      "publisher": "보안뉴스",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-13T16:15+09:00",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147965",
+      "relatedCount": 5,
+      "headline": "식약처 공공데이터 오픈API를 통한 개인정보 유출 사고 발생",
+      "stars": 3
+    },
+    {
+      "clusterId": "C015",
+      "title": "국가AI전략위, AI발 암호 위협에 양자보안 전략 긴급점검",
+      "publisher": "연합뉴스",
+      "org": "",
+      "kind": "news",
+      "published": "2026-12-11T18:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261211047400017",
+      "relatedCount": 7,
+      "headline": "국가AI전략위 AI 발 암호 위협 대응 양자보안 전략 점검",
+      "stars": 2
+    },
+    {
+      "clusterId": "C021",
+      "title": "경기도교육청, 2026 AI·디지털교육 성과 나눔 한마당 ‘교육 AX 대전환 웰컴투 NEW 경기교육",
+      "publisher": "경기도교육청",
+      "org": "경기도교육청",
+      "kind": "official",
+      "published": "2026-12-13T12:00+09:00",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2384941&bbsId=1922&mi=10102",
+      "relatedCount": 5,
+      "headline": "경기도교육청 교육 AX 대전환 성과 나눔 한마당 개최",
+      "stars": 2
+    }
+  ],
+  "text": "📚 AI·데이터 브리핑\n2026.12.14.(월)\n\n📌 오늘 한 줄\n대입 스마트기기 부정행위 제재 강화 및 교육·공공 AI 도입에 따른 보안과 윤리성 확보 요구 증대\n\n🏷 키워드\n#대입부정행위 #AI학습데이터 #개인정보유출 #양자보안 #교육AX\n\n📈 정책 흐름\n정부와 교육계의 AI 및 디지털 기술 도입 가속화 속에서 대입 시험 내 스마트기기 부정행위에 대한 법적 제재 대폭 강화. 한편 공공데이터 개방과 교육용 AI 개발 과정에서의 개인정보 유출 및 부적절한 학습 데이터 활용 논란 발생으로 철저한 보안 대책과 윤리적 기준 마련 시급.\n\n⭐⭐⭐ ① 스마트기기 대입 부정행위자 최대 10년 응시 제한 법안 통과\n(뉴스클레임, 12.11.)\n기사 핵심\n• 국회 본회의에서 스마트기기 등을 활용한 수능 및 대학별고사 중대 부정행위자의 응시 자격을 최대 10년간 정지하는 고등교육법 개정안 의결\n• 2027학년도부터 중대 부정행위자 명단을 통합 관리하며 대학의 장은 해당자의 입학전형 응시 제한 및 합격·입학 취소 조치 의무화\n📌 왜 중요한가\n• 디지털 기기를 악용한 부정행위에 대한 법적 제재를 강화하여 대학 입시의 공정성과 신뢰성 제고\n• 부정행위자 명단의 통합 관리를 위한 교육행정 데이터 연계 및 시스템 구축 필요성 증대\n🔗 https://www.newsclaim.co.kr/news/articleView.html?idxno=3086605\n\n⭐⭐⭐ ② 충북교육청 학교폭력 감지 AI의 부적절한 학습 데이터 활용 논란\n(경향신문, 12.13.)\n기사 핵심\n• 충북교육청의 학교폭력 감지 AI 모델 개발 과정에서 해외 성인 간의 싸움 및 범죄 영상을 학습 데이터로 활용한 사실 확인\n📌 왜 중요한가\n• 학생 대상 교육용 AI 개발 시 학습 데이터의 적절성과 윤리적 기준 검증의 중요성 시사\n• AI 모델의 신뢰성 확보를 위해 데이터 수집 및 정제 단계부터 철저한 가이드라인 적용 필요\n🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTFBET1NLQm53bEtxVUJqMzNKb0lfYXVqbnVvWXpKMzZDVEtyY0NhMW1XZHYwclJlbDUtM0tqU1lKSFJFZXhyWUItUWh1Y0hOTGtpbmVBaVRzSjNQYjFseTdn?oc=5\n\n⭐⭐⭐ ③ 식약처 공공데이터 오픈API를 통한 개인정보 유출 사고 발생\n(보안뉴스, 12.13.)\n기사 핵심\n• 식품의약품안전처의 식의약데이터 포털 오픈API 제공 정보 중 의료제품 행정처분 사유 항목에 개인 성명과 소속 등 118건 노출\n• 사고 인지 후 해당 데이터의 위반내용 항목 삭제 및 민간 플랫폼 게시물 비공개 처리\n📌 왜 중요한가\n• 공공데이터 개방 및 API 연계 과정에서 텍스트 필드 내 개인정보 필터링 등 사전 검증 체계의 취약점 노출\n• 유출된 데이터의 민간 플랫폼 확산에 따른 2차 피해 방지 및 신속한 회수 대책 마련의 중요성 부각\n🔗 https://www.boannews.com/news/articleView.html?idxno=147965\n\n⭐⭐ ④ 국가AI전략위 AI 발 암호 위협 대응 양자보안 전략 점검\n(연합뉴스, 12.11.)\n기사 핵심\n• 국가인공지능전략위원회의 세미나 개최를 통한 AI 발전에 따른 기존 암호체계 위협 대응 국가 양자보안 전략 점검\n• 중요 시스템의 양자내성암호 전환 목표 시점을 2031년으로 단축하고 분야별 전환 우선순위 및 암호 방식 다변화 논의\n📌 왜 중요한가\n• AI 기술 고도화로 인한 보안 위협에 대비하여 공공 및 교육 행정 시스템의 암호 체계 고도화 방향성 제시\n• 사고 발생 시 즉각 대응하고 회복하는 사이버 복원력 관점의 보안 패러다임 전환 필요성 강조\n🔗 https://www.yna.co.kr/view/AKR20261211047400017\n\n⭐⭐ ⑤ 경기도교육청 교육 AX 대전환 성과 나눔 한마당 개최\n(경기도교육청, 12.13.)\n기사 핵심\n• 경기도교육청의 2026 AI·디지털교육 성과 나눔 한마당 개최를 통한 한 해 동안의 정책 성과 공유\n• AI·디지털교육 정책 우수사례 전시, AI 딥페이크 탐정소 등 체험 프로그램 운영 및 18건의 학교 현장 우수사례 발표 진행\n📌 왜 중요한가\n• 단순 기술 도입을 넘어 교육공동체가 체감하는 교육 내용과 방법의 변화를 공유하여 AI 교육에 대한 공감대 형성\n• AI 활용 역량 강화와 동시에 AI 윤리의식 및 디지털 미디어 문해력 교육의 병행 필요성 제시\n🔗 https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2384941&bbsId=1922&mi=10102\n\n💡 인사이트\n• 교육용 AI 모델 개발 및 도입 시 학습 데이터의 윤리성, 적절성, 저작권 등을 사전 검증할 수 있는 자체 데이터 가이드라인 수립 필요\n• 교육행정 데이터 개방 및 오픈API 연계 시 비정형 텍스트 데이터 내 개인정보 포함 여부를 자동으로 필터링하는 보안 검증 프로세스 강화 요구\n• 대입 부정행위자 명단 통합 관리에 대비하여 시도교육청 간 신속하고 안전한 데이터 연계 및 개인정보 보호 대책 선제적 마련\n"
+}
