@@ -1,0 +1,102 @@
+{
+  "briefing": "ai_data",
+  "title": "AI·데이터 브리핑",
+  "date": "2026-12-15",
+  "dateLabel": "2026.12.15.(화)",
+  "window": {
+    "start": "2026-12-14T07:00+09:00",
+    "end": "2026-12-15T07:00+09:00",
+    "hours": 24
+  },
+  "generatedAt": "2026-12-15T07:10+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 2,
+    "prompt": 38295,
+    "completion": 10157,
+    "total": 48452
+  },
+  "stats": {
+    "raw": 1332,
+    "official": 33,
+    "inWindow": 1161,
+    "excludedByRule": 41,
+    "unique": 931,
+    "clusters": 555,
+    "failedQueries": 0,
+    "sources": {
+      "news": true,
+      "korea_kr": true,
+      "edu_news_alert": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C010",
+      "title": "개인정보보호위원회, 인공지능 시대 학생 맞춤형 개인정보 보호 교육 강화",
+      "publisher": "개인정보보호위원회",
+      "org": "개인정보보호위원회",
+      "kind": "official",
+      "published": "2026-12-14T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793582",
+      "relatedCount": 7,
+      "headline": "초중고 맞춤형 개인정보 보호 교육 콘텐츠 배포",
+      "stars": 3
+    },
+    {
+      "clusterId": "C011",
+      "title": "경남교육청, 수업에 필요한 인공지능․디지털 수업 도구 교원이 직접 체험하고 고른다",
+      "publisher": "경상남도교육청",
+      "org": "경상남도교육청",
+      "kind": "official",
+      "published": "2026-12-14T12:00+09:00",
+      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261214140013904",
+      "relatedCount": 7,
+      "headline": "교원이 직접 체험하고 선택하는 에듀테크 보급 추진",
+      "stars": 3
+    },
+    {
+      "clusterId": "C025",
+      "title": "직원이 직접 만든 AI… 조달업무 혁신을 이끈다",
+      "publisher": "조달청",
+      "org": "조달청",
+      "kind": "official",
+      "published": "2026-12-14T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793544",
+      "relatedCount": 5,
+      "headline": "조달청 직원이 직접 개발한 AI 행정 서비스 도입",
+      "stars": 3
+    },
+    {
+      "clusterId": "C068",
+      "title": "인공지능(AI) 시대 필수 경쟁력, 공공데이터",
+      "publisher": "행정안전부",
+      "org": "행정안전부",
+      "kind": "official",
+      "published": "2026-12-14T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793647",
+      "relatedCount": 2,
+      "headline": "공공데이터 품질인증제 메타데이터 평가 기준 신설",
+      "stars": 2
+    },
+    {
+      "clusterId": "C016",
+      "title": "인천광역시교육청, 대한민국 지방시대 엑스포에서 읽걷쓰 AI 기반 인간 중심 미래교육 선보여",
+      "publisher": "인천광역시교육청",
+      "org": "인천광역시교육청",
+      "kind": "official",
+      "published": "2026-12-14T12:00+09:00",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392323&bbsId=1519&mi=11620",
+      "relatedCount": 6,
+      "headline": "읽걷쓰 AI 기반 인간 중심 미래교육 모델 제시",
+      "stars": 2
+    }
+  ],
+  "text": "📚 AI·데이터 브리핑\n2026.12.15.(화)\n\n📌 오늘 한 줄\n초중고 개인정보 교육 강화 및 공공기관 AI 행정 혁신 본격화\n\n🏷 키워드\n#개인정보보호 #에듀테크 #AI행정 #공공데이터 #미래교육\n\n📈 정책 흐름\n디지털 환경 변화에 대응하여 초중고 학생 대상의 맞춤형 개인정보 보호 교육이 강화되는 흐름. 공공 부문에서는 실무 직원이 직접 AI 서비스를 개발하여 행정 효율을 높이고 AI 활용을 위한 공공데이터의 메타데이터 품질 관리가 체계화되는 상황.\n\n⭐⭐⭐ ① 초중고 맞춤형 개인정보 보호 교육 콘텐츠 배포\n(개인정보보호위원회, 12.14.)\n기사 핵심\n• 개인정보보호위원회가 교육부와 협력하여 전국 초·중·고등학교에 맞춤형 개인정보 보호 교육 콘텐츠 배포\n• 초등 고학년용과 중·고등학생용 2종으로 구성하여 생성형 AI 및 다크패턴 등 디지털 환경 변화에 대응하는 체험·실천 중심 교육 지원\n📌 왜 중요한가\n• 생성형 AI 활용 확산에 따라 학생 스스로 개인정보를 보호하고 딥페이크 등 디지털 위험에 대응하는 역량 강화 필요성 증대\n• 학교 현장에서 교과 수업 및 창의적 체험활동과 연계한 실질적인 개인정보 보호 교육 체계 마련에 기여\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793582\n\n⭐⭐⭐ ② 교원이 직접 체험하고 선택하는 에듀테크 보급 추진\n(경상남도교육청, 12.14.)\n기사 핵심\n• 경상남도교육청이 도내 교원을 대상으로 2026 경남 에듀테크 시연·설명회 개최\n• 41개 기업이 참여하여 AI 콘텐츠 제작, 서·논술형 평가 등 6개 영역의 도구를 선보이고 교원 의견을 반영해 내년도 구독 지원\n📌 왜 중요한가\n• 교과 특성과 수업 목적에 맞는 에듀테크 도구를 교사가 직접 비교·검증하여 현장 적합성이 높은 디지털 수업 환경 구축\n• 일방적 보급이 아닌 선택형·구독형 방식을 통해 예산 집행의 효율성과 학교 현장의 활용도 극대화\n🔗 https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261214140013904\n\n⭐⭐⭐ ③ 조달청 직원이 직접 개발한 AI 행정 서비스 도입\n(조달청, 12.14.)\n기사 핵심\n• 조달청이 현장 업무 경험을 가진 직원들이 직접 개발한 계약·심사 및 행정 업무용 AI 서비스 8종 공개\n• 제안요청서 자동 분석, 입찰참가자격 분석, 법령 제·개정 서류 자동 작성 및 AI 데이터 관리 시스템 등 포함\n📌 왜 중요한가\n• 외부 개발에 의존하지 않고 현장 실무자가 직접 AI 에이전트를 개발하여 업무 전문성과 행정 효율성 확보\n• AI 서비스에 활용되는 데이터의 생애주기와 변경 이력을 관리하는 시스템을 구축하여 데이터 신뢰성 제고\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793544\n\n⭐⭐ ④ 공공데이터 품질인증제 메타데이터 평가 기준 신설\n(행정안전부, 12.14.)\n기사 핵심\n• 행정안전부가 2026년 공공데이터 품질인증 수여식을 개최하고 64개 공공기관에 인증서 수여\n• AI 활용을 위한 데이터 개방을 위해 공공데이터포털 파일데이터의 메타데이터 관리 평가 기준 신설\n📌 왜 중요한가\n• AI 시대에 필수적인 고품질 공공데이터 확보를 위해 데이터 자체의 품질뿐만 아니라 설명, 키워드 등 메타데이터 관리 체계의 중요성 부각\n• 공공기관의 체계적인 데이터 품질 관리를 유도하여 데이터 개방 및 활용의 실효성 제고\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793647\n\n⭐⭐ ⑤ 읽걷쓰 AI 기반 인간 중심 미래교육 모델 제시\n(인천광역시교육청, 12.14.)\n기사 핵심\n• 인천광역시교육청이 2026 대한민국 지방시대 엑스포에서 읽걷쓰 AI 기반 인간 중심 미래교육 전시관 운영\n• 인간-AI-인간 교육 원리와 현상 관찰, 질문, 탐구, 실천으로 이어지는 4P 학습 역량 소개\n📌 왜 중요한가\n• AI 기술 활용에 머무르지 않고 인간 고유의 역량과 가치 중심의 교육 철학을 융합한 미래 교육 방향성 제시\n• 디지털 기술과 인문학적 소양을 결합한 균형 있는 교육 모델의 현장 적용 가능성 입증\n🔗 https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3392323&bbsId=1519&mi=11620\n\n💡 인사이트\n• 도내 학교의 생성형 AI 활용 증가에 발맞추어 배포된 맞춤형 개인정보 보호 교육 콘텐츠를 현장 수업에 적극 활용하도록 안내 및 지원 필요\n• 교과 특성에 맞는 에듀테크 도구를 교사가 직접 검증하고 선택할 수 있는 구독형 보급 모델을 벤치마킹하여 학교 현장의 디지털 교육 만족도 제고\n• 교육행정 데이터의 신뢰성과 AI 활용성을 높이기 위해 보유 중인 데이터베이스의 메타데이터 관리 체계 정비 및 품질 관리 수준 강화\n"
+}
