@@ -1,18 +1,18 @@
 {
   "briefing": "edu_policy",
-  "collectedAt": "2026-12-17T07:05+09:00",
+  "collectedAt": "2026-12-17T07:46+09:00",
   "window": {
     "start": "2026-12-16T07:00+09:00",
     "end": "2026-12-17T07:00+09:00",
     "hours": 24
   },
   "stats": {
-    "raw": 894,
+    "raw": 977,
     "official": 0,
-    "inWindow": 692,
-    "excludedByRule": 37,
-    "unique": 527,
-    "clusters": 349,
+    "inWindow": 763,
+    "excludedByRule": 39,
+    "unique": 577,
+    "clusters": 375,
     "failedQueries": 0,
     "sources": {
       "news": true
@@ -186,7 +186,7 @@
     },
     {
       "id": "C002",
-      "size": 13,
+      "size": 12,
       "official": false,
       "publishers": [
         "Chosunbiz",
@@ -200,7 +200,6 @@
         "서울경제",
         "아시아경제",
         "아시아투데이",
-        "재경일보",
         "호남교육신문"
       ],
       "articles": [
@@ -257,17 +256,6 @@
           "published": "2026-12-16T11:16+09:00",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM2xtZTZQQ3p1Wm9IV1VqMEVHWm1PSHZveWRSUkdnVGpLcGRtUUpoZ0VNVXBUTmMzcVY2M0ZZODBqZDVpOHB4VzN2c0N3aDc2b0JJTjdqMW5HUXRNU0pwVnhVQUtKNXhHV3hidmE4MTVHNDlURXB1dXRzckR1M2NZcVQ4OFFkT05zN2fSAZ4BQVVfeXFMTmotTkxhTTFGdllYMW16Zmd6aUJFbU80Um5maVZ5VThDcHBkbC04VFJNZFBpazZScnNCcnRMdW9zbkU3VHNtSERpTmpidWVpTVJmdEViR0h0UzN4SldhbjZnRVU5OEU3NU5Hal8tWk9La2I3NUtFZHRWWl9CanRvWVR0T1Voeks1RngyS0pSZEZXSld6cThvRzFuTVdGQWc?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "서술·논술형 수능 찬성 61%…단계 도입엔 73%",
-          "publisher": "재경일보",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T11:54+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44c0dMc01BYTBzTEtYM04xRVpqQlFBOEUzMXBvbmNFMUo4aDFobXk2M2RnNUtwQ29QRjNTMml6dVJtSW9NaDVTcUtkNA?oc=5",
           "direct": false,
           "summary": ""
         },
@@ -363,6 +351,135 @@
     },
     {
       "id": "C003",
+      "size": 10,
+      "official": false,
+      "publishers": [
+        "CTN",
+        "뉴스티앤티",
+        "뉴스핌",
+        "대전일보",
+        "더팩트",
+        "디트NEWS24",
+        "충남일보",
+        "충청매일",
+        "충청신문",
+        "충청투데이"
+      ],
+      "articles": [
+        {
+          "title": "대전시교육청, 지방교육재정 운용 평가 '최우수'…시 지역 1위, 특별교부금 20억 확보",
+          "publisher": "더팩트",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:54+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MWFBHSFpVS01mMXEzQ3c5RlAtaDBmWEZya3QxNTlUa2xZWXRnUks1VEI4NHBPcUNYb2pUZ0Q0Zng0dEwwM0tVWVVoNlBzNy1GeUNXWkF6OHRldEnSAVZBVV95cUxOQjRYSURiTWpYM0lmdU5QYkp6LWxydEh3ME9pajh2NVV4cS1xMzlqMmJ4Q2JFd2stRzdvVlZuQi0wMlZ3d29iemRYQkZoMEhlWlBBMlBIQQ?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전교육청 지방교육재정 운영 ‘최우수’ 재원 확보",
+          "publisher": "디트NEWS24",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T10:23+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSMHVWTVZSaUFqemF6ek91V1dhd3NJdTV6bENVZkFvLWp5TDBmTENOczVJSlFxSVU5cGNYTmxvWDlRSVJHS2pEN3VpTFJFOFVuWmZTZXdNZ1ptemt0UWJmUXFfMzVMWElkdEY0?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 지방교육재정 평가 최우수…특교금 20억원 확보",
+          "publisher": "충청투데이",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T10:25+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5URS1xaU1QUTE1NzlXSWFWWXg5ZnlDa0VZZlY1WGJvRWlOZU1yQkxYZ0E2TVh3YVZRVG11UEVaVEF0RjUwWDE2dUh0SkE2QmJXeHcxSV9XLUp4QWhFc2ZETFREZi16V20xamJLanF3?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 지방교육재정 평가 최우수…특별교부금 20억 원 확보",
+          "publisher": "충남일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T11:13+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vMDJ3ZlJsUlpfWUZPV2VScFFqU1NQTW9kZUdiSG11ZWhFamdablhWcVg3dXRnWjB2VnlBR0xHQ2tkSlJSMHA5eVFyeUJiMmpBdVNjQXNDSUlyOTg2bE9SR0xmazJuN2lRUDYyMmJNOG45dw?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 지방교육재정 평가 ‘최우수’…특별교부금 20억 확보",
+          "publisher": "뉴스티앤티",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T11:59+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42eVREQ1d5Z3FkbG5NM2x3VEZUYldKXzN0ZmprRWRDQVBWQ1FvSDdPcm03eWhBal9rRjBZTm1WOWtQMUx2SUVuanNRQWU3NVZlZnRuZ0FnZXN6UkhNY0h5NHNkSVdZdVpiZmc?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전교육청, 지방교육재정 평가 전국 '최우수'…20억 원 확보",
+          "publisher": "뉴스핌",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T12:19+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oa3BFbUZraDdJbl8zSVFDTzhuNEVLTXNPWXg3MzZzd1lhOFJ4ekk0NHdNZ1VidElHaERiZDAtLVpTTzhxX2FWd0VfNUN1Sno2VmZZLUFMZ05YVWNr?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 지방교육재정 평가 ‘최우수’…특별교부금 20억원 확보",
+          "publisher": "충청매일",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T13:50+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fUVlMemtmU2ZnY21heXNTcTlIeHN6anVuRXN3UGFkYUZKX2JYdnotOGRvOW1MRFI3YXJBWlZxRTJVcTJKcjZmU0dwR0d6VmJrR0VFMGFLNlRCdkJVbGo5Ry1QMlR5QkJVTlE?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "오석진 대전시교육감, 지방교육재정 분석 ‘최우수’…특별교부금 20억 확보",
+          "publisher": "CTN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:43+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01NDlpZTNNR05rNG92RndEVDEtVVNPQkUtRk5WREM3NmNNODl2aGlSeWI0QjcweTV3YXR2TmdpdjJveFpzYjBqdTZBdUNkaFdE?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전교육청, 지방교육재정 운용 성과평가 '최우수 교육청'",
+          "publisher": "대전일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:07+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pMlFmOHd3RUUwdUNOdDc5N3dUbEp2R0FkS3E4Ym1sZEhHc240RG9vYlFDYWlFdDR6dThCMjhiOEpCTnBHaWRoQ2xWZ0ZqMkxjTWNRVzZWY2xEQTV3dkd3V2JxZnBYaG12UFp2V1FERdIBc0FVX3lxTFBzYXlMdkowUlFvZWMzUXRaaVJOam9fd1IxcFcyTU5jYmtSbnNSX20xWHhBTllDN2MxWHB0NkU2dkNGTVdRTkhjVzVlblBrVGlubFdoUHpXVlJrMnB1Q0J6aXNvNndiWUgzenplS1dzN2xrSTQ?oc=5",
+          "direct": false,
+          "summary": "대전시교육청은 2026년도 지방교육재정 분석 평가 결과 최우수교육청으로 선정됐다고 16일 밝혔다.해당 평가는 교육부가 지방교육재정의 건전성과 효율성을 높이기 위해 매년 실시해 재정 운용 성과를 종합적으로 분석하고, 우수교육청을 선정하여 재정 인센티브를 부여하고 있다.이번 평가에서 시교육청은 예산의 편성, 집행, 결산, 재정개선 노력 등 25개 정량·정성 지 ..."
+        },
+        {
+          "title": "대전교육청, 지방교육재정 평가 ‘최우수’…20억원 확보",
+          "publisher": "충청신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T19:05+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1aGV2Y2ZuSkstVUFjeWNLdVpWVU9RM1FibVhuNFczcDdNNHdMU2wwcjBMcnF5c3VEbjlla2JvWkZHbWx5clYxcGQwWFk1LURBejQ3eXFYNW1SbTlCd2pYMDRXdDdyRllUUkHSAW5BVV95cUxPZ0RxRGR0bjVSbFpySkpRSEl6cUVGX3hmbEs2bTR0alNBWnRsQzJqR3I3OWZDSm1MVnhQa0dXd1RZUHFnbzJoTl9yTG1uQm5ZQlVKS3RjTVdXQTBKV3B1d0JQOU9UUFI3X0xjVWgzQQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C004",
       "size": 8,
       "official": false,
       "publishers": [
@@ -467,7 +584,7 @@
       ]
     },
     {
-      "id": "C004",
+      "id": "C005",
       "size": 7,
       "official": false,
       "publishers": [
@@ -560,7 +677,99 @@
       ]
     },
     {
-      "id": "C005",
+      "id": "C006",
+      "size": 7,
+      "official": false,
+      "publishers": [
+        "timenews.co.kr",
+        "경남포스트",
+        "금강일보",
+        "뉴스워커",
+        "뉴스홈(newshome)",
+        "한국사회복지저널"
+      ],
+      "articles": [
+        {
+          "title": "대전시교육청, 지방교육재정 평가 시지역 1위… 특별교부금 20억 확보",
+          "publisher": "timenews.co.kr",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:28+09:00",
+          "dateOnly": false,
+          "url": "https://www.timenews.co.kr/article/1795266",
+          "direct": true,
+          "summary": "﻿[대전타임뉴스=홍대인 기자] 대전시교육청(교육감 오석진)이 교육부의 2026년도 지방교육재정 분석 평가에서 시지역 1위를 차지해 최우수교육청으로 선정됐다. 이에 따른 재정 인센티브로 특별교부금 20억 원을 확보했다.지방교육재정 분석은 교육부가 지방교육재정의 건전성과 효율성을 높이기 ..."
+        },
+        {
+          "title": "대전시교육청, 2026년 대전희망인재 70명 선정",
+          "publisher": "경남포스트",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:57+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXMDlwdzFBSkpLczFhLVVueFFFNG5hVGFYdC1pZmZlNDl4QVZYVExvWk96NkZLa2czME1HYzlYWkxpS1MtdWJ4UWc0UUo2dURM?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 지방교육재정 운용 성과평가 ‘최우수 교육청’ 선정",
+          "publisher": "뉴스홈(newshome)",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T10:35+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLQzhYaW05SDJUMVN1Z1A2Z3QzZnJlNjFFQzhCa1RYOG5wVVVUdW9QUF9HVExDbkpDTTdvUHRfc24zTk9tNmc4NXN2d3V5dlRyVV9PRnhsYjhwUXFjNHZyTnVRNmQ3WWpTY3ZkcmJB?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 지방교육재정 분석 평가 '최우수교육청' 선정…특별교부금 20억 확보",
+          "publisher": "한국사회복지저널",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:46+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83SDJBSEM4Skc3QU9Oc29MZEhXSHZnMVFxZkExMjdhRjk5VG51ZUVra2E3OUpkdU94WUVvdjJYcXJMR18yTG10RXN5NFMtMUFRZGREUEU3Rmt4NXhvc3k3Unc5Q3NpQ2xrbGlCSA?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, ‘2026년 대전희망인재’ 70명 선정",
+          "publisher": "금강일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T18:43+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lQ1lpQklVOXRHUU82QWdoSDhDUVFZcFo1ZHYzdGZCZklWbTA2eHQ1T1RlQlhRc01PRFJ4bFcxOFFUczlPcVZrN2ZUbThqeEptaV9zOVRyMURSZzNsV1VFQmktUjJWelNjdmc?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 지방교육재정 분석 평가 ‘최우수 교육청’ 선정",
+          "publisher": "금강일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T18:46+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xYUJKdEFQQUdOS1d1QlRzMmtfTmJlZnNtUkJDZWU1SGhlQ0U4WjlBSjNVSFRvNk56dXdaZFRHQXE4N01WZmFSWGZIblNzMkV6bVF1NFotUU9id2c3TlpNZGtJckJ2WHVpUlE?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 2026년도 지방교육재정 분석 평가서 시지역 1위 최우수교육청 선정",
+          "publisher": "뉴스워커",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T20:10+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VTDdfTEVhZEtYSF9JeVNicWVTQ1lyVzRfZDlBZWlfeERKWXVIYVhqV3dGV2dlM2o5YjRaRzdJZ0VpTzF5ODhSRWphODRnWm1uN01qb1VXenN1YmZNbnFWdWpETmloZWdvR3hmS3NLQ0zSAXRBVV95cUxPd0ZwSFB2YnJ3akprZkRKSFB3Smw2c1pjSmJEODBsUi1nSThPT3lINW1HZl9nUlRqbGl0YlZXLXJsSVl2eHF2QmJFdTZaWlFTSmtlN0dBM1B1OXNWYzRXTEpJelpjbVFmX2ZGVnBIOTBOYmx6UA?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C007",
       "size": 6,
       "official": false,
       "publishers": [
@@ -572,6 +781,18 @@
         "울산종합일보"
       ],
       "articles": [
+        {
+          "title": "조용식 울산시교육감, 교육복지 교부금 감액 방침에 우려 표명",
+          "publisher": "울산종합일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:41+09:00",
+          "dateOnly": false,
+          "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065591503525438",
+          "direct": true,
+          "summary": "조용식 울산시교육감이 교육부의 지방교육재정교부금법 시행령 및 시행규칙 개정에 대해 보편적 교육복지를 위축시키고 교육자치를 훼손할 수 있다며 강한 우려를 표명했다. 조용식 교육감은 16일 입장문을 통해 교육재정의 효율성을 높인다는 명분으로 교육복지 사업에 재정적 불이익을 주는 것은 공교육의 공공성과 학생들의 보편적 교육권을 약화시키는 조치라며 정책 추진 중단 ...",
+          "resolvedFrom": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NWmx4VW9EU0RwR1k4UE43aXBrblFzZUJCR2pxbzhablRzYXNodWlVZnpsdlRzQ00yMTRKVWtiaTBLWFM2SHNxeGszVU1VYUxvcUF5UEs1SlpOZHNfN2trUE81UWZVM2FFU3BkSWxR?oc=5"
+        },
         {
           "title": "조용식 울산시교육감, 교육복지 교부금 감액 방침에 우려 표명",
           "publisher": "울산종합일보",
@@ -641,88 +862,7 @@
       ]
     },
     {
-      "id": "C006",
-      "size": 6,
-      "official": false,
-      "publishers": [
-        "Naver Blog",
-        "브레이크뉴스",
-        "음성신문",
-        "이뉴스투데이",
-        "충북데일리",
-        "충청매일"
-      ],
-      "articles": [
-        {
-          "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결 : 네이버 블로그",
-          "publisher": "Naver Blog",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T09:07+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWZYdzN6OERmYlJEaG9oUFBOdTQwcGRLOFVRUXhqYkR6WExocGNMdVFMY1pBVXhLY245V2p6TGw3dzh3Y3h5XzJySVk0Q0piU0xPbDFUOVhPT0JLTUowdldGTnN1ZHZ2ZGhaNDFUNFQ2eUZqYW51MDN4cHpGZEozUENxTkNjNWpjeDVmbG9ORQ?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "충북교육청, 교육청노조와 2026년 노사협의 합의",
-          "publisher": "음성신문",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T09:36+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QWUQ4VUg2T1NHR0h3eDJkbHlrYk9EUDA2NjRlYmlnR21Hc25jWW1DeUZnMHl5RVdpdGpGRGRpc3A0d1hlUDhrYWdnYS1aVWdkNVpHaXhhaTR0dmdaaHktTGJQNlFMaVNtR2fSAW5BVV95cUxPckNhR1o3QXNvT1NqUWF4VkZ4cGt1Y0x0bVYxSGN0ZVBMM2RFSWhubkZTY0pFUENnSERTSEVCM2p1V0FXaUxYY011b0lzTkE1dkduX3FWRFBROXhZcHhIUmZxUkFCQ0xoQnRYLXhqUQ?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결 외 (12월16일 종합)",
-          "publisher": "충북데일리",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T10:31+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OSFZ0RGg5Tzk2WW41SzFlQWxvQmNQV3hEWXAtWVZkaTJQbVhrclh6cnZZRnpGUFNGN3ZZWlpmTzU4ZXJ1NFUxMGlNTWd4bU9naUVkZHhlcGxLSzdQRmxGRnpn?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "충북교육청, 노조와 '26년 노사협의회 협약 체결… 지방공무원 처우·행정업무 경감 등 10건 합의",
-          "publisher": "브레이크뉴스",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T16:14+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKeVZzb3VfaG5OTkhseF9GbmdyOFBIS1R5U0FLVFJya3drUGlfa0toY1BmOEcxdHJsTzJiVVVhUWF4WVFJQXRveg?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결",
-          "publisher": "충청매일",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T18:40+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01SzJxdjFZejdfcjBlcWVJR3pRLVZ2ZHRXVGFjMHJqbnRzSGNyWjFIajA3Ull1cVViSS1mbGlvU0JjMllUcFNKcHpvRXNseWNINDA3aU9qSXR4Mi1zVHlYOU1qYkVjb3FDREE?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "충북교육청·충북교육청노조, ‘2026년 노사협의회’ 10건 합의안 협약 체결",
-          "publisher": "이뉴스투데이",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T21:10+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YZHlEMXBSeC1BMjduLVJxMldtb0xJNjNwdWVrYS1kRG9JSEpmV2llVzRBR19Bajl6ajgxc0puMjRmR1lCSVhobFFUWVg4OXVERHpfWDlFakZIbHc2T05TMHNDbVVITlNpSkVGUXF6MFbSAXRBVV95cUxPS0VSbmRTMXg0bE04STA4blpqWFpnM3FjNGRMTEhjUXZiRFZEN01aZkxaZUlEc2FDdmRvRzlJeXhCVXlSZF82R3Q4WXNEeXpGUXZPTFplOUgwUFpxTEphNDZwOFdneEJoeE42cnM5d21fVXVoNA?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C007",
+      "id": "C008",
       "size": 6,
       "official": false,
       "publishers": [
@@ -803,76 +943,76 @@
       ]
     },
     {
-      "id": "C008",
+      "id": "C009",
       "size": 5,
       "official": false,
       "publishers": [
-        "단디뉴스",
-        "대학IN",
-        "더경남뉴스",
-        "신아일보",
-        "진주신문"
+        "브레이크뉴스",
+        "음성신문",
+        "이뉴스투데이",
+        "충북데일리",
+        "충청매일"
       ],
       "articles": [
         {
-          "title": "경상국립대, 18일 고교생·학부모 대상 오픈 캠퍼스 개최",
-          "publisher": "진주신문",
+          "title": "충북교육청, 교육청노조와 2026년 노사협의 합의",
+          "publisher": "음성신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T12:58+09:00",
+          "published": "2026-12-16T09:36+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11d2dIRVpRdk53eVIwaVNyd0Q3Q29IR3FnN0cxdEpGd0Jmc1hyN2NUVjRTSjZDZXJIbkhpak42UTBnYk5sbGwzOEU0WlV6dF9UWG95UVpRMldxNDBrWHdncmFfbDZta3Zx0gFsQVVfeXFMTTAyd1VfcUU5dWhsbjBIOWx3Vm5UX1hueXZHWFBIcDJBQmlQOEhoVzFQcEhmbG01bW9laWw0OFAzQmFNaXFZMHh0RVpJU2MyRlhPbGdxZ0tvTXRONi1zdTBCUWd3Qlo4Q1djUVNi?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QWUQ4VUg2T1NHR0h3eDJkbHlrYk9EUDA2NjRlYmlnR21Hc25jWW1DeUZnMHl5RVdpdGpGRGRpc3A0d1hlUDhrYWdnYS1aVWdkNVpHaXhhaTR0dmdaaHktTGJQNlFMaVNtR2fSAW5BVV95cUxPckNhR1o3QXNvT1NqUWF4VkZ4cGt1Y0x0bVYxSGN0ZVBMM2RFSWhubkZTY0pFUENnSERTSEVCM2p1V0FXaUxYY011b0lzTkE1dkduX3FWRFBROXhZcHhIUmZxUkFCQ0xoQnRYLXhqUQ?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "경상국립대, 18일 ‘GNU 대학 오픈 캠퍼스’ 개최",
-          "publisher": "대학IN",
+          "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결 외 (12월16일 종합)",
+          "publisher": "충북데일리",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T13:49+09:00",
+          "published": "2026-12-16T10:31+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zYVRBU1lCSW9NNUo2QTBVb1lBZXBmbVN0Q245bndVNlBqWDlrakc0a2hMYTFlRkxmX3phazhaT253STVXbEtZVnZoQ1B1d0V0NmFnNVd4ZUlpLWNyUzlaNGZ3d2R5dE00S2hYaNIBcEFVX3lxTE15Mks5X01pV0NuVHdpRTdWdm44Y0lVaWRUUEMxTjlfUmlJYUFEbW1sT2VELWZNbE4xM1VFWGhrblJJNFNaQkQ1TkNFRm8teDMwOThfY3lxWDA5YWxOMFBacjZyckMzNU5wVWctQm9ib18?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OSFZ0RGg5Tzk2WW41SzFlQWxvQmNQV3hEWXAtWVZkaTJQbVhrclh6cnZZRnpGUFNGN3ZZWlpmTzU4ZXJ1NFUxMGlNTWd4bU9naUVkZHhlcGxLSzdQRmxGRnpn?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "경상국립대, 18일 ‘GNU 대학 오픈 캠퍼스’ 개최",
-          "publisher": "신아일보",
+          "title": "충북교육청, 노조와 '26년 노사협의회 협약 체결… 지방공무원 처우·행정업무 경감 등 10건 합의",
+          "publisher": "브레이크뉴스",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T13:52+09:00",
+          "published": "2026-12-16T16:14+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KaUZ5Zm1kc0thNGVOSEJ3RmF5MzQ4RnhyclVvU2xha2ZSdXVfbndiRFRocUJQV21LWHdRajNZcVhCejJjNE9hTU83ZkpNNnJVZWhpbFpuaGFnMFdpcHRWcS0wR3VmY0RaOGh0d0ktb0o?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKeVZzb3VfaG5OTkhseF9GbmdyOFBIS1R5U0FLVFJya3drUGlfa0toY1BmOEcxdHJsTzJiVVVhUWF4WVFJQXRveg?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "경상국립대 ‘GNU대학오픈’ 캠퍼스 개최",
-          "publisher": "단디뉴스",
+          "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결",
+          "publisher": "충청매일",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T17:36+09:00",
+          "published": "2026-12-16T18:40+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GUDJLdUUxYmxDZ0EwZEg0dS1IMlFXcEMyMTlfOE1STTlMaTFfVldDV0RrS05TcDJzOGtNcDF4eDY3TFRVVDFBWG1LbEhQcnlhUnNkN3h1THJrSDVDam1zR1dwZVJ5R1QyYWNZ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01SzJxdjFZejdfcjBlcWVJR3pRLVZ2ZHRXVGFjMHJqbnRzSGNyWjFIajA3Ull1cVViSS1mbGlvU0JjMllUcFNKcHpvRXNseWNINDA3aU9qSXR4Mi1zVHlYOU1qYkVjb3FDREE?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "경상국립대, 오는 18일 ‘GNU 대학 오픈 캠퍼스’ 개최···지역 고교생·학부모 전공 탐색 지원",
-          "publisher": "더경남뉴스",
+          "title": "충북교육청·충북교육청노조, ‘2026년 노사협의회’ 10건 합의안 협약 체결",
+          "publisher": "이뉴스투데이",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T21:53+09:00",
+          "published": "2026-12-16T21:10+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BR3lnZ0RRY1Z2dmppNTVfVWRCSFEzY2hpQ24tYXFFX1YtRGF0b2ZYaWdvQ0RiOHBxTTY2cUpEeDg2T3U0T0ZTeE4zRzJLSzdfcEloYQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YZHlEMXBSeC1BMjduLVJxMldtb0xJNjNwdWVrYS1kRG9JSEpmV2llVzRBR19Bajl6ajgxc0puMjRmR1lCSVhobFFUWVg4OXVERHpfWDlFakZIbHc2T05TMHNDbVVITlNpSkVGUXF6MFbSAXRBVV95cUxPS0VSbmRTMXg0bE04STA4blpqWFpnM3FjNGRMTEhjUXZiRFZEN01aZkxaZUlEc2FDdmRvRzlJeXhCVXlSZF82R3Q4WXNEeXpGUXZPTFplOUgwUFpxTEphNDZwOFdneEJoeE42cnM5d21fVXVoNA?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C009",
+      "id": "C010",
       "size": 5,
       "official": false,
       "publishers": [
@@ -941,7 +1081,7 @@
       ]
     },
     {
-      "id": "C010",
+      "id": "C011",
       "size": 5,
       "official": false,
       "publishers": [
@@ -1010,76 +1150,76 @@
       ]
     },
     {
-      "id": "C011",
+      "id": "C012",
       "size": 5,
       "official": false,
       "publishers": [
-        "BBS불교방송",
-        "경남포스트",
-        "동양일보",
-        "서울뉴스통신",
-        "청년투데이"
+        "jbjnews",
+        "완주신문",
+        "전북제일신문",
+        "전북중앙",
+        "한국교육신문"
       ],
       "articles": [
         {
-          "title": "충북교육청, 퇴직교직원의 경험을 학교지원의 힘으로",
-          "publisher": "청년투데이",
+          "title": "교권침해 보호조치 비용 구상권 행사 추진",
+          "publisher": "jbjnews",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T13:22+09:00",
+          "published": "2026-12-16T16:23+09:00",
           "dateOnly": false,
-          "url": "https://www.fnnews21.com/news/articleView.html?idxno=61625",
+          "url": "https://www.jbjnews.com/news/articleView.html?idxno=334401",
           "direct": true,
-          "summary": "[청년투데이=장효남] 충청북도교육청은 교육부의 '2026년 학교지원 전담기구 운영 우수사례'에 퇴직교직원을 활용한 교육활동 지원 사업인 동행교육지원단 운영이 선정됐다고 밝혔다.교육부와 한국교육개발원은 학교 행정업무 경감 및 효율화 사업의 일환으로 전국 시‧도교육청의 학교지원 전담기구 운영 사례를 대상으로 서면 심사를 진행해 총 17편의 우수사례를 선정했다."
+          "summary": "구상권 행사가 결정되면 교육활동 침해행위를 한 학생의 보호자 등에게 청구 금액과 산출 근거를 서면으로 통지하고, 30일 이내에 납부하도록 한다. 1차 통지 후에도 납부하지 않을 경우 30일 이상의 납부기한을 정해 다시 통지하며, 2차 통지 후에도 미납할 경우 청구 금액과 납부 능력, 소송 실익 등을 종합적으로 고려해 민사소송 제기 여부를 결정할 방침이다."
         },
         {
-          "title": "충북교육청, 퇴직교직원의 경험을 학교지원의 힘으로",
-          "publisher": "경남포스트",
+          "title": "교권침해 치료비, 가해 측에 청구",
+          "publisher": "완주신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T09:44+09:00",
+          "published": "2026-12-16T11:03+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UcnBJcC1yWnV5dWc4STEyNUF1UFdwdndhbElHcmdad3dQVnl2WWVQRTNCRzdnWWNJaWNfU3lFQjBxSldmVU8xQ2VKUEVIbmV5?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RdkNfbWxKcEdKb2l1eEpDYWE2WFpaa0o2MVp3dHR6LXNCekNUUnE1a2VtZW5OQU5UWHd6c0Rkb1A2aUVLVWtJTTNZNmdpUjJ3d2tZZk1TRDdyZWljZ2dF?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "충북교육청 ‘동행교육지원단’ 교육부 학교지원 우수 사례 선정",
-          "publisher": "동양일보",
+          "title": "교권침해 보호조치 비용 구상권 행사 추진",
+          "publisher": "전북제일신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T15:06+09:00",
+          "published": "2026-12-16T15:21+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84QkFBRmtLbVpzRy1JRWxIZE5OUzdWTXJ4X190T1JLbUJ0YnhmWXhiUkxLWTFpaG1QN3lyeURvOTBmWWl4NWVXNlplN0pYYTJJSHZ5Z045MzVJaDVkZHMtUDFVTTBURFB3LXZN?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DaUtlS1FuMENfbWZwMzdFYVJjaUN5dGljRWxlUkFYMmpiMkM4ZjN5dUY5MHFkaGUyMl9KT0ZCSHhZYm9CX1FfVGVlLUhEX0JkWHNWVWlVU3VWMXl4WTItVTd1WFdfUTJXRGc?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "충북교육청 동행교육지원단 운영, 교육부 학교지원 우수 사례 선정",
-          "publisher": "BBS불교방송",
+          "title": "도교육청, 교권침해 보호조치 비용 ‘구상권 행사’ 추진",
+          "publisher": "전북중앙",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T15:18+09:00",
+          "published": "2026-12-16T18:17+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FSHNkb21OQWRxUUR0VWg3bkdFdTROUnNWeXRBQ3lZd29lLTZ6bG1IYTM1STVaM0lwYXVybkNWSlNtZFhpNHk2aHZWN21tODV1djRGcERjeHZ1emJjOXlTaVJrZE5mOXFVSk13?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWWkFGYVBSM19IZHRWYl9VZXdSZzBadmtVT2djbDBmUXlGNThHajhwNzR1MEhVMTUyV21XNC1QUVpBUmFjcG1aR1QxNGFaOWpqMVJEUV9sck5EUjFBTVZ5aF81T3ViZUwy0gFrQVVfeXFMTXZXZW1oWjFocm9GM3hDNk02VDdHVlpTcTVkSUllVWhzV3haYjFNbklQYjRsampWUEFOTE9CRWhEVHJ0RXlhTHdqLURkWDJKMnFWclJtbkxqVk5qNFhiczNZS1FtSnEyczdzc00?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "충북교육청, 퇴직교직원의 경험을 학교지원 운영",
-          "publisher": "서울뉴스통신",
+          "title": "전북, 교권침해 치료비 가해자에 구상권 행사",
+          "publisher": "한국교육신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T16:51+09:00",
+          "published": "2026-12-16T18:49+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JNVBpMF9waTRRc3J5R1JVdGEwdzBuaHpwNWtYREhKZm9udnJMTUtaVVdMSndhOGt0R05XeU9hdW1WSndsR0tUVDJpZVlZY0RPSml4d2tsV18tZGNqdzh3UGpwRWxPbmU3Q25r?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHFCakdQRklRX0YwbmhUQVRJLWhDZ0JvZ3RPNTU3aEtrR3JNN3dQX1JMLU9NdmgtMnhCSUhHVTVfckI2cF96T05PNlpwS0NjMmEyRThJSEZYdUU1RUQw?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C012",
+      "id": "C013",
       "size": 5,
       "official": false,
       "publishers": [
@@ -1148,17 +1288,27 @@
       ]
     },
     {
-      "id": "C013",
+      "id": "C014",
       "size": 5,
       "official": false,
       "publishers": [
         "서울시티",
         "서울신문",
-        "서울신문 on MSN",
         "열린뉴스통신",
         "파이낸스투데이"
       ],
       "articles": [
+        {
+          "title": "주무열 서울시의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상’ 수상",
+          "publisher": "서울신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:13+09:00",
+          "dateOnly": false,
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/12/16/20261216500202",
+          "direct": true,
+          "summary": "주무열 서울시의원이 16일 서울시의회에서 열린 시상식에서 대한민국시도의회의장협의회 우수의정대상을 받았다. 임기 시작 뒤 용역 심사와 산하기관 운영의 문제를 바로잡고, 예산·기금 심사로 재정 건전성을 높인 점이 공적으로 인정됐다."
+        },
         {
           "title": "김회근 서울시의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상’ 수상",
           "publisher": "서울신문",
@@ -1180,17 +1330,6 @@
           "url": "https://www.onews.tv/news/articleView.html?idxno=294144",
           "direct": true,
           "summary": "(서울=열린뉴스통신) 박소연 기자 = 급변하는 교육 환경 속에서 학생의 학습권 보호와 교권 확립을 동시에 뒷받침할 실효성 있는 지방의회 정책 감시가 요구되고 있다. 서울시의회 교육위원회 곽인혜 의원(더불어민주당, 강북3)이 16일 서울시의회 별관 제1대회의실에서 열린 대한민국시도의회의장협의회 ‘제18회 우수의정대상’ 시상식에서 우수의정대상을 받았다.지방자치 ..."
-        },
-        {
-          "title": "주무열 서울시의원, 대한민국시도의회의장협의회 제18회 우수의정대상 수상",
-          "publisher": "서울신문 on MSN",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T07:13+09:00",
-          "dateOnly": false,
-          "url": "https://www.msn.com/ko-kr/news/other/%EC%A3%BC%EB%AC%B4%EC%97%B4-%EC%84%9C%EC%9A%B8%EC%8B%9C%EC%9D%98%EC%9B%90-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%8B%9C%EB%8F%84%EC%9D%98%ED%9A%8C%EC%9D%98%EC%9E%A5%ED%98%91%EC%9D%98%ED%9A%8C-%EC%A0%9C18%ED%9A%8C-%EC%9A%B0%EC%88%98%EC%9D%98%EC%A0%95%EB%8C%80%EC%83%81-%EC%88%98%EC%83%81/ar-AA2jEDM2",
-          "direct": false,
-          "summary": "서울시의회 주무열 의원(관악2, 더불어민주당)이 16일 서울시의회 별관 제1대회의실에서 열린 시상식에서 대한민국시도의회의장협의회가 수여하는 ‘제18회 우수의정대상’을 수상했다. 주무열 의원은 지난 7월 임기 시작 이후 용역 심사와 산하기관 운영의 불합리를 바로잡고, ..."
         },
         {
           "title": "곽인혜 서울시의원, ‘제18회 우수의정대상’ 수상",
@@ -1217,7 +1356,7 @@
       ]
     },
     {
-      "id": "C014",
+      "id": "C015",
       "size": 4,
       "official": false,
       "publishers": [
@@ -1245,7 +1384,7 @@
           "kind": "news",
           "published": "2026-12-16T17:19+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wQ3R3WHM2RkNyeHEybUlnX3paclhuQTlZakVtVDZJUjFQSi1rTlFTdEtBdDB6WmxKX1U3SHd2T3lvaGdQdXVFZi1oZnJaZEU4TG1MdTF0WklDZ1nSAWBBVV95cUxPaTRVYjdobl9yS0hnbHZlbXdScnFnVUwzZXRGdnloX3Fqc3VwemlJbG52aUNaSy1uYy0wSl80NWZxZkdYN0JMVUx0Rk0wRno3Q1Q0dVZXVTJSSnl4V0lUQ3U?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pNFViN2huX3JLSGdsdmVtd1JycWdVTDNldEZ2eWhfcWpzdXB6aUlsbnZpQ1pLLW5jLTBKXzQ1ZnFmR1g3QkxVTHRGTTBGejdDVDR1VldVMlJKeXhXSVRDddIBYEFVX3lxTE9pNFViN2huX3JLSGdsdmVtd1JycWdVTDNldEZ2eWhfcWpzdXB6aUlsbnZpQ1pLLW5jLTBKXzQ1ZnFmR1g3QkxVTHRGTTBGejdDVDR1VldVMlJKeXhXSVRDdQ?oc=5",
           "direct": false,
           "summary": ""
         },
@@ -1274,7 +1413,7 @@
       ]
     },
     {
-      "id": "C015",
+      "id": "C016",
       "size": 4,
       "official": false,
       "publishers": [
@@ -1331,7 +1470,7 @@
       ]
     },
     {
-      "id": "C016",
+      "id": "C017",
       "size": 4,
       "official": false,
       "publishers": [
@@ -1388,104 +1527,217 @@
       ]
     },
     {
-      "id": "C017",
+      "id": "C018",
       "size": 4,
       "official": false,
       "publishers": [
-        "완주신문",
-        "전북제일신문",
-        "전북중앙",
-        "한국교육신문"
+        "경기경제신문",
+        "글로벌경제신문",
+        "매일일보",
+        "중부시사신문"
       ],
       "articles": [
         {
-          "title": "‘교권침해 보호조치 비용 구상권 행사 추진’",
-          "publisher": "jnv.co.kr",
+          "title": "경기도교육청, ‘경기교육 대전환'...내년 3월 조직개편 본격화",
+          "publisher": "글로벌경제신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T16:04+09:00",
+          "published": "2026-12-16T17:05+09:00",
           "dateOnly": false,
-          "url": "https://www.jnv.co.kr/news/articleView.html?idxno=17762",
-          "direct": true,
-          "summary": "전북특별자치도교육청은 교권침해 피해교원의 신속한 치료와 회복을 돕고 교육활동 침해행위에 대한 금전적 책임을 명확히 하기 위해 ‘구상권 행사’를 본격 추진한다고 16일 밝혔다. 구상권 행사는 교육활동 침해로 피해를 입은 교원의 심리상담비와 진료비 등 보호조치 비용을 교육청이 먼저 부담한 뒤 교육활동 침해행위를 한 학생의 보호자 등에게 해당 비용을 청구하는 것 ...",
-          "resolvedFrom": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DaUtlS1FuMENfbWZwMzdFYVJjaUN5dGljRWxlUkFYMmpiMkM4ZjN5dUY5MHFkaGUyMl9KT0ZCSHhZYm9CX1FfVGVlLUhEX0JkWHNWVWlVU3VWMXl4WTItVTd1WFdfUTJXRGc?oc=5"
-        },
-        {
-          "title": "교권침해 치료비, 가해 측에 청구",
-          "publisher": "완주신문",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T11:03+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RdkNfbWxKcEdKb2l1eEpDYWE2WFpaa0o2MVp3dHR6LXNCekNUUnE1a2VtZW5OQU5UWHd6c0Rkb1A2aUVLVWtJTTNZNmdpUjJ3d2tZZk1TRDdyZWljZ2dF?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ndXAtVV92R0QwMTZLUmhPUGhwQ3RfckpkY2lzU3BLMnJSVEY1ckY2bFRhS0NPNDNCSGllOFNlVzJqQXhCZG1fbTQwU2tCRks4RDhfQnI0dThSQTk1RnlSckdTZVpmcW5CcU1EcdIBcEFVX3lxTFBpSm90eWVrNENkdks5ME1GUGNZX2lENVZQeG5IcG81MEl2amh1T3JWb2UxaDd5aEFVelhFNF9jOVJOLUVTUmFMLWdaYUlqYmlOMU1OZ2RQSmZ5Q0hMZnFNc3VVZ1pncXVHNTRHNEt0ZEQ?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "교권침해 보호조치 비용 구상권 행사 추진",
-          "publisher": "전북제일신문",
+          "title": "경기도교육청, 내년 3월 조직개편 작업 구체화",
+          "publisher": "매일일보",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T15:21+09:00",
+          "published": "2026-12-16T17:15+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DaUtlS1FuMENfbWZwMzdFYVJjaUN5dGljRWxlUkFYMmpiMkM4ZjN5dUY5MHFkaGUyMl9KT0ZCSHhZYm9CX1FfVGVlLUhEX0JkWHNWVWlVU3VWMXl4WTItVTd1WFdfUTJXRGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BT1FFM01UYzNuWU53SHRZQkdzUXFnTzIxR2JHQUtTV216MzBld1k4NlRrQ0JNallMNDVsOXJuMmk1VnRwWmZyOHdwa284ZDBHZXNCd0dacUZWSTRCSHJ5T1ROMlo?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "도교육청, 교권침해 보호조치 비용 ‘구상권 행사’ 추진",
-          "publisher": "전북중앙",
+          "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+          "publisher": "중부시사신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T18:17+09:00",
+          "published": "2026-12-16T18:10+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWWkFGYVBSM19IZHRWYl9VZXdSZzBadmtVT2djbDBmUXlGNThHajhwNzR1MEhVMTUyV21XNC1QUVpBUmFjcG1aR1QxNGFaOWpqMVJEUV9sck5EUjFBTVZ5aF81T3ViZUwy0gFrQVVfeXFMTXZXZW1oWjFocm9GM3hDNk02VDdHVlpTcTVkSUllVWhzV3haYjFNbklQYjRsampWUEFOTE9CRWhEVHJ0RXlhTHdqLURkWDJKMnFWclJtbkxqVk5qNFhiczNZS1FtSnEyczdzc00?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlb2tDdzN0TmNWbktFYlBLb3JfczVWWm91UVlQSlhLREVJLUMzYXc4bjlUVXg4Q1ZZaXRvbDFrcnBrZ3h5cy02X1QyR0w3VGZmSndSVWw2U1hpZ0tybTEwVG82aw?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "전북, 교권침해 치료비 가해자에 구상권 행사",
-          "publisher": "한국교육신문",
+          "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+          "publisher": "경기경제신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T18:49+09:00",
+          "published": "2026-12-16T18:25+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWHFCakdQRklRX0YwbmhUQVRJLWhDZ0JvZ3RPNTU3aEtrR3JNN3dQX1JMLU9NdmgtMnhCSUhHVTVfckI2cF96T05PNlpwS0NjMmEyRThJSEZYdUU1RUQw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUmFWd3hqaWFQU2U0c29POEFrdm43QTNPdGpxR3U1Sk1fNFRVLVNRS21tMWoyX3A3RU1WYU05ZGhkV1AxSzlQSjBkRExnbUt5Z05HSXVRN0NpZFU?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C018",
+      "id": "C019",
       "size": 4,
       "official": false,
       "publishers": [
-        "경남포스트",
-        "금강일보",
-        "뉴시스",
-        "충청뉴스"
+        "미디어투데이",
+        "전북금강일보",
+        "전북소비자저널",
+        "전북제일신문"
       ],
       "articles": [
         {
-          "title": "대전시교육청, 2026년 대전희망인재 70명 선정",
-          "publisher": "경남포스트",
+          "title": "도민의 목소리가 전북교육 정책이 되다",
+          "publisher": "전북제일신문",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T09:57+09:00",
+          "published": "2026-12-16T15:24+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXMDlwdzFBSkpLczFhLVVueFFFNG5hVGFYdC1pZmZlNDl4QVZYVExvWk96NkZLa2czME1HYzlYWkxpS1MtdWJ4UWc0UUo2dURM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZOTNtb1FMQnRzYUtGUTFfc2QwQmNUWGFmdVNnN1hLN1NEdlBLNERDY01EX0RvN3ZGc3JPRGNScmdqcnZYZ1czNVhLd0ItR1pVZDJsYXJiVzFzQVFUeW5WQXdJeTRPSm95YUE?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "대전시교육청, '대전희망인재' 선정식…70명에 증서전달",
-          "publisher": "뉴시스",
+          "title": "도민의 목소리가 전북교육 정책이 되다",
+          "publisher": "미디어투데이",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T15:22+09:00",
+          "published": "2026-12-16T15:42+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNUlJveDE5aVdvRkxmTUxwWWFhV3JjT2ZHVjByTHpoNVVSUldVYXgtUG5Fem5ZN2haR3YyS2xWVmNiQ1cyVEs5Y1YxTlVkdWlrMDRaUUV0MlNNTm9laENEUEE2ZENlcWhZS2oxWHd4N0NWSk1uUDNSZdIBeEFVX3lxTFBNUlJveDE5aVdvRkxmTUxwWWFhV3JjT2ZHVjByTHpoNVVSUldVYXgtUG5Fem5ZN2haR3YyS2xWVmNiQ1cyVEs5Y1YxTlVkdWlrMDRaUUV0MlNNTm9laENEUEE2ZENlcWhZS2oxWHd4N0NWSk1uUDNSZQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JR1ktR2g1TXFXbXZvRlV3MnZQN2pHVHY3cW5CMUxMVVAxOFF0UnpleU8zNVUxMVdLWkhZeUJVYXZfNWZPaTJabzh3?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "도민의 목소리가 전북교육 정책이 되다",
+          "publisher": "전북금강일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:07+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LRENEcTl1MHZoOUw4TmlKeDFjYkRpRlVYTm1CWTR3eUJtYmtES1dEZXRveXh0TkZ0Ui1wVGZHSHo?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "전북교육 정책, 도민과 교직원이 직접 제안하고 함께 만든다!",
+          "publisher": "전북소비자저널",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:51+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjZFlLQ2ZMOTE5VjZCYzhIUm1xbVlUejdjbUtTZ0ZINmhwQVdNblo4aUJUNEoxTWpQdG5CbzVITFVqZGtjOFBqbFh3a1Y4dHpyRzdJeGFDSkt6dThUNFNjcFFCWQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C020",
+      "size": 4,
+      "official": false,
+      "publishers": [
+        "단디뉴스",
+        "대학IN",
+        "신아일보",
+        "진주신문"
+      ],
+      "articles": [
+        {
+          "title": "경상국립대, 18일 고교생·학부모 대상 오픈 캠퍼스 개최",
+          "publisher": "진주신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T12:58+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11d2dIRVpRdk53eVIwaVNyd0Q3Q29IR3FnN0cxdEpGd0Jmc1hyN2NUVjRTSjZDZXJIbkhpak42UTBnYk5sbGwzOEU0WlV6dF9UWG95UVpRMldxNDBrWHdncmFfbDZta3Zx0gFsQVVfeXFMTTAyd1VfcUU5dWhsbjBIOWx3Vm5UX1hueXZHWFBIcDJBQmlQOEhoVzFQcEhmbG01bW9laWw0OFAzQmFNaXFZMHh0RVpJU2MyRlhPbGdxZ0tvTXRONi1zdTBCUWd3Qlo4Q1djUVNi?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "경상국립대, 18일 ‘GNU 대학 오픈 캠퍼스’ 개최",
+          "publisher": "대학IN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T13:49+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zYVRBU1lCSW9NNUo2QTBVb1lBZXBmbVN0Q245bndVNlBqWDlrakc0a2hMYTFlRkxmX3phazhaT253STVXbEtZVnZoQ1B1d0V0NmFnNVd4ZUlpLWNyUzlaNGZ3d2R5dE00S2hYaNIBcEFVX3lxTE15Mks5X01pV0NuVHdpRTdWdm44Y0lVaWRUUEMxTjlfUmlJYUFEbW1sT2VELWZNbE4xM1VFWGhrblJJNFNaQkQ1TkNFRm8teDMwOThfY3lxWDA5YWxOMFBacjZyckMzNU5wVWctQm9ib18?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "경상국립대, 18일 ‘GNU 대학 오픈 캠퍼스’ 개최",
+          "publisher": "신아일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T13:52+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KaUZ5Zm1kc0thNGVOSEJ3RmF5MzQ4RnhyclVvU2xha2ZSdXVfbndiRFRocUJQV21LWHdRajNZcVhCejJjNE9hTU83ZkpNNnJVZWhpbFpuaGFnMFdpcHRWcS0wR3VmY0RaOGh0d0ktb0o?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "경상국립대 ‘GNU대학오픈’ 캠퍼스 개최",
+          "publisher": "단디뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:36+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GUDJLdUUxYmxDZ0EwZEg0dS1IMlFXcEMyMTlfOE1STTlMaTFfVldDV0RrS05TcDJzOGtNcDF4eDY3TFRVVDFBWG1LbEhQcnlhUnNkN3h1THJrSDVDam1zR1dwZVJ5R1QyYWNZ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C021",
+      "size": 4,
+      "official": false,
+      "publishers": [
+        "뉴스핌",
+        "로컬투데이",
+        "충남일보",
+        "충청뉴스"
+      ],
+      "articles": [
+        {
+          "title": "대전서 배우고 지역 기업 취업…'대전희망인재' 70명 첫발",
+          "publisher": "로컬투데이",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:23+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUUR3MDhzVWpERHM4bTRJWWxBalpwckMxWXVYRzJJUkNFR2xZd1hUaEh3ZzlmUlMwZ0o4YlRFbmpwMExwQWhHU1VXalJBLXcwdW8xTU5fbVozb1Ewc3UtUVJDX3o5b010UnR5YTIwUjM?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시교육청, 대전희망인재 70명 선정…38개 기업 취업 연계",
+          "publisher": "충남일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:39+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84aDRiY0NCR2kxRE53SEp3MHJDWEFKUzlYZG5jbV96cHVjS3g0UlFyT0l0bFpSdC1XX3ZpZHhTMVNWeEtsUkowN2hHQ0p6Ynl2OVFyRWpfWEhZSGpoQkwzN015ek4zYlVjVEwwbHZpRUtqdw?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전교육청, 지역 취업 직업계고 학생 70명 '희망인재' 선정",
+          "publisher": "뉴스핌",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:41+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TV0V4eUdlN0l3LWNmeGlPcFhJa3dCNC0xNGFySmZwWkRvbWMwV3F1WEhNS1d1NHNxRmF6WlUzcFRUN0NOZjhOeG1PdzBiTHVabThjRnViak05UC1n?oc=5",
           "direct": false,
           "summary": ""
         },
@@ -1499,79 +1751,80 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMlF6ZW5YTU9pTlFqT2huaXpQOWl4enFaVzVyZFhpRWNTVGQ3bE1sRzZ2SVhxbnJLNDc4WXhGbFlNSHNlMEw3YV9ZRFpMVDlFWnowdnFUUUVzWEJwYUFmWThJcTNueTVPdWU2Tg?oc=5",
           "direct": false,
           "summary": ""
-        },
-        {
-          "title": "대전시교육청, ‘2026년 대전희망인재’ 70명 선정",
-          "publisher": "금강일보",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T18:43+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lQ1lpQklVOXRHUU82QWdoSDhDUVFZcFo1ZHYzdGZCZklWbTA2eHQ1T1RlQlhRc01PRFJ4bFcxOFFUczlPcVZrN2ZUbThqeEptaV9zOVRyMURSZzNsV1VFQmktUjJWelNjdmc?oc=5",
-          "direct": false,
-          "summary": ""
         }
       ]
     },
     {
-      "id": "C019",
+      "id": "C022",
       "size": 4,
       "official": false,
       "publishers": [
         "BBS불교방송",
-        "뉴시스",
-        "인천신문",
-        "한국NGO신문"
+        "경남포스트",
+        "동양일보",
+        "서울뉴스통신"
       ],
       "articles": [
         {
-          "title": "‘AI 수능 부정 시연·순천대 의대 60명 배정’ 실질적 변화 이끌어, 김문수 의원, 3년 연속 국감 우수의원",
-          "publisher": "한국NGO신문",
+          "title": "충북교육청, 퇴직교직원의 경험을 학교지원의 힘으로",
+          "publisher": "megaccnews",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T17:10+09:00",
+          "published": "2026-12-16T07:40+09:00",
           "dateOnly": false,
-          "url": "https://www.ngonews.kr/news/articleView.html?idxno=246289",
+          "url": "https://www.megaccnews.com/news/articleView.html?idxno=24743",
           "direct": true,
-          "summary": "정쟁과 일회성 호통으로 흐르기 쉬운 국정감사 현장에서 구체적인 제도 개선과 행정적 결실을 이끌어낸 의정활동이 높은 평가를 받았다. 국회 교육위원회 소속 더불어민주당 김문수 의원(전남 순천갑)이 2026년도 더불어민주당 국정감사 우수의원에 이름을 올리며, 2024년 제22대 국회 입성 이후 3년 연속 선정이라는 기록을 세웠다. 한병도 원내대표는 지난 15일 ..."
+          "summary": "기사의 본문 내용은 이 글자크기로 변경됩니다. ▲ 충북교육청, 퇴직교직원의 경험을 학교지원의 힘으로 (충청북도교육청 제공) [메가충청뉴스] 충청북도교육청은 교육부의 ‘2026년 학교지원 전담기구 운영 우수사례’에 퇴직교직원을 활용한 교육활동 지원 사업인 동행교육지원단 운영이 선정됐다고 밝혔다. 교육부와 한국교육개발원은 학교 행정업무 경감 및 효율화 사업의 ...",
+          "resolvedFrom": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UcnBJcC1yWnV5dWc4STEyNUF1UFdwdndhbElHcmdad3dQVnl2WWVQRTNCRzdnWWNJaWNfU3lFQjBxSldmVU8xQ2VKUEVIbmV5?oc=5"
         },
         {
-          "title": "김문수 의원, 더불어민주당 '2026년도 국정감사 우수의원' 3년 연속 선정",
+          "title": "충북교육청, 퇴직교직원의 경험을 학교지원의 힘으로",
+          "publisher": "경남포스트",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:44+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UcnBJcC1yWnV5dWc4STEyNUF1UFdwdndhbElHcmdad3dQVnl2WWVQRTNCRzdnWWNJaWNfU3lFQjBxSldmVU8xQ2VKUEVIbmV5?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "충북교육청 ‘동행교육지원단’ 교육부 학교지원 우수 사례 선정",
+          "publisher": "동양일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:06+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84QkFBRmtLbVpzRy1JRWxIZE5OUzdWTXJ4X190T1JLbUJ0YnhmWXhiUkxLWTFpaG1QN3lyeURvOTBmWWl4NWVXNlplN0pYYTJJSHZ5Z045MzVJaDVkZHMtUDFVTTBURFB3LXZN?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "충북교육청 동행교육지원단 운영, 교육부 학교지원 우수 사례 선정",
           "publisher": "BBS불교방송",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T15:51+09:00",
+          "published": "2026-12-16T15:18+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVnB0bm5xVWVlNGZyWmVwUjJLam1oNTJmN1BjNFctWjNvcW9taWU4N1RSRnJMYU8yWWdtYzlCLV9jaXc5S0dSaXFodDlmeEtUcXROMS1Fdzc2SWRCQVJmWXljdzhFTXB2d2Jv?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FSHNkb21OQWRxUUR0VWg3bkdFdTROUnNWeXRBQ3lZd29lLTZ6bG1IYTM1STVaM0lwYXVybkNWSlNtZFhpNHk2aHZWN21tODV1djRGcERjeHZ1emJjOXlTaVJrZE5mOXFVSk13?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "'민주' 김준혁, 3년 연속 민주당 '국정감사 우수의원' 선정",
-          "publisher": "뉴시스",
+          "title": "충북교육청, 퇴직교직원의 경험을 학교지원 운영",
+          "publisher": "서울뉴스통신",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T17:05+09:00",
+          "published": "2026-12-16T16:51+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kb3p6bU5FTHdQSElPeE5OMmVLUEo3bmE0eEJ2bFowWF95Qi1BaEhYYTIxUDlKSDlJSE43M0h6UWRFYWo2TFc2S1lMN2NGeHV1YUNaT1hmWDhNUTkxWm1INNIBeEFVX3lxTE9ORHd4Ulh0NFZYeEdEcF9kbGZocWRGaHRpTldCZnRrVV9mSkNjeW11R2lMejU4VTByZ1JGUi1WeE1Jc3BERTRfTlpZYjlESEtlaGtTSDdYeWNYd0F3NmVhbHpVWW9LcndBWVJKVG1NWC1jbjVuN05Leg?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "김문수 의원, 민주당 국정감사 우수의원 3년 연속 선정",
-          "publisher": "인천신문",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T17:20+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhekFmbEZZRTJEbk9PWVlHVmc5WGJPdXdSUWdyWXp4akc2MGdNN3VfalFVbldfcTZ6U3NXYWt1Q0YyY3FqNHo3ZXVvNmY2a1Z1TUpBTVVxZlQtY0czVUhMa1pVS1RjNnd2NDVHNHNDOFZyM09a0gF4QVVfeXFMUGtVYlBwQ1phQ1FITU5wQkdwTEJHSmk4UXN2aFRjSEtoR1pLcU1KdXVfbGhxcHhnMlFIeTZpajVVa25XSzNpMkNDZDVqQ3ZmeVVCN1RyUXFpVVJPcVNWazJFNDAzVkpoZVh3Nm82aGFlUUxoczdJbXJR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JNVBpMF9waTRRc3J5R1JVdGEwdzBuaHpwNWtYREhKZm9udnJMTUtaVVdMSndhOGt0R05XeU9hdW1WSndsR0tUVDJpZVlZY0RPSml4d2tsV18tZGNqdzh3UGpwRWxPbmU3Q25r?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C020",
+      "id": "C023",
       "size": 4,
       "official": false,
       "publishers": [
@@ -1628,7 +1881,52 @@
       ]
     },
     {
-      "id": "C021",
+      "id": "C024",
+      "size": 3,
+      "official": false,
+      "publishers": [
+        "BBS불교방송",
+        "인천신문",
+        "한국NGO신문"
+      ],
+      "articles": [
+        {
+          "title": "김문수 의원, 더불어민주당 '2026년도 국정감사 우수의원' 3년 연속 선정",
+          "publisher": "BBS불교방송",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:51+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVnB0bm5xVWVlNGZyWmVwUjJLam1oNTJmN1BjNFctWjNvcW9taWU4N1RSRnJMYU8yWWdtYzlCLV9jaXc5S0dSaXFodDlmeEtUcXROMS1Fdzc2SWRCQVJmWXljdzhFTXB2d2Jv?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "김문수 의원, 민주당 국정감사 우수의원 3년 연속 선정",
+          "publisher": "인천신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:20+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhekFmbEZZRTJEbk9PWVlHVmc5WGJPdXdSUWdyWXp4akc2MGdNN3VfalFVbldfcTZ6U3NXYWt1Q0YyY3FqNHo3ZXVvNmY2a1Z1TUpBTVVxZlQtY0czVUhMa1pVS1RjNnd2NDVHNHNDOFZyM09a0gF4QVVfeXFMUGtVYlBwQ1phQ1FITU5wQkdwTEJHSmk4UXN2aFRjSEtoR1pLcU1KdXVfbGhxcHhnMlFIeTZpajVVa25XSzNpMkNDZDVqQ3ZmeVVCN1RyUXFpVVJPcVNWazJFNDAzVkpoZVh3Nm82aGFlUUxoczdJbXJR?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "‘AI 수능 부정 시연·순천대 의대 60명 배정’ 실질적 변화 이끌어, 김문수 의원, 3년 연속 국감 우수의원",
+          "publisher": "한국NGO신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-17T06:11+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UeGRmd0Q3RGl4TGhrUXBLQi03cVZLbDJ6UEVfdE8yYkl4RFFZVkMzd0doX0c4Tm5ITmE2bXNGNGRiYnN0Z3NOZTVwU0lvWGVaSG9aSXZOZFBXVGlubEZKcmhOd3FBaFJt?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C025",
       "size": 3,
       "official": false,
       "publishers": [
@@ -1673,7 +1971,52 @@
       ]
     },
     {
-      "id": "C022",
+      "id": "C026",
+      "size": 3,
+      "official": false,
+      "publishers": [
+        "뉴스파고",
+        "로컬투데이",
+        "투어코리아"
+      ],
+      "articles": [
+        {
+          "title": "대전시의회 조성칠 의장 “민생·안전 지키고 시민 신뢰 회복하겠다”",
+          "publisher": "뉴스파고",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T13:57+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUg0R1E0ZWpVbHUxMDdIYjNyemtHSzhXeUNPMUJsZl9iUHg1aXUtYThlQzZNcm1yVTFVZjY1c291Qzd4VTJ0MmZGandiaU5aX3c?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "조성칠 대전시의장, 김영미 업무추진비 논란 '대시민 사과'",
+          "publisher": "로컬투데이",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:34+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYRGZXSExQd2JrZURNVC03VC1jYkRQT1Ixazd2S0hMZGF2dDFLNWttRWVkeXZmaEUyZ3Z3Q2JZMU1aa0xxakJPZUVHSnhJcUFja18tdVppZ09fUUVibmdYU0lkNUhkSFZIQmw0TGVKM1A?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "조성칠 대전시의장, 업무추진비 논란 사과… “시민 신뢰 회복하겠다”",
+          "publisher": "투어코리아",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-17T04:06+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlUUhTX1JEU3p2aUNGdFEydlFGMW9QdGQ2Tmt5RjNBeFBtZnFDUXJYZXBRUjRIMjc3QmU3dXVNV3FBYkstV0pRWkxvaFpENnhrdVdYZkg4TVdPdGlzemo2M0tLOUVEbHdCcllYOXFB?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C027",
       "size": 3,
       "official": false,
       "publishers": [
@@ -1718,7 +2061,7 @@
       ]
     },
     {
-      "id": "C023",
+      "id": "C028",
       "size": 3,
       "official": false,
       "publishers": [
@@ -1727,17 +2070,6 @@
         "글로벌뉴스통신GNA"
       ],
       "articles": [
-        {
-          "title": "부산교육청, ‘2026 부산 고교학점제 박람회’ 대성황",
-          "publisher": "글로벌뉴스통신GNA",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T09:24+09:00",
-          "dateOnly": false,
-          "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511444",
-          "direct": true,
-          "summary": "[부산=글로벌뉴스통신] 부산교육청 (교육감 김석준)은 중·고등학생과 학부모의 고교학점제에 대한 이해를 높이고 학생들의 과목 선택을 돕기 위해 지난달 13일부터 지난 5일까지 4개 권역에서 순회 개최한 ‘2026 부산 고교학점제 박람회’가 학생과 학부모의 뜨거운 호응 속에 성황리에 마쳤다고 밝혔다."
-        },
         {
           "title": "부산교육청 고교학점제 박람회 6492명 참관…만족도 90.7%",
           "publisher": "국제뉴스",
@@ -1748,6 +2080,17 @@
           "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784153",
           "direct": true,
           "summary": "(부산=국제뉴스) 김옥빈 기자 = 부산시교육청이 4개 권역에서 순회 개최한 '2026 부산 고교학점제 박람회'에 당초 예상 인원을 웃도는 6492명이 참관했다.부산시교육청은 중·고등학생과 학부모의 고교학점제 이해를 높이고, 학생들의 과목 선택을 지원하기 위해 지난달 13일부터 이달 5이까지 박람회를 개최했다고 밝혔다.이번 박람회는 벡스코 제2전시장(11/1 ..."
+        },
+        {
+          "title": "부산교육청, ‘2026 부산 고교학점제 박람회’ 대성황",
+          "publisher": "글로벌뉴스통신GNA",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T23:24+09:00",
+          "dateOnly": false,
+          "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511444",
+          "direct": true,
+          "summary": "[부산=글로벌뉴스통신] 부산교육청 (교육감 김석준)은 중·고등학생과 학부모의 고교학점제에 대한 이해를 높이고 학생들의 과목 선택을 돕기 위해 지난달 13일부터 지난 5일까지 4개 권역에서 순회 개최한 ‘2026 부산 고교학점제 박람회’가 학생과 학부모의 뜨거운 호응 속에 성황리에 마쳤다고 밝혔다."
         },
         {
           "title": "부산교육청, ‘2026 부산 고교학점제 박람회’ 대성황",
@@ -1763,7 +2106,7 @@
       ]
     },
     {
-      "id": "C024",
+      "id": "C029",
       "size": 3,
       "official": false,
       "publishers": [
@@ -1808,52 +2151,97 @@
       ]
     },
     {
-      "id": "C025",
+      "id": "C030",
       "size": 3,
       "official": false,
       "publishers": [
-        "경기경제신문",
+        "뉴스티앤티",
         "매일일보",
-        "중앙뉴스미디어"
+        "충청메트로"
       ],
       "articles": [
         {
-          "title": "경기도교육청, 내년 3월 조직개편 작업 구체화",
+          "title": "대전시의회, 첫 행감서 797건 개선과제 도출…시민 중심 의정활동 성과",
+          "publisher": "충청메트로",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:49+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Jc3dYUXZMN2RrOTRjQ2hGY1g4YkhqbnVidE8tOTB6dXRJX0tvQm02Z2cxdUpIWlIzV1hMMjZObF80cDZnNWhRei1nbkRYbkpON1hYSjNCSzBmUXd5eDBRcTlzVUQyQ1ZlQUs4?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시의회, 제300회 정례회 마무리…행정사무감사 개선과제 797건",
+          "publisher": "뉴스티앤티",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:50+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QUjBnc3F2dzhRQjl4REpqcWVZdGRtOXNENTlLUFhBa3RDUlhIemVNcFVKaDdEc2R3VXV6VWo3RUZfbllLREpjQnZpTGFac1RBeDY4TTBBNm1jRmdlRXo4SXYtSDlOcGljVGc?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "조성칠 대전시의회 의장, 첫 행정사무감사서 개선과제 797건 도출",
           "publisher": "매일일보",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T17:15+09:00",
+          "published": "2026-12-16T21:31+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BT1FFM01UYzNuWU53SHRZQkdzUXFnTzIxR2JHQUtTV216MzBld1k4NlRrQ0JNallMNDVsOXJuMmk1VnRwWmZyOHdwa284ZDBHZXNCd0dacUZWSTRCSHJ5T1ROMlo?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
-          "publisher": "중앙뉴스미디어",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T18:10+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94MkRkUmNzYU9ibFM4ZzYzSXFVUjhvSEhXekd0QWJnVVpUcUI1aXJZd3NjM3E0QnpBeG1VWC1pZ1NOQVNsMnYtNFFINHdKUjhjajNUcFRacnhiTFR2?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
-          "publisher": "경기경제신문",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T18:25+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUmFWd3hqaWFQU2U0c29POEFrdm43QTNPdGpxR3U1Sk1fNFRVLVNRS21tMWoyX3A3RU1WYU05ZGhkV1AxSzlQSjBkRExnbUt5Z05HSXVRN0NpZFU?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wUUM3bUdYX2FaVDNLTEZUR2ptUloyYmRkZDhSRFNSRlZOSFFpX05qZHJya1dGc3pGZ0MtWXRNUUtZVVkza25FWXFpU2VERENzM00xMG1tbGk3MUd5Xzg5R1pTNV8?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C026",
+      "id": "C031",
+      "size": 3,
+      "official": false,
+      "publishers": [
+        "신아일보",
+        "재경일보",
+        "충청헤럴드"
+      ],
+      "articles": [
+        {
+          "title": "조성칠 대전시의회 의장 “불필요한 예산 삭감·민생 회복 총력…업무추진비 투명성 강화”",
+          "publisher": "신아일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T13:05+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9veXJGZnNZTEdnX1kwNEpHSDZKMEMxZzUzbmYzOEtaWFpoRkJVOTlLdE9VTG5TYWhad09FNWg5bEp5R0dSTWdzWG1Qbm9CNlQxTzNpU1pkRjRXMGRGWF80alRlNHowdVBWQTNyRjVwYWs?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시의회, 행감 797건 개선·예산 77억 원 삭감",
+          "publisher": "충청헤럴드",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T13:22+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pSGw1dF9SQjVGZFBQSmh3N3JXQ2wyV1NjMmV3TWJNeUxMQi16TGRlSF9GOW8tNjRxaExPRmpvSWVSeFlXVHRHb0RRQUppbmo1RG9SWUhCTWVsZ1FjU0lwYWtHYXN4cW4y?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대전시의회 포토페스티벌 감사…예산 78억원 삭감",
+          "publisher": "재경일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T18:51+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91dDdKTlhaVkxaUVppTWFVS1NZN3FKalE1MlhqTWQ0cnRDdkVHVzhLNDk1OWJZR1hxZzlmRDFvcEN2endLcG1jY3FIaw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C032",
       "size": 3,
       "official": false,
       "publishers": [
@@ -1898,7 +2286,7 @@
       ]
     },
     {
-      "id": "C027",
+      "id": "C033",
       "size": 3,
       "official": false,
       "publishers": [
@@ -1912,7 +2300,7 @@
           "publisher": "스페셜타임스",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T09:30+09:00",
+          "published": "2026-12-16T23:30+09:00",
           "dateOnly": false,
           "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499114",
           "direct": true,
@@ -1955,52 +2343,7 @@
       ]
     },
     {
-      "id": "C028",
-      "size": 3,
-      "official": false,
-      "publishers": [
-        "전북금강일보",
-        "전북소비자저널",
-        "전북제일신문"
-      ],
-      "articles": [
-        {
-          "title": "도민의 목소리가 전북교육 정책이 되다",
-          "publisher": "전북제일신문",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T15:24+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZOTNtb1FMQnRzYUtGUTFfc2QwQmNUWGFmdVNnN1hLN1NEdlBLNERDY01EX0RvN3ZGc3JPRGNScmdqcnZYZ1czNVhLd0ItR1pVZDJsYXJiVzFzQVFUeW5WQXdJeTRPSm95YUE?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "도민의 목소리가 전북교육 정책이 되다",
-          "publisher": "전북금강일보",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T16:07+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LRENEcTl1MHZoOUw4TmlKeDFjYkRpRlVYTm1CWTR3eUJtYmtES1dEZXRveXh0TkZ0Ui1wVGZHSHo?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "전북교육 정책, 도민과 교직원이 직접 제안하고 함께 만든다!",
-          "publisher": "전북소비자저널",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T17:51+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjZFlLQ2ZMOTE5VjZCYzhIUm1xbVlUejdjbUtTZ0ZINmhwQVdNblo4aUJUNEoxTWpQdG5CbzVITFVqZGtjOFBqbFh3a1Y4dHpyRzdJeGFDSkt6dThUNFNjcFFCWQ?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C029",
+      "id": "C034",
       "size": 3,
       "official": false,
       "publishers": [
@@ -2045,7 +2388,7 @@
       ]
     },
     {
-      "id": "C030",
+      "id": "C035",
       "size": 3,
       "official": false,
       "publishers": [
@@ -2090,52 +2433,7 @@
       ]
     },
     {
-      "id": "C031",
-      "size": 3,
-      "official": false,
-      "publishers": [
-        "노컷뉴스",
-        "뉴스1",
-        "메가충청뉴스"
-      ],
-      "articles": [
-        {
-          "title": "국교위, AI 시대 교육·평가 대전환을 위한 제1차 토론회 개최",
-          "publisher": "노컷뉴스",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T16:01+09:00",
-          "dateOnly": false,
-          "url": "https://www.nocutnews.co.kr/news/6622566",
-          "direct": true,
-          "summary": "국가교육위원회는 17일 오전 10시 국회도서관 소강당에서 '2027학년도 수능이 남긴 과제: AI(인공지능) 시대 교육·평가의 변화 방향'을 주제로 AI 시대 교육·평가 대전환을 위한 제1차 토론회를 개최한다."
-        },
-        {
-          "title": "'AI 커닝' 논란에 교육·평가 대전환 모색…국교위, 토론회 개최",
-          "publisher": "뉴스1",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T15:00+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IMDIxUjFoVkd0UTBqclAzdy1wams5UnBnUXJSMHc2YVFJZkJsQi02VmFjOWNuU0FMWW5uanBzODAzZWx6ZmRCWW9Rc0VuOC1PWFBwRDg3Zm5qQQ?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "국가교육위원회, AI 시대 교육·평가 대전환을 위한 제1차 토론회 개최",
-          "publisher": "메가충청뉴스",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T16:02+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xS1g3ZzJJSHNXeTBWaTVWRzZmSWV4emFva2lhTGZERFNjUmZHVVpuZS1sVjI1US1qS1RLMjRwenQwbnVKVGpwY2hfX3N5Q1E3akRHVUd2Sk4zVThraW9XZ0lBQmhjc21JaGRhYg?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C032",
+      "id": "C036",
       "size": 3,
       "official": false,
       "publishers": [
@@ -2180,7 +2478,7 @@
       ]
     },
     {
-      "id": "C033",
+      "id": "C037",
       "size": 3,
       "official": false,
       "publishers": [
@@ -2225,7 +2523,7 @@
       ]
     },
     {
-      "id": "C034",
+      "id": "C038",
       "size": 3,
       "official": false,
       "publishers": [
@@ -2270,7 +2568,7 @@
       ]
     },
     {
-      "id": "C035",
+      "id": "C039",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2303,7 +2601,7 @@
       ]
     },
     {
-      "id": "C036",
+      "id": "C040",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2336,7 +2634,7 @@
       ]
     },
     {
-      "id": "C037",
+      "id": "C041",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2369,7 +2667,7 @@
       ]
     },
     {
-      "id": "C038",
+      "id": "C042",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2402,7 +2700,40 @@
       ]
     },
     {
-      "id": "C039",
+      "id": "C043",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "LG헬로비전",
+        "안동MBC"
+      ],
+      "articles": [
+        {
+          "title": "경북도의회 예결특위, 도·교육청 올해 마지막 추경 심사 마무리",
+          "publisher": "안동MBC",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T21:22+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yWWF0Vmd2RkVkdFFoOGpkY3FZelRIeERQNi1aVl9PTVV6VlFPYUJJLXB2ODQxQ0RwMzhaSkRwenJJdUpPY2tIZDh4RGpGbDZjQ0JDUHN1bkFpWmNkc3V3V3djMnV3ZnFC?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "경북도의회 예결특위, 정리추경 심사 마무리",
+          "publisher": "LG헬로비전",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T22:58+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yaDJkZmRaWGxVNzFZRXpHVjZkcDdRYmN1OExrLTVfSGUyaFFpZUlZcEJTOHNiWFhlNE0zN1lRUDRIalJ3VnlVUWw1SEdTVUdCclJZWGl1NVFMaHRwdnpZbjFmN0pHT2p2MkhrUGhUTFhKQdIBdkFVX3lxTE9FSjlaSnBxMUhWVmh5WkoxZU8wTmRhaldmeXlWb1NYTlRvTUQ2VVpDUkYwNnVRVFBuNmFzeXpYUjJfSFU4RDlYN2psemdUanMyT3B3YU53ZHFBTTdyQUVqZWIzdE9zcnFqSFRyYXFxVUZsTFV6eWc?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C044",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2435,7 +2766,7 @@
       ]
     },
     {
-      "id": "C040",
+      "id": "C045",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2468,7 +2799,7 @@
       ]
     },
     {
-      "id": "C041",
+      "id": "C046",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2501,7 +2832,7 @@
       ]
     },
     {
-      "id": "C042",
+      "id": "C047",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2534,7 +2865,7 @@
       ]
     },
     {
-      "id": "C043",
+      "id": "C048",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2567,7 +2898,7 @@
       ]
     },
     {
-      "id": "C044",
+      "id": "C049",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2600,7 +2931,7 @@
       ]
     },
     {
-      "id": "C045",
+      "id": "C050",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2633,7 +2964,73 @@
       ]
     },
     {
-      "id": "C046",
+      "id": "C051",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "KBS 뉴스",
+        "대전노컷"
+      ],
+      "articles": [
+        {
+          "title": "세종 진로탐험대·초등 평가 예산 전액 삭감…강미애 교육감 공약 '암초'",
+          "publisher": "대전노컷",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:56+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzQThpRVROT0pneGllSVZkNHJLWXN2bjBYT2pDN3VsS3IzR0N4Yi1ySXk3cHJaN2NIYjVjX21HanVoTXk5V2d0RUx2b21RV1hq?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "세종교육청 ‘글로벌진로탐험대’ 예산 또 전액 삭감…추진 난항",
+          "publisher": "KBS 뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T20:14+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ReER5WWthUWVQeWlubS1YdlkxeUM1a1ZrSDZxY0FiZlVwdXhVeF9EaXF1akJVUGlDMy1xVFZlZ0hFYnc1cVlyRW13QzJDd0dWb1BLUzU0QWhJLTZXV3pJU2o5UmpiZw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C052",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "연합뉴스",
+        "티제이비"
+      ],
+      "articles": [
+        {
+          "title": "'해외진로탐험·성취평가'…강미애표 세종교육 정책 잇달아 제동",
+          "publisher": "연합뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:09+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56blV5WDJ4bWdFSmNqQXJWRjY4ZUF6T1pSNzB6d3k1SEUtM29lSEVKcWNhelJLMXBxeFl4WlFGUjJGMVJORW9XTjBEUWNfaE1QRVQ3ZjdIT0lQRmc?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "성취평가·해외진로탐험 등 세종시교육청 역점 사업 시의회 '제동'",
+          "publisher": "티제이비",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T19:43+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pbjQtUmVFZUpmaXhGRjVfc0dHOGVVR3BPRVFyYnRxVlV5Z1NyNjJySXR1aDdiNmplSG5vaWk5emU0cFdzVUlaZTJqcEhvelQwd1pZMjdnYjU3TTB1YWxLOUtR?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C053",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2666,7 +3063,7 @@
       ]
     },
     {
-      "id": "C047",
+      "id": "C054",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2699,7 +3096,7 @@
       ]
     },
     {
-      "id": "C048",
+      "id": "C055",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2732,7 +3129,7 @@
       ]
     },
     {
-      "id": "C049",
+      "id": "C056",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2765,7 +3162,7 @@
       ]
     },
     {
-      "id": "C050",
+      "id": "C057",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2798,7 +3195,7 @@
       ]
     },
     {
-      "id": "C051",
+      "id": "C058",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2831,7 +3228,7 @@
       ]
     },
     {
-      "id": "C052",
+      "id": "C059",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2864,7 +3261,7 @@
       ]
     },
     {
-      "id": "C053",
+      "id": "C060",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2897,7 +3294,7 @@
       ]
     },
     {
-      "id": "C054",
+      "id": "C061",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2930,7 +3327,7 @@
       ]
     },
     {
-      "id": "C055",
+      "id": "C062",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2963,7 +3360,7 @@
       ]
     },
     {
-      "id": "C056",
+      "id": "C063",
       "size": 2,
       "official": false,
       "publishers": [
@@ -2996,7 +3393,7 @@
       ]
     },
     {
-      "id": "C057",
+      "id": "C064",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3029,7 +3426,7 @@
       ]
     },
     {
-      "id": "C058",
+      "id": "C065",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3062,7 +3459,7 @@
       ]
     },
     {
-      "id": "C059",
+      "id": "C066",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3095,7 +3492,7 @@
       ]
     },
     {
-      "id": "C060",
+      "id": "C067",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3128,7 +3525,7 @@
       ]
     },
     {
-      "id": "C061",
+      "id": "C068",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3161,7 +3558,7 @@
       ]
     },
     {
-      "id": "C062",
+      "id": "C069",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3194,7 +3591,7 @@
       ]
     },
     {
-      "id": "C063",
+      "id": "C070",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3227,7 +3624,7 @@
       ]
     },
     {
-      "id": "C064",
+      "id": "C071",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3260,7 +3657,7 @@
       ]
     },
     {
-      "id": "C065",
+      "id": "C072",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3293,7 +3690,7 @@
       ]
     },
     {
-      "id": "C066",
+      "id": "C073",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3326,7 +3723,7 @@
       ]
     },
     {
-      "id": "C067",
+      "id": "C074",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3359,40 +3756,73 @@
       ]
     },
     {
-      "id": "C068",
+      "id": "C075",
       "size": 2,
       "official": false,
       "publishers": [
-        "더팩트",
-        "전자신문"
+        "뉴스1",
+        "메가충청뉴스"
       ],
       "articles": [
         {
-          "title": "교육부, AI 윤리원칙 개정…과제·평가 시 활용 범위 명시",
-          "publisher": "전자신문",
+          "title": "'AI 커닝' 논란에 교육·평가 대전환 모색…국교위, 토론회 개최",
+          "publisher": "뉴스1",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T12:00+09:00",
+          "published": "2026-12-16T15:00+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wTnF5Tk1DdjRTS05EYTZOTGswUWk2LXVXSTl3ZTlfb3hUUVlLcE5jNnpFUE41SzZ0VVZVdVRQWTNGckVrdkk1TzVheHowUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IMDIxUjFoVkd0UTBqclAzdy1wams5UnBnUXJSMHc2YVFJZkJsQi02VmFjOWNuU0FMWW5uanBzODAzZWx6ZmRCWW9Rc0VuOC1PWFBwRDg3Zm5qQQ?oc=5",
           "direct": false,
           "summary": ""
         },
         {
-          "title": "학교 과제에 'AI 활용' 명시…교육부, 윤리원칙 4년 만에 개정",
-          "publisher": "더팩트",
+          "title": "국가교육위원회, AI 시대 교육·평가 대전환을 위한 제1차 토론회 개최",
+          "publisher": "메가충청뉴스",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T16:09+09:00",
+          "published": "2026-12-16T16:02+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySEMxOTYwbTVzU2pYMVFBVXF5cXhPa3FpbGpGOV96Rmg0MlhDZHc5NFd6WUlqN2JQZUNCM2thTUc0OEZ2R3NhTzZDYXJkT3J5ZVozZ1lB0gFQQVVfeXFMT2VmSllibzJKU2x5OUVZM3R5VFpxNDdpeTRpRm15RXdXT3NNNTRiWkljMElPTEVSQ2M2RmtPOVN1ODNLYjlnbnhQR1F2bzNudk0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xS1g3ZzJJSHNXeTBWaTVWRzZmSWV4emFva2lhTGZERFNjUmZHVVpuZS1sVjI1US1qS1RLMjRwenQwbnVKVGpwY2hfX3N5Q1E3akRHVUd2Sk4zVThraW9XZ0lBQmhjc21JaGRhYg?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C069",
+      "id": "C076",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "CTN",
+        "한국일보"
+      ],
+      "articles": [
+        {
+          "title": "충남도의회 제372회 정례회 폐회…2027년 예산안 확정",
+          "publisher": "CTN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T08:33+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSVjEycEZ1US1LUThZU2V3dENaTGJCMzdZSzJYNG12eXBTZ2lwSEE4V0J5TDFaZDJMYmwybVNhTE9vVXQ1VHRONzhRQjZaOWlY?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "전남광주통합특별시 내년도 예산안 22조163억 원 확정… 5.8% 증가",
+          "publisher": "한국일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:00+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YdkhlY2hwLWdoRWlaZmRWQXZCSG9GWVRDY0ZQZ3duRnpBRGppNGVvSDUyQXVxNGdPSTFQWG9TNG5nbVpOamsyMi1rOTd2cTFPQWJ2cnA3cU5zVWpTMG1faVRscXAzb0ZRaGhkZEl30gFzQVVfeXFMT2xPRDVnYnEzSVJjVDdSOWl0S254bzU2QXZlbUFxVU9Ya2dMSXU5eW1zckNYaXdQQ0FoZ1hCQkR3dlcwc2JobS1DQVd0cHpmMVh4N2twZmozQ00wT0c4T2cwTlNsVUVlMjRLQVZqZl8yQTVlSQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C077",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3425,7 +3855,7 @@
       ]
     },
     {
-      "id": "C070",
+      "id": "C078",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3458,7 +3888,7 @@
       ]
     },
     {
-      "id": "C071",
+      "id": "C079",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3491,7 +3921,40 @@
       ]
     },
     {
-      "id": "C072",
+      "id": "C080",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "동양일보",
+        "로컬투데이"
+      ],
+      "articles": [
+        {
+          "title": "오석진, 첫 본예산부터 '쓴맛'..공약사업 줄줄이 삭감",
+          "publisher": "로컬투데이",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T11:01+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uRGRvTGJld0xsdzNWbGpEdnllSDdjTU02VG9PWTl3YlFkTU1hTDFpNThIRGtTMXJ3VDQ3bG16RllBbVdWQTNCbS1ET05NWEh5UVFxNmRvLW0tYmJ3TFg4MkZUQmZLalpVSEM1dWNsZVY?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "오석진 대전교육감 핵심 공약 차질…IB·AI 사업 줄줄이 삭감",
+          "publisher": "동양일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:28+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mQ1ZNTzdnY2VkVWtUS1J0WlUtT3FYYUFERk1veTBvMHVkWDBQOW42ZjdWcG1GbUJuY0F2TllkbnZ5N1JHTmdWc0xSUTRpYnN4NUJtZzVlZGVMbXc2YXpLblBHczhuajZ3RVhB?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C081",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3524,7 +3987,7 @@
       ]
     },
     {
-      "id": "C073",
+      "id": "C082",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3557,7 +4020,7 @@
       ]
     },
     {
-      "id": "C074",
+      "id": "C083",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3590,7 +4053,7 @@
       ]
     },
     {
-      "id": "C075",
+      "id": "C084",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3623,7 +4086,7 @@
       ]
     },
     {
-      "id": "C076",
+      "id": "C085",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3656,40 +4119,7 @@
       ]
     },
     {
-      "id": "C077",
-      "size": 2,
-      "official": false,
-      "publishers": [
-        "미디어인뉴스",
-        "아이뉴스24 on MSN"
-      ],
-      "articles": [
-        {
-          "title": "부산 초·중·고 AI 교육 대폭 확대…선도학교 90곳·중점학교 69곳 운영",
-          "publisher": "미디어인뉴스",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T13:49+09:00",
-          "dateOnly": false,
-          "url": "https://www.mediainnews.com/news/articleView.html?idxno=49577",
-          "direct": true,
-          "summary": "(미디어인뉴스=김성원 기자) 부산지역 학교의 인공지능(AI) 교육이 내년부터 한층 확대된다.부산시교육청이 AI 교육 선도학교와 중점학교를 늘리고 교사 연구모임과 디지털 교육 지원 인력까지 확충해 학교 현장의 AI 교육 역량을 끌어올린다는 계획이다.부산시교육청은 지난 15일 ‘2027년 AI 정책학교 공모 사업 설명회’를 열고 내년도 AI 교육 활성화 추진 ..."
-        },
-        {
-          "title": "부산교육청, 내년 AI 선도학교 90곳·중점학교 69곳 운영",
-          "publisher": "아이뉴스24 on MSN",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T11:47+09:00",
-          "dateOnly": false,
-          "url": "https://www.msn.com/ko-kr/news/other/%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EC%B2%AD-%EB%82%B4%EB%85%84-ai-%EC%84%A0%EB%8F%84%ED%95%99%EA%B5%90-90%EA%B3%B3-%EC%A4%91%EC%A0%90%ED%95%99%EA%B5%90-69%EA%B3%B3-%EC%9A%B4%EC%98%81/ar-AA2jDNI0",
-          "direct": false,
-          "summary": "부산시교육청이 내년부터 인공지능(AI) 교육을 학교 교육과정 전반으로 확대한다. AI 교육 선도학교 90곳과 AI 중점학교 69곳을 운영하고, 교사 동아리 250팀과 디지털튜터 150명을 지원해 학생들의 AI 활용 역량을 체계적으로 키운 ..."
-        }
-      ]
-    },
-    {
-      "id": "C078",
+      "id": "C086",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3722,40 +4152,7 @@
       ]
     },
     {
-      "id": "C079",
-      "size": 2,
-      "official": false,
-      "publishers": [
-        "교육언론[창]",
-        "동방일보"
-      ],
-      "articles": [
-        {
-          "title": "\"수능 수학 15% 교육과정 밖, 영어 지문 21% 교과서보다 난이도 높아\"",
-          "publisher": "교육언론[창]",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T07:26+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xd0puYkhqVlY0Y0ZTVEFNY3Vpa203d0E5UE90MG9mWktpb2RtVWdMeUp4MEt3bVNpNDBPZmFGb2tJLVhNblBpem5HR0hwaHNTYy1zc0NqX1BoVFNUdWRXZjhyRzFVSTA5QlpncA?oc=5",
-          "direct": false,
-          "summary": ""
-        },
-        {
-          "title": "“수능 수학 7문항 교육과정 이탈…영어는 21%”",
-          "publisher": "동방일보",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T12:57+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnRlBnM3lUb1didXV0TWxWb3ZvVTRQQVI5TEdRT3JweFBoeGxJSmpUc254WWVwZy1oQmFlTjRNaWttRUZfbHN2YnRwM2VRZEh2VUxaSnFQaTNPNTBrZzJrWlJYVnJ3czAtWEtBVzVTc19MLXM?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C080",
+      "id": "C087",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3788,7 +4185,7 @@
       ]
     },
     {
-      "id": "C081",
+      "id": "C088",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3821,14 +4218,25 @@
       ]
     },
     {
-      "id": "C082",
+      "id": "C089",
       "size": 2,
       "official": false,
       "publishers": [
-        "NEWSIS on MSN",
-        "뉴시스"
+        "뉴시스",
+        "파이낸셜뉴스"
       ],
       "articles": [
+        {
+          "title": "경북 농촌 작은 학교에 매년 500명 유입…이유는?",
+          "publisher": "파이낸셜뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T11:12+09:00",
+          "dateOnly": false,
+          "url": "https://www.fnnews.com/news/202612161011462713",
+          "direct": true,
+          "summary": "김진호 기자 = 학령인구 감소로 농촌 학교의 존립 위기가 커지는 가운데 경북지역 작은 학교에 매년 500명 안팎의 학생이 유입되고 있다. 학교별 특색을 살린 교육과정과 지역 연계 프로그램이 학생들의 발길을 돌리는 동력이 되고 있다."
+        },
         {
           "title": "경북 농촌 작은 학교에 매년 500명 유입…이유는?",
           "publisher": "뉴시스",
@@ -3839,22 +4247,44 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EMVA2aTVyWjdkSl9nZ2FJN0REcXdUQlYzX1laUkZlay0tRmhxSEtETFpVQXVHNFZXUXFEZnRwdzdGSnJDXzZabWZRdVhxYkU3LThPZFJta2JwYko1VXJqT9IBeEFVX3lxTE5MN095NGZkRFo5UEs5Mm4tcmNnbHdvVGNld2xBQmV4Y2VwQjVtUGRXVVlELV8xd0ZzNkM2cGZSSV9YMy01a1VhVnZBeVFzUTY3NjBaU2E1blFVcFl5dEZxbG5URDFvZzYzNzlwakZQQlV3LS1Wdmoycw?oc=5",
           "direct": false,
           "summary": ""
-        },
-        {
-          "title": "경북 농촌 작은 학교에 매년 500명 유입…이유는?",
-          "publisher": "NEWSIS on MSN",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T11:10+09:00",
-          "dateOnly": false,
-          "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%B6%81-%EB%86%8D%EC%B4%8C-%EC%9E%91%EC%9D%80-%ED%95%99%EA%B5%90%EC%97%90-%EB%A7%A4%EB%85%84-500%EB%AA%85-%EC%9C%A0%EC%9E%85-%EC%9D%B4%EC%9C%A0%EB%8A%94/ar-AA2jDyCN",
-          "direct": false,
-          "summary": "학령인구 감소로 농촌 학교의 존립 위기가 커지는 가운데 경북지역 작은 학교에 매년 500명 안팎의 학생이 유입되고 있다. 학교별 특색을 살린 교육과정과 지역 연계 프로그램이 학생들의 발길을 돌리는 동력이 되고 있다. 경북교육청은 16일 의성군 경상북도교육청 의성도서관에서 학교장 등 50여 명이 참석한 가운데 '2026년 작은 학교 운영 성과보고회'를 열었다 ..."
         }
       ]
     },
     {
-      "id": "C083",
+      "id": "C090",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "timenews.co.kr",
+        "타임뉴스"
+      ],
+      "articles": [
+        {
+          "title": "이나영 대전시의회 의원, 유보통합 3법 처리·재정지원 법제화 촉구",
+          "publisher": "timenews.co.kr",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T10:30+09:00",
+          "dateOnly": false,
+          "url": "https://www.timenews.co.kr/article/1794226",
+          "direct": true,
+          "summary": "﻿[대전타임뉴스=홍대인 기자] 대전시의회 이나영 의원이 유치원과 어린이집의 교육·보육체계를 통합하는 유보통합이 지방 현장에서 차질을 빚고 있다며 관련 법안의 조속한 처리와 안정적인 재정지원체계 마련을 촉구했다.대전시의회는 15일 제300회 제2차 정례회 제3차 본회의에서 이 의원 등 ..."
+        },
+        {
+          "title": "이나영 대전시의회 의원, 유보통합 3법 처리·재정지원 법제화 촉구",
+          "publisher": "타임뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:30+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bzd4VGozMlh0c1dleWxMMS1BUGVBSDFFMm9kbHJ0MHJydDV4SHpVNVNFNHlGSldtY1RoSTVXX2hqS1pLYTdhZmJNdzlMMDRXRm9yXw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C091",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3887,7 +4317,7 @@
       ]
     },
     {
-      "id": "C084",
+      "id": "C092",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3932,7 +4362,40 @@
       ]
     },
     {
-      "id": "C085",
+      "id": "C093",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "https://www.didimkorea.net/",
+        "유스연합"
+      ],
+      "articles": [
+        {
+          "title": "대한민국교육감협의회, 지방교육재정교부금 개정에 교육청 참여 보장 촉구",
+          "publisher": "유스연합",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:33+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xYVFjYk5tMjZidHBmZ0w1R0Y4QmxWeUV5TkVGdmd0bjd0bFZpMGRiaTBjN1FKdllRNmNRWHI0N0FGczlQajRrc2RQVnZ4S2xXbHVj?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "대한민국교육감협의회, 지방교육재정교부금 개정에 교육청 참여 보장 촉구",
+          "publisher": "https://www.didimkorea.net/",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:33+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUNmRnUmtaUm13NHFmZjdiTDBJTE12Q0tkNzBnS0ZGU2xDdy02cTJ4a3FXNF8wbWloaEJXaXphSmV1SkNZeGo1akxzd2dkMW8?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C094",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3964,7 +4427,7 @@
       ]
     },
     {
-      "id": "C086",
+      "id": "C095",
       "size": 2,
       "official": false,
       "publishers": [
@@ -3996,7 +4459,71 @@
       ]
     },
     {
-      "id": "C087",
+      "id": "C096",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "포인트데일리"
+      ],
+      "articles": [
+        {
+          "title": "경기도교육청, 학교 현장 중심으로 행정체계 새판 짠다",
+          "publisher": "포인트데일리",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T18:14+09:00",
+          "dateOnly": false,
+          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330321",
+          "direct": true,
+          "summary": "[포인트데일리 김장수 기자] 경기도교육청이 기능 중심의 행정조직을 지역 중심의 현장 밀착형 지원체계로 전환한다. 남·북부청사의 역할을 재정립하고 교권보호국을 신설하는 등 학교 현장 지원과 교육정책의 실행력을 강화하기 위한 대대적인 조직개편에 나선다.경기도교육청은 ‘경기도교육청 행정기구 설치조례 전부개정조례안’이 경기도의회를 통과함에 따라 2027년 3월 1 ..."
+        },
+        {
+          "title": "경기도교육청, ‘사람 중심 AI 교육’ 대전환... 미래교육 새판 짠다",
+          "publisher": "포인트데일리",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:00+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CNjRTSkl4dUpPMDhJZ0l6SWliUU8xclhlbnZTSjBMMXpmb1BWTGJhM1o5Wk1xdmdueU1BWFBPVk9RYlhadnEzMTY3S3kxN2doUkFMWVVYZERvbk1VdmsyMS03NFg3ZDg2VDFIYUlVdlDSAXRBVV95cUxOa3YybHNSWFg3dUVaT1RiYWNoa3NxSGxFdGNIN3liMThtQXdZLXNraWdkY3BxQ2pqbkFpYlFEbk93SDVvS3ozUERUb05jdFlTR3d4ZXRwODh1OXFkZkYtSGZvT0R3LXlua3oxdHM3RDk4QlZ6Ng?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C097",
+      "size": 2,
+      "official": false,
+      "publishers": [
+        "대한민국 정책브리핑"
+      ],
+      "articles": [
+        {
+          "title": "교육정책 지원은 강화하고 교육재정은 더 효율적으로!",
+          "publisher": "대한민국 정책브리핑",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:06+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FbXJZdVJHQXhNMTB2WDQyS3U2bEM4eEpEZzJ3cllWV21SNlhnOFczLVVKajBGdFI2UzJaM0dZQ2UxYnhFZTJGLWg4eU85dWJtQXF1UVJlRHV1c0pFMXBvM3BhbDlLQ3l6NG1B?oc=5",
+          "direct": false,
+          "summary": ""
+        },
+        {
+          "title": "교육정책 지원은 강화하고 교육재정은 더 효율적으로! - 전체 | 카드/한컷",
+          "publisher": "대한민국 정책브리핑",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:06+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3NiUGEtRmZybENEbVZabzZoS1BfQS1sMHJtVXhJcnFrUmU3Vnp5djZOMlQySVlrbXJldXhPNGNXY05LMjZTRy1ROEZmRDQwM1R1aHg3ZV9rajNSb3doLW55UWsweEdnODhGVFliM182TlpKcnh2RzhNbTFQX1FZVFV1ZXhxajZ5cnhV?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C098",
       "size": 2,
       "official": false,
       "publishers": [
@@ -4028,7 +4555,7 @@
       ]
     },
     {
-      "id": "C088",
+      "id": "C099",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4049,7 +4576,7 @@
       ]
     },
     {
-      "id": "C089",
+      "id": "C100",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4070,7 +4597,7 @@
       ]
     },
     {
-      "id": "C090",
+      "id": "C101",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4091,7 +4618,7 @@
       ]
     },
     {
-      "id": "C091",
+      "id": "C102",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4112,7 +4639,7 @@
       ]
     },
     {
-      "id": "C092",
+      "id": "C103",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4133,7 +4660,7 @@
       ]
     },
     {
-      "id": "C093",
+      "id": "C104",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4154,7 +4681,7 @@
       ]
     },
     {
-      "id": "C094",
+      "id": "C105",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4175,28 +4702,49 @@
       ]
     },
     {
-      "id": "C095",
+      "id": "C106",
       "size": 1,
       "official": false,
       "publishers": [
-        "머니투데이"
+        "SeattleN"
       ],
       "articles": [
         {
-          "title": "지갑수호TF 띄운 與… 민생 밀착",
-          "publisher": "머니투데이",
+          "title": "워싱턴주 교육재정 ‘8억 달러 구멍’…3개 교육구 주정부 제소 > 시애틀 뉴스/핫이슈",
+          "publisher": "SeattleN",
           "org": "",
           "kind": "news",
-          "published": "2026-12-17T03:14+09:00",
+          "published": "2026-12-17T02:26+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdUo5R0JZekQ2bi12dXpZN3lMT292TGJOSEhJdTlQVmRYSEpfNHdKcVJwNnpBRkpYRjR3M3FXaFM4cEQzRzZLQWx5NTgySko1dEgzRE8zbUcxSmNSSzZwdWRtT18zc3JSMHRJVNIBckFVX3lxTE14ZlljeGRmRmFkLXBOSUt3Z0Fxdlg1aTEyYWNsMEdzdUtHSlplV1RUV0dxc25jeFdQdlh4RXVtaTJpNTAxWXhVd2NveTBDc1IzUy1rSmNNNlJrcGJIMmRXa0tKNy1BWEhDVDdvU19VbS1GUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FT0FLNV9RYlE2OFN5WmJ3b3NQNkxrUUlia3VyWFRxZXI2ZGRSblR1dXQ4Tk8ySDF1MDB4YTZ2d0RHeExkc3lrbEN3?oc=5",
           "direct": false,
-          "summary": "대학생 시국선언 속 민심달래기 탄핵소통위 신설, 간담회 추진도 실질 생활비 부담 완화 정책 속도 더불어민주당이 조희대 대법원장 탄핵소추 후폭풍 속에서 여론반전을 꾀한다. 탄핵에 반대하는 대학생들의 시국선언에 당내 인사들이 잇따라 사과하며 청년층 민심 달래기에 나선 가운데 당 지도부는 민생현장을 찾고 생활밀착형 정책발굴에 속도를 낸다. 권칠승 정책위의장은 1 ..."
+          "summary": ""
         }
       ]
     },
     {
-      "id": "C096",
+      "id": "C107",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "EBS"
+      ],
+      "articles": [
+        {
+          "title": "학생 3,800명이 농촌으로 유학…효과는?",
+          "publisher": "EBS",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-17T02:22+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3pJa25iOWdUTG5lcG4zLU0zbnNKTE5DMUQ5T1JDNWdHOEtPSHA4dTZJMGRLaDBvd1IzN1JYT29MWWh3Y0V3OWd1dXVCM1M3a1NxcW1iNmZ3T3BJMjVUb2txSUM5TjltWTNhamxvMHptZ1ItUEVVUkoxRkhQbmo3VzRtOGRFTEV4N3dmSS1NZjdhNTFTajktYVBSaGw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C108",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4217,28 +4765,7 @@
       ]
     },
     {
-      "id": "C097",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "기호일보"
-      ],
-      "articles": [
-        {
-          "title": "공공·민간 안 가렸다… 경기남부 3년 새 해킹 55%↑",
-          "publisher": "기호일보",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-17T01:28+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04Zlk2MFNMSVl5eFJ4SHJORy1uQU5WR1AyU0puVVp6cldnOXFtck0zdDJzQVN1ZU9hQWN4ZW5SbGpBb0xCZ09TQ2xpUWIzTVMtVzRSMlVEM3B0QlVFc21EU1RQMVIxbXlsTm9kNnFpdw?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C098",
+      "id": "C109",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4259,7 +4786,7 @@
       ]
     },
     {
-      "id": "C099",
+      "id": "C110",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4280,7 +4807,7 @@
       ]
     },
     {
-      "id": "C100",
+      "id": "C111",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4301,7 +4828,7 @@
       ]
     },
     {
-      "id": "C101",
+      "id": "C112",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4322,28 +4849,7 @@
       ]
     },
     {
-      "id": "C102",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "SBS 뉴스"
-      ],
-      "articles": [
-        {
-          "title": "20%대 최저 지지율…'민생'으로 국면 전환 시도",
-          "publisher": "SBS 뉴스",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-17T00:38+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWDBXcjQ1X1QxeTJaRW9kc3VFSTB4TWNFUTNsNEpUZkRVend6V1hfUzR3Mklaby1wMjdoaVYzZW1IdUE1Zkx3YkV5VGc4aEFrWEVlQmJJQjc4bXdNVWF3UF8tZndaYmQzcHfSAWZBVV95cUxQQzN5YUJ3cnpFN05JRUZXMHBBeUd4UXpxZTB6Zi03T1BDVkRfNXVDMUNpUHB3aHpsX3NfLVlMMlpOZkhEWWhjZWFnTHFBM0hfUFBNVzh0UzVLLXlLdmJZa09GN3loaXc?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C103",
+      "id": "C113",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4364,7 +4870,7 @@
       ]
     },
     {
-      "id": "C104",
+      "id": "C114",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4385,7 +4891,28 @@
       ]
     },
     {
-      "id": "C105",
+      "id": "C115",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "BBS불교방송"
+      ],
+      "articles": [
+        {
+          "title": "서울시 내년 예산 55조 8492억원 확정...올해보다 4조 이상 늘어",
+          "publisher": "BBS불교방송",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T23:58+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBram5kQ2FWRHl1YWRpRnNLYjRMZGtEOXNQSkItR2w2ZUdwZl9PM3NDUTFDci02bWk3T00zdHViSC1CVVk1NjFJSkJzdXVHaGxwVnphamo2ZHRRdWdUNE9Zc3VGcDBncmlsZ3pZ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C116",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4406,7 +4933,7 @@
       ]
     },
     {
-      "id": "C106",
+      "id": "C117",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4427,7 +4954,7 @@
       ]
     },
     {
-      "id": "C107",
+      "id": "C118",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4448,7 +4975,7 @@
       ]
     },
     {
-      "id": "C108",
+      "id": "C119",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4469,7 +4996,7 @@
       ]
     },
     {
-      "id": "C109",
+      "id": "C120",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4490,7 +5017,7 @@
       ]
     },
     {
-      "id": "C110",
+      "id": "C121",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4511,28 +5038,7 @@
       ]
     },
     {
-      "id": "C111",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "LG헬로비전"
-      ],
-      "articles": [
-        {
-          "title": "경북도의회 예결특위, 정리추경 심사 마무리",
-          "publisher": "LG헬로비전",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T22:58+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yaDJkZmRaWGxVNzFZRXpHVjZkcDdRYmN1OExrLTVfSGUyaFFpZUlZcEJTOHNiWFhlNE0zN1lRUDRIalJ3VnlVUWw1SEdTVUdCclJZWGl1NVFMaHRwdnpZbjFmN0pHT2p2MkhrUGhUTFhKQdIBdkFVX3lxTE9FSjlaSnBxMUhWVmh5WkoxZU8wTmRhaldmeXlWb1NYTlRvTUQ2VVpDUkYwNnVRVFBuNmFzeXpYUjJfSFU4RDlYN2psemdUanMyT3B3YU53ZHFBTTdyQUVqZWIzdE9zcnFqSFRyYXFxVUZsTFV6eWc?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C112",
+      "id": "C122",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4553,7 +5059,7 @@
       ]
     },
     {
-      "id": "C113",
+      "id": "C123",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4574,7 +5080,7 @@
       ]
     },
     {
-      "id": "C114",
+      "id": "C124",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4595,7 +5101,7 @@
       ]
     },
     {
-      "id": "C115",
+      "id": "C125",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4616,49 +5122,7 @@
       ]
     },
     {
-      "id": "C116",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "서울Pn"
-      ],
-      "articles": [
-        {
-          "title": "지하철 3호선 파주 연장 ‘재추진’… 또 ‘희망고문’ 논란",
-          "publisher": "서울Pn",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T22:45+09:00",
-          "dateOnly": false,
-          "url": "https://go.seoul.co.kr/news/newsView.php?id=20261217018007",
-          "direct": true,
-          "summary": "파주시가 경제성 부족으로 10년째 답보한 지하철 3호선 파주 연장 사업을 다시 추진한다. 시는 정치권과 전문가, 지역대표 등 124명으로 시민추진단을 꾸리고 20만명 서명운동에 나섰다. 현대건설이 기존 제안을 철회한 뒤에도 사업화 전략 연구용역과 민자 재추진 방안을 검토한다."
-        }
-      ]
-    },
-    {
-      "id": "C117",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "한국사회복지저널"
-      ],
-      "articles": [
-        {
-          "title": "대전시교육청, 교육발전 기여한 교육공무직원 43명 표창…교무행정·급식 등 4개 분야",
-          "publisher": "한국사회복지저널",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T22:40+09:00",
-          "dateOnly": false,
-          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3076954",
-          "direct": true,
-          "summary": "현장 교육활동을 뒷받침해 온 대전시교육청 소속 교육공무직원 43명이 대전교육발전 유공자로 선정되어 표창을 받는다.이번 포상은 일선 학교와 기관에서 묵묵히 헌신하는 교육공무직원의 노고를 위로하고 협력적인 노사 관계를 다지기 위해 마련되었다.표창 부문별 인원 현황분야인원교무행정지원급식업무 ..."
-        }
-      ]
-    },
-    {
-      "id": "C118",
+      "id": "C126",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4679,7 +5143,7 @@
       ]
     },
     {
-      "id": "C119",
+      "id": "C127",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4700,7 +5164,7 @@
       ]
     },
     {
-      "id": "C120",
+      "id": "C128",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4721,7 +5185,7 @@
       ]
     },
     {
-      "id": "C121",
+      "id": "C129",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4742,7 +5206,7 @@
       ]
     },
     {
-      "id": "C122",
+      "id": "C130",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4763,7 +5227,7 @@
       ]
     },
     {
-      "id": "C123",
+      "id": "C131",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4784,7 +5248,7 @@
       ]
     },
     {
-      "id": "C124",
+      "id": "C132",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4805,7 +5269,7 @@
       ]
     },
     {
-      "id": "C125",
+      "id": "C133",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4826,7 +5290,7 @@
       ]
     },
     {
-      "id": "C126",
+      "id": "C134",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4847,7 +5311,7 @@
       ]
     },
     {
-      "id": "C127",
+      "id": "C135",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4868,7 +5332,7 @@
       ]
     },
     {
-      "id": "C128",
+      "id": "C136",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4889,7 +5353,7 @@
       ]
     },
     {
-      "id": "C129",
+      "id": "C137",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4910,7 +5374,7 @@
       ]
     },
     {
-      "id": "C130",
+      "id": "C138",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4931,7 +5395,7 @@
       ]
     },
     {
-      "id": "C131",
+      "id": "C139",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4952,7 +5416,7 @@
       ]
     },
     {
-      "id": "C132",
+      "id": "C140",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4973,7 +5437,7 @@
       ]
     },
     {
-      "id": "C133",
+      "id": "C141",
       "size": 1,
       "official": false,
       "publishers": [
@@ -4994,7 +5458,7 @@
       ]
     },
     {
-      "id": "C134",
+      "id": "C142",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5015,7 +5479,7 @@
       ]
     },
     {
-      "id": "C135",
+      "id": "C143",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5036,7 +5500,7 @@
       ]
     },
     {
-      "id": "C136",
+      "id": "C144",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5057,49 +5521,7 @@
       ]
     },
     {
-      "id": "C137",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "경충일보"
-      ],
-      "articles": [
-        {
-          "title": "증평군, 재난 대응체계 점검...부서별 현장 대응력 강화",
-          "publisher": "경충일보",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T19:39+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wczJ1bTRSYTZPWnVGMHFvekYwcDJkWmg4MWgwbkZ0eVR2Rzc4bFJfUVNNVGhaeVQyaE1ycWhWbE8wdUpXNE8yNDF6ZG5GQ1E3dHhUM1pFNmg?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C138",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "경충일보"
-      ],
-      "articles": [
-        {
-          "title": "이재영 증평군수, AI 콤팩트시티 기반 미래 발전 구상 공유",
-          "publisher": "경충일보",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T19:36+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jRE9JcXlhLXhsQWxPdG80M2g3SnAyaVF0bHhxaWVVcVdudjBKdTlORHBkQjFILXpSd0xvUy1rNzlOVHhpbVBaVkF4RXI4V25DMWpjWVlPR3k?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C139",
+      "id": "C145",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5113,14 +5535,14 @@
           "kind": "news",
           "published": "2026-12-16T19:30+09:00",
           "dateOnly": false,
-          "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0-%ED%8C%A8%ED%8A%B8%EB%A6%AC%EC%96%B4%ED%8A%B8-%EB%8C%80%EB%8C%80-%EC%B0%A8%EC%84%B8%EB%8C%80-%ED%86%B5%ED%95%A9-%EC%A7%80%ED%9C%98%EC%B2%B4%EA%B3%84-%EC%A0%84%ED%99%98-%EC%84%B8%EA%B3%84-%EC%B2%AB-%EC%8B%A4%EC%A0%84-%EB%B0%B0%EC%B9%98-%EB%8B%AC%EC%84%B1/ar-AA2jHGyK",
+          "url": "https://www.msn.com/ko-kr/news/other/%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0-%ED%8C%A8%ED%8A%B8%EB%A6%AC%EC%96%B4%ED%8A%B8-%EB%8C%80%EB%8C%80-%EC%B0%A8%EC%84%B8%EB%8C%80-%ED%86%B5%ED%95%A9-%EC%A7%80%ED%9C%98%EC%B2%B4%EA%B3%84-%EC%A0%84%ED%99%98-%EC%84%B8%EA%B3%84-%EC%B2%AB-%EC%8B%A4%EC%A0%84-%EB%B0%B0%EC%B9%98-%EB%8B%AC%EC%84%B1/ar-AA2jHGyK",
           "direct": false,
           "summary": "주한미군 패트리어트 대대가 산하 5개 방공 부대 중 마지막 부대에 대한 차세대 통합 방공 지휘체계 모의 자격인증 훈련을 마쳤다.미국 방산 전문매체 디펜스 포스트는 2026년 12월 15일(현지시각) 미 육군 제8군 관계자가 한국 주둔 대대에 배치된 5개 패트리어트 부대의 신형 지휘체계 인증을 모두 완료했다고 보도했다."
         }
       ]
     },
     {
-      "id": "C140",
+      "id": "C146",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5141,7 +5563,7 @@
       ]
     },
     {
-      "id": "C141",
+      "id": "C147",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5162,7 +5584,7 @@
       ]
     },
     {
-      "id": "C142",
+      "id": "C148",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5183,7 +5605,7 @@
       ]
     },
     {
-      "id": "C143",
+      "id": "C149",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5204,28 +5626,7 @@
       ]
     },
     {
-      "id": "C144",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "전국매일신문"
-      ],
-      "articles": [
-        {
-          "title": "경남교육청, 24시간 민원 챗봇 도입… 행정서비스 개선",
-          "publisher": "전국매일신문",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T19:05+09:00",
-          "dateOnly": false,
-          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323302",
-          "direct": true,
-          "summary": "경남교육청이 디지털 기술을 활용한 민원서비스 개선과 담당 공무원의 근무환경 개선에 나섰다.경남교육청은 16일 본청과 교육지원청 민원 업무 담당자를 대상으로 ‘2026년 민원 업무 담당자 행복채움·역량이음 연수’를 개최하고 올해 하반기 민원행정 개선사업의 주요 성과를 공유했다.도교육청은 교육 수요자의 행정서비스 이용 편의를 높이는 동시에 일선 교직원의 업무 ..."
-        }
-      ]
-    },
-    {
-      "id": "C145",
+      "id": "C150",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5246,7 +5647,7 @@
       ]
     },
     {
-      "id": "C146",
+      "id": "C151",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5267,7 +5668,7 @@
       ]
     },
     {
-      "id": "C147",
+      "id": "C152",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5288,7 +5689,7 @@
       ]
     },
     {
-      "id": "C148",
+      "id": "C153",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5309,7 +5710,7 @@
       ]
     },
     {
-      "id": "C149",
+      "id": "C154",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5330,7 +5731,7 @@
       ]
     },
     {
-      "id": "C150",
+      "id": "C155",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5351,7 +5752,7 @@
       ]
     },
     {
-      "id": "C151",
+      "id": "C156",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5372,7 +5773,7 @@
       ]
     },
     {
-      "id": "C152",
+      "id": "C157",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5393,7 +5794,7 @@
       ]
     },
     {
-      "id": "C153",
+      "id": "C158",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5414,7 +5815,28 @@
       ]
     },
     {
-      "id": "C154",
+      "id": "C159",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스토마토"
+      ],
+      "articles": [
+        {
+          "title": "본회의 방청 초등학생들에게 '동원된 학생'이라고 한 부산 시의원",
+          "publisher": "뉴스토마토",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T18:29+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaVUJvMmQ1dWF4ZEFsVmI0eDI3eE8xS1NxSm55bjBnR2RYRW9MZ0xreTBpYnA2bmpqTEU0WHdZc2U1UVFtcHZSMWNNQXo3SEFnZC1XTDd6ZTlkUTlvQ2EyTg?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C160",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5435,7 +5857,7 @@
       ]
     },
     {
-      "id": "C155",
+      "id": "C161",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5456,7 +5878,7 @@
       ]
     },
     {
-      "id": "C156",
+      "id": "C162",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5477,7 +5899,7 @@
       ]
     },
     {
-      "id": "C157",
+      "id": "C163",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5498,7 +5920,7 @@
       ]
     },
     {
-      "id": "C158",
+      "id": "C164",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5519,7 +5941,7 @@
       ]
     },
     {
-      "id": "C159",
+      "id": "C165",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5540,7 +5962,7 @@
       ]
     },
     {
-      "id": "C160",
+      "id": "C166",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5561,7 +5983,7 @@
       ]
     },
     {
-      "id": "C161",
+      "id": "C167",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5582,28 +6004,7 @@
       ]
     },
     {
-      "id": "C162",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "데일리저널"
-      ],
-      "articles": [
-        {
-          "title": "전남광주통합특별시, 도로 국가계획 18개 사업 23조원 반영",
-          "publisher": "데일리저널",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T17:56+09:00",
-          "dateOnly": false,
-          "url": "https://www.dailyjn.com/news/articleView.html?idxno=105218",
-          "direct": true,
-          "summary": "[데일리저널=손은수 기자]전남광주통합특별시가 국토교통부의 도로 분야 국가계획에 18개 사업, 총 23조원 규모의 도로사업을 반영시키며 특별시 전역을 연결하는 '60분 도로망' 구축에 속도를 내게 됐다."
-        }
-      ]
-    },
-    {
-      "id": "C163",
+      "id": "C168",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5624,7 +6025,7 @@
       ]
     },
     {
-      "id": "C164",
+      "id": "C169",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5645,7 +6046,7 @@
       ]
     },
     {
-      "id": "C165",
+      "id": "C170",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5666,7 +6067,7 @@
       ]
     },
     {
-      "id": "C166",
+      "id": "C171",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5687,7 +6088,7 @@
       ]
     },
     {
-      "id": "C167",
+      "id": "C172",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5708,7 +6109,7 @@
       ]
     },
     {
-      "id": "C168",
+      "id": "C173",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5729,7 +6130,7 @@
       ]
     },
     {
-      "id": "C169",
+      "id": "C174",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5750,7 +6151,28 @@
       ]
     },
     {
-      "id": "C170",
+      "id": "C175",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "공공뉴스"
+      ],
+      "articles": [
+        {
+          "title": "與, 전북 성장·아동 돌봄 예산 청사진",
+          "publisher": "공공뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:35+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lNnU1cnBrUXUwbXdTVE9sWXlRemxNT3hfc2dLRTNwdnpTcnB3eHBzajBXRG1ZcW1zQzFRNUJEQmJ4MnZkTzI2aHkwdUlTZ1J3UUNyLTJ3dUpOWnFHVEpLUl9idW5saWZYMmfSAW5BVV95cUxQc09ia3VUVXRid0RlUXV5RE9vRUtycmxzdXJFVS02NnliSmpuSlFGZnA2YkY3QzFHWHpiUEhjaXRjNGs5VVlObWpfTEVuaXlBVG93M1RrZ2MzelJSSjRTaEFaZmVxUlpnZ1FiclQwQQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C176",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5771,7 +6193,7 @@
       ]
     },
     {
-      "id": "C171",
+      "id": "C177",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5792,7 +6214,7 @@
       ]
     },
     {
-      "id": "C172",
+      "id": "C178",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5813,7 +6235,7 @@
       ]
     },
     {
-      "id": "C173",
+      "id": "C179",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5834,7 +6256,7 @@
       ]
     },
     {
-      "id": "C174",
+      "id": "C180",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5855,7 +6277,7 @@
       ]
     },
     {
-      "id": "C175",
+      "id": "C181",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5876,7 +6298,49 @@
       ]
     },
     {
-      "id": "C176",
+      "id": "C182",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "전국매일신문"
+      ],
+      "articles": [
+        {
+          "title": "정연일 경기도의원, 광역의원 의정대상 수상",
+          "publisher": "전국매일신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:23+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QRzFZbFl3MExvMUdlMkRmTlNRODlLZTNrQUdKanh5a2xBS1VrS3ZpenJJaU9OeUMtSXZfQ2h1RF9RblgtT3Y5TDEwWk1xaEtpSnhRVUpEWjgzNk1zbjZXcXBETUpxX2lQUWdQS253?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C183",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "노컷뉴스 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "\"업무처리 미숙하다\"며 사립고교 행정실장이 교사 '폭행'",
+          "publisher": "노컷뉴스 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T17:23+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EC%97%85%EB%AC%B4%EC%B2%98%EB%A6%AC-%EB%AF%B8%EC%88%99%ED%95%98%EB%8B%A4-%EB%A9%B0-%EC%82%AC%EB%A6%BD%EA%B3%A0%EA%B5%90-%ED%96%89%EC%A0%95%EC%8B%A4%EC%9E%A5%EC%9D%B4-%EA%B5%90%EC%82%AC-%ED%8F%AD%ED%96%89/ar-AA2jF5RJ",
+          "direct": false,
+          "summary": "\"업무처리가 미숙하다\"며 전남광주 한 사립 고등학교 행정실장이 교사를 폭행했다는 주장이 제기돼 말썽이 일고 있다. 16일 사립학교 비리척결 광주운동본부 준비위원회(이하 준)에 따르면 지난 11월 25일 심야에 광주의 한 사립 고등학교 A 교사가 자신의 집 앞으로 찾아온 행정실장에 불려 나갔다가 폭행을 당해 전치 4주의 ..."
+        }
+      ]
+    },
+    {
+      "id": "C184",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5897,7 +6361,7 @@
       ]
     },
     {
-      "id": "C177",
+      "id": "C185",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5918,7 +6382,7 @@
       ]
     },
     {
-      "id": "C178",
+      "id": "C186",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5939,7 +6403,7 @@
       ]
     },
     {
-      "id": "C179",
+      "id": "C187",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5960,7 +6424,7 @@
       ]
     },
     {
-      "id": "C180",
+      "id": "C188",
       "size": 1,
       "official": false,
       "publishers": [
@@ -5981,7 +6445,7 @@
       ]
     },
     {
-      "id": "C181",
+      "id": "C189",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6002,7 +6466,7 @@
       ]
     },
     {
-      "id": "C182",
+      "id": "C190",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6023,7 +6487,7 @@
       ]
     },
     {
-      "id": "C183",
+      "id": "C191",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6044,28 +6508,28 @@
       ]
     },
     {
-      "id": "C184",
+      "id": "C192",
       "size": 1,
       "official": false,
       "publishers": [
-        "대한민국 정책브리핑"
+        "뉴시스"
       ],
       "articles": [
         {
-          "title": "교육정책 지원은 강화하고 교육재정은 더 효율적으로!",
-          "publisher": "대한민국 정책브리핑",
+          "title": "'민주' 김준혁, 3년 연속 민주당 '국정감사 우수의원' 선정",
+          "publisher": "뉴시스",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T17:06+09:00",
+          "published": "2026-12-16T17:05+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FbXJZdVJHQXhNMTB2WDQyS3U2bEM4eEpEZzJ3cllWV21SNlhnOFczLVVKajBGdFI2UzJaM0dZQ2UxYnhFZTJGLWg4eU85dWJtQXF1UVJlRHV1c0pFMXBvM3BhbDlLQ3l6NG1B?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kb3p6bU5FTHdQSElPeE5OMmVLUEo3bmE0eEJ2bFowWF95Qi1BaEhYYTIxUDlKSDlJSE43M0h6UWRFYWo2TFc2S1lMN2NGeHV1YUNaT1hmWDhNUTkxWm1INNIBeEFVX3lxTE9ORHd4Ulh0NFZYeEdEcF9kbGZocWRGaHRpTldCZnRrVV9mSkNjeW11R2lMejU4VTByZ1JGUi1WeE1Jc3BERTRfTlpZYjlESEtlaGtTSDdYeWNYd0F3NmVhbHpVWW9LcndBWVJKVG1NWC1jbjVuN05Leg?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C185",
+      "id": "C193",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6086,7 +6550,7 @@
       ]
     },
     {
-      "id": "C186",
+      "id": "C194",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6107,7 +6571,7 @@
       ]
     },
     {
-      "id": "C187",
+      "id": "C195",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6128,7 +6592,7 @@
       ]
     },
     {
-      "id": "C188",
+      "id": "C196",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6149,7 +6613,7 @@
       ]
     },
     {
-      "id": "C189",
+      "id": "C197",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6170,7 +6634,7 @@
       ]
     },
     {
-      "id": "C190",
+      "id": "C198",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6191,7 +6655,7 @@
       ]
     },
     {
-      "id": "C191",
+      "id": "C199",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6212,7 +6676,7 @@
       ]
     },
     {
-      "id": "C192",
+      "id": "C200",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6233,7 +6697,7 @@
       ]
     },
     {
-      "id": "C193",
+      "id": "C201",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6254,7 +6718,7 @@
       ]
     },
     {
-      "id": "C194",
+      "id": "C202",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6275,7 +6739,7 @@
       ]
     },
     {
-      "id": "C195",
+      "id": "C203",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6296,7 +6760,7 @@
       ]
     },
     {
-      "id": "C196",
+      "id": "C204",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6317,28 +6781,7 @@
       ]
     },
     {
-      "id": "C197",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "뉴스핌"
-      ],
-      "articles": [
-        {
-          "title": "대전교육청, 지역 취업 직업계고 학생 70명 '희망인재' 선정",
-          "publisher": "뉴스핌",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T16:41+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TV0V4eUdlN0l3LWNmeGlPcFhJa3dCNC0xNGFySmZwWkRvbWMwV3F1WEhNS1d1NHNxRmF6WlUzcFRUN0NOZjhOeG1PdzBiTHVabThjRnViak05UC1n?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C198",
+      "id": "C205",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6359,7 +6802,7 @@
       ]
     },
     {
-      "id": "C199",
+      "id": "C206",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6380,7 +6823,7 @@
       ]
     },
     {
-      "id": "C200",
+      "id": "C207",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6401,7 +6844,7 @@
       ]
     },
     {
-      "id": "C201",
+      "id": "C208",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6422,28 +6865,7 @@
       ]
     },
     {
-      "id": "C202",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "timenews.co.kr"
-      ],
-      "articles": [
-        {
-          "title": "대전시교육청, 지방교육재정 평가 시지역 1위… 특별교부금 20억 확보",
-          "publisher": "timenews.co.kr",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T16:28+09:00",
-          "dateOnly": false,
-          "url": "https://www.timenews.co.kr/article/1795266",
-          "direct": true,
-          "summary": "﻿[대전타임뉴스=홍대인 기자] 대전시교육청(교육감 오석진)이 교육부의 2026년도 지방교육재정 분석 평가에서 시지역 1위를 차지해 최우수교육청으로 선정됐다. 이에 따른 재정 인센티브로 특별교부금 20억 원을 확보했다.지방교육재정 분석은 교육부가 지방교육재정의 건전성과 효율성을 높이기 ..."
-        }
-      ]
-    },
-    {
-      "id": "C203",
+      "id": "C209",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6464,7 +6886,7 @@
       ]
     },
     {
-      "id": "C204",
+      "id": "C210",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6485,7 +6907,7 @@
       ]
     },
     {
-      "id": "C205",
+      "id": "C211",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6506,7 +6928,28 @@
       ]
     },
     {
-      "id": "C206",
+      "id": "C212",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴데일리 충청세종"
+      ],
+      "articles": [
+        {
+          "title": "오석진 교육감 역점 ‘IB 교육’ 제동... 조성칠 의장, “성과 검증 안 돼 삭감 불가피”",
+          "publisher": "뉴데일리 충청세종",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:17+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9raWRzVnhDTUVROEk0Q1ZKUWdpVTVWZW5wZ0Vhd29aU3pBVGt5ZUZRWUQ3NnZoaXBsMFNINUhyc21zZFE1UlFwazRod3JsbUhMdUFLYU1KX2MyUWdQbDRVMkZlNUhqcHFmb3I4aksyQkVGSm4tMG9pZEV30gF_QVVfeXFMT1g5NXpPTkkyM0EzaFI5LW9MMTZONVA5RndfVjJCYlJIeFVwSEFscDBWcGxDb0R4N2JIUFV2RmUycUVSQ0gtODhoR0hNejNiQjdaeGo4VWVydW5kUk9qdl9RaUhVRThnQU15T2pobm1FN1FZR1JoUUxuX3l0d1ktUQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C213",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6527,7 +6970,49 @@
       ]
     },
     {
-      "id": "C207",
+      "id": "C214",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "CTN"
+      ],
+      "articles": [
+        {
+          "title": "조성칠 대전시의장, 행감 797건·예산 77억 삭감…‘성과’보다 책임 있는 후속 조치 관건",
+          "publisher": "CTN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:10+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tZnkwWEppVnRFLVBPN1M3UnFiUFNlZS1YT0lOUHhSbDU1d3dua3Q4cEQwekVveGtJT3I0TlF2MUtiVWpnUGhjY01xY3BaTkcy?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C215",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "더팩트"
+      ],
+      "articles": [
+        {
+          "title": "학교 과제에 'AI 활용' 명시…교육부, 윤리원칙 4년 만에 개정",
+          "publisher": "더팩트",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:09+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySEMxOTYwbTVzU2pYMVFBVXF5cXhPa3FpbGpGOV96Rmg0MlhDZHc5NFd6WUlqN2JQZUNCM2thTUc0OEZ2R3NhTzZDYXJkT3J5ZVozZ1lB0gFQQVVfeXFMT2VmSllibzJKU2x5OUVZM3R5VFpxNDdpeTRpRm15RXdXT3NNNTRiWkljMElPTEVSQ2M2RmtPOVN1ODNLYjlnbnhQR1F2bzNudk0?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C216",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6548,7 +7033,7 @@
       ]
     },
     {
-      "id": "C208",
+      "id": "C217",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6569,7 +7054,28 @@
       ]
     },
     {
-      "id": "C209",
+      "id": "C218",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴시스"
+      ],
+      "articles": [
+        {
+          "title": "경남 농특산물로 만든 '아침간편식 경진대회' 성료",
+          "publisher": "뉴시스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T16:03+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EXzRndndSdk9Dajc1bll2Yl9zOGJyeTAzNE13bUdnT0YtZUhPSVc3amV1WTM3QWJUVUFTU2ZMNUJHS0E1UjdGYWtqNUFteEFtaVlxSU94S21DSXdLa09PeDAxZ1I2a0o5T3IwQkN4M0lPTEk3X19BWdIBeEFVX3lxTE5EXzRndndSdk9Dajc1bll2Yl9zOGJyeTAzNE13bUdnT0YtZUhPSVc3amV1WTM3QWJUVUFTU2ZMNUJHS0E1UjdGYWtqNUFteEFtaVlxSU94S21DSXdLa09PeDAxZ1I2a0o5T3IwQkN4M0lPTEk3X19BWQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C219",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6590,7 +7096,7 @@
       ]
     },
     {
-      "id": "C210",
+      "id": "C220",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6611,7 +7117,7 @@
       ]
     },
     {
-      "id": "C211",
+      "id": "C221",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6632,7 +7138,7 @@
       ]
     },
     {
-      "id": "C212",
+      "id": "C222",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6653,7 +7159,7 @@
       ]
     },
     {
-      "id": "C213",
+      "id": "C223",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6674,7 +7180,7 @@
       ]
     },
     {
-      "id": "C214",
+      "id": "C224",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6695,7 +7201,7 @@
       ]
     },
     {
-      "id": "C215",
+      "id": "C225",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6716,7 +7222,7 @@
       ]
     },
     {
-      "id": "C216",
+      "id": "C226",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6737,7 +7243,7 @@
       ]
     },
     {
-      "id": "C217",
+      "id": "C227",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6758,7 +7264,49 @@
       ]
     },
     {
-      "id": "C218",
+      "id": "C228",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스워커"
+      ],
+      "articles": [
+        {
+          "title": "대전시의회, 제10대 첫 행정사무감사·2027년도 본예산 심사 성과 발표",
+          "publisher": "뉴스워커",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:51+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHJzR0JpT3MwY0VfM2VRZjBBUmpvVU1UMUhSaTVyRGhqcWx4dV8zV2xuUVNsUWpiQU1DMEVzN3Z5WXNqbVB6bG55MmZ1VG9OcDlNalpjX1Y3RlZJMG52amZqZzVYR2NFUlpsMVQ3TlLSAXRBVV95cUxPZWl2bWwyaUZoN0Fvci1zZTFTSkItMUY4Rk1xQUt6VEFZS3V3VFNGaklhdl9tem10SFJtbmRvRTdkYk5naXdPb3U1RENQMVplYTFpSW1qazhMLUNhdnM5ck1CTFJITVQ1WlNlSENUTTVxcUtabg?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C229",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "광주드림"
+      ],
+      "articles": [
+        {
+          "title": "전남광주 첫 본예산 22조 확정…진통 끝 의회 통과",
+          "publisher": "광주드림",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:50+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEOU1LOW82dnhmZHBMbmxhaXkzRGhlVW1OaF8wMENkRk1tM1E1R19JaGN3bGdJd1NSVXhBMmE4RHVFMm85eEpkT3p3ODJDQ0Z4TEVNVlhCYmVXaDkwRUwzcDlpN1M2c0k4b0E?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C230",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6779,7 +7327,7 @@
       ]
     },
     {
-      "id": "C219",
+      "id": "C231",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6800,7 +7348,7 @@
       ]
     },
     {
-      "id": "C220",
+      "id": "C232",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6821,7 +7369,7 @@
       ]
     },
     {
-      "id": "C221",
+      "id": "C233",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6842,7 +7390,7 @@
       ]
     },
     {
-      "id": "C222",
+      "id": "C234",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6863,7 +7411,7 @@
       ]
     },
     {
-      "id": "C223",
+      "id": "C235",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6884,7 +7432,7 @@
       ]
     },
     {
-      "id": "C224",
+      "id": "C236",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6905,7 +7453,7 @@
       ]
     },
     {
-      "id": "C225",
+      "id": "C237",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6926,7 +7474,7 @@
       ]
     },
     {
-      "id": "C226",
+      "id": "C238",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6947,7 +7495,7 @@
       ]
     },
     {
-      "id": "C227",
+      "id": "C239",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6968,7 +7516,28 @@
       ]
     },
     {
-      "id": "C228",
+      "id": "C240",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "울산MBC"
+      ],
+      "articles": [
+        {
+          "title": "울산교육청, 현금성 교육복지 패널티 '반대'",
+          "publisher": "울산MBC",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:28+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXNk1oOVBnVmR2RmhFSGNicWowZVhIZnJZaFRKZ0lwQ2FpSTZGeXhaRHNRYU1TVXRPR1pzLWgzdFM2MzFaVXhMYmM4SnFqZ3N2NnlJOA?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C241",
       "size": 1,
       "official": false,
       "publishers": [
@@ -6989,7 +7558,7 @@
       ]
     },
     {
-      "id": "C229",
+      "id": "C242",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7010,7 +7579,7 @@
       ]
     },
     {
-      "id": "C230",
+      "id": "C243",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7031,28 +7600,28 @@
       ]
     },
     {
-      "id": "C231",
+      "id": "C244",
       "size": 1,
       "official": false,
       "publishers": [
-        "로컬투데이"
+        "뉴시스"
       ],
       "articles": [
         {
-          "title": "대전서 배우고 지역 기업 취업…'대전희망인재' 70명 첫발",
-          "publisher": "로컬투데이",
+          "title": "대전시교육청, '대전희망인재' 선정식…70명에 증서전달",
+          "publisher": "뉴시스",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T15:23+09:00",
+          "published": "2026-12-16T15:22+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUUR3MDhzVWpERHM4bTRJWWxBalpwckMxWXVYRzJJUkNFR2xZd1hUaEh3ZzlmUlMwZ0o4YlRFbmpwMExwQWhHU1VXalJBLXcwdW8xTU5fbVozb1Ewc3UtUVJDX3o5b010UnR5YTIwUjM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNUlJveDE5aVdvRkxmTUxwWWFhV3JjT2ZHVjByTHpoNVVSUldVYXgtUG5Fem5ZN2haR3YyS2xWVmNiQ1cyVEs5Y1YxTlVkdWlrMDRaUUV0MlNNTm9laENEUEE2ZENlcWhZS2oxWHd4N0NWSk1uUDNSZdIBeEFVX3lxTFBNUlJveDE5aVdvRkxmTUxwWWFhV3JjT2ZHVjByTHpoNVVSUldVYXgtUG5Fem5ZN2haR3YyS2xWVmNiQ1cyVEs5Y1YxTlVkdWlrMDRaUUV0MlNNTm9laENEUEE2ZENlcWhZS2oxWHd4N0NWSk1uUDNSZQ?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C232",
+      "id": "C245",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7073,7 +7642,7 @@
       ]
     },
     {
-      "id": "C233",
+      "id": "C246",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7094,7 +7663,7 @@
       ]
     },
     {
-      "id": "C234",
+      "id": "C247",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7115,7 +7684,7 @@
       ]
     },
     {
-      "id": "C235",
+      "id": "C248",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7136,7 +7705,7 @@
       ]
     },
     {
-      "id": "C236",
+      "id": "C249",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7157,7 +7726,28 @@
       ]
     },
     {
-      "id": "C237",
+      "id": "C250",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "연합뉴스"
+      ],
+      "articles": [
+        {
+          "title": "대전시의장 \"포토페스티벌 사업 감사…업추비 사용 실태 점검\"",
+          "publisher": "연합뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T15:10+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1saVpqTHhMLUNVbzVUZ2F0THVNUFlqZWtTLTl6XzRxaGVDRmVLYktrem12TGd1eW9hV3FNLUlEQ0dobVdLdTZ0dUJEclF4d0ZQTjFUTUpnSFF5eWNpNUdyUNIBYEFVX3lxTE1saVpqTHhMLUNVbzVUZ2F0THVNUFlqZWtTLTl6XzRxaGVDRmVLYktrem12TGd1eW9hV3FNLUlEQ0dobVdLdTZ0dUJEclF4d0ZQTjFUTUpnSFF5eWNpNUdyUA?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C251",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7178,7 +7768,7 @@
       ]
     },
     {
-      "id": "C238",
+      "id": "C252",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7199,7 +7789,7 @@
       ]
     },
     {
-      "id": "C239",
+      "id": "C253",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7220,7 +7810,7 @@
       ]
     },
     {
-      "id": "C240",
+      "id": "C254",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7241,7 +7831,7 @@
       ]
     },
     {
-      "id": "C241",
+      "id": "C255",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7262,7 +7852,7 @@
       ]
     },
     {
-      "id": "C242",
+      "id": "C256",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7283,7 +7873,7 @@
       ]
     },
     {
-      "id": "C243",
+      "id": "C257",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7304,7 +7894,7 @@
       ]
     },
     {
-      "id": "C244",
+      "id": "C258",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7325,7 +7915,28 @@
       ]
     },
     {
-      "id": "C245",
+      "id": "C259",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "타임뉴스"
+      ],
+      "articles": [
+        {
+          "title": "조성칠 대전시의회 의장, 첫 행감·예산심사 성과 발표… 시민 신뢰 회복 강조",
+          "publisher": "타임뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:56+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBob1ZZMVhxRzRWcDRCRkZWNldKYnliak5uSXlTQ0dvbFM3SWZjYTRkSHp6dnVXY0Y1a2hGOHdzT3Jyc01CQXVjMzBfdEk3bEpVaE5vdw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C260",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7346,7 +7957,7 @@
       ]
     },
     {
-      "id": "C246",
+      "id": "C261",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7367,7 +7978,7 @@
       ]
     },
     {
-      "id": "C247",
+      "id": "C262",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7388,7 +7999,28 @@
       ]
     },
     {
-      "id": "C248",
+      "id": "C263",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "디트NEWS24"
+      ],
+      "articles": [
+        {
+          "title": "조성칠 \"업추비 유용 의혹 송구\"..후속 조치 검토",
+          "publisher": "디트NEWS24",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:52+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HLU5BN201M21vMmc5VHVyVEJDa3FLSDlLS1hsQXlkOE1RMEhDQW5fcERWSjRtTklZalNKaGdWTk5sMzB0bDNGYTd3aDdJekdLWGFBeWNJZ2E4bDJLd2s5dktTM0JmcUZ5SFE?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C264",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7409,7 +8041,7 @@
       ]
     },
     {
-      "id": "C249",
+      "id": "C265",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7430,7 +8062,7 @@
       ]
     },
     {
-      "id": "C250",
+      "id": "C266",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7451,7 +8083,7 @@
       ]
     },
     {
-      "id": "C251",
+      "id": "C267",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7472,7 +8104,28 @@
       ]
     },
     {
-      "id": "C252",
+      "id": "C268",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "재경일보"
+      ],
+      "articles": [
+        {
+          "title": "성취도 평가·해외진로탐험대 예산 모두 세종시의회서 삭감",
+          "publisher": "재경일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:33+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zWWtXeTBWWkVEcDlNbk5CRUNlamFZWVQyNUJUSC03SUx3Mmp0MjcxUzB0ZU1VS1hPNktqNXB1Q0NRdld6YnN4c0MyVQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C269",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7493,7 +8146,7 @@
       ]
     },
     {
-      "id": "C253",
+      "id": "C270",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7514,7 +8167,7 @@
       ]
     },
     {
-      "id": "C254",
+      "id": "C271",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7535,7 +8188,7 @@
       ]
     },
     {
-      "id": "C255",
+      "id": "C272",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7556,7 +8209,7 @@
       ]
     },
     {
-      "id": "C256",
+      "id": "C273",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7577,7 +8230,7 @@
       ]
     },
     {
-      "id": "C257",
+      "id": "C274",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7598,7 +8251,28 @@
       ]
     },
     {
-      "id": "C258",
+      "id": "C275",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "천안아산신문"
+      ],
+      "articles": [
+        {
+          "title": "충남도의회 정례회 폐회…도 72억·교육청 165억 삭감, 불무중 모듈러 교실 예산 반영",
+          "publisher": "천안아산신문",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:20+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MkdUNmZhTVFVVFRxa0NFMHlDTlpXM1Z6VVZFdDh3SnVPOXJQcjU2UG9ZWWhuNmlQMkRMZnQ1dmZ6dnk0UjR3ZlBlS1lVMnNvQUxacEZXUzBKV1pqS0VNMzhHYkg?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C276",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7619,7 +8293,91 @@
       ]
     },
     {
-      "id": "C259",
+      "id": "C277",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "SNS 타임즈"
+      ],
+      "articles": [
+        {
+          "title": "대전시의회, 업무추진비 논란 공식 사과… 징계 여부 검토",
+          "publisher": "SNS 타임즈",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:16+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTV5T2NPbnZfX1BmYmRmM19LX0tzOUUtM2ZIWFNZeTZJQjlzcmFFazVGVXFzMGdkaW9MWklNRzFueTFPcFJxX1hpWkd6RkhFdEIyYUFqYzBRVjUyME14S1JYVE5ndVZqUFMtNVMwUFplV1Zyem5jS1NHdmRsTk5RTUprWFI1TGdVZjMtaTk0dEp6TmZqV1lRRWZpT1BCUQ?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C278",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "프레시안"
+      ],
+      "articles": [
+        {
+          "title": "부산시의회 견학 온 초등생에 \"교육감이 동원\"…국민의힘 의혹 제기",
+          "publisher": "프레시안",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:11+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmNmNNMjlkTkdXTTZMcHZGeTkzNmZsQXF1ZXk1dVh6OVJENV9hdGRkOFNpNFpqc052b0tqR3RqcFk1cnFvZTQ2dUI4aG5KWTJUd2pxQWpvcEZ4bGktSGhqdG13NXZnclhCdTg0?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C279",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "연합뉴스"
+      ],
+      "articles": [
+        {
+          "title": "전남광주시 출범 첫 22조원대 본예산안 확정…5.8% 늘어",
+          "publisher": "연합뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:02+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tamxSQ0JCM3o4N2JoM1JmYXc4NHYtcENqN3lDZVpVaXI2aENnS0xUN2JoN1BPbHNmSkRnRXFBZVN2Z2xncXFfcjQ1cUp3d0htQ1RxX2N4ZE1fZjDSAWBBVV95cUxOZEtUN0syY1JKS3pWX0NxVGhzeTBDRE1OOWJBWExfd2czQVMzeFVSOHZCN3h3R19adC1mMUlrMjQ0blhUSzdZMGRNOXhwalhEWFhYdDktYjV0dDQ2QzVhYUU?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C280",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "전남일보|진일보"
+      ],
+      "articles": [
+        {
+          "title": "전남광주시, 22조원 규모 첫 살림살이 확정",
+          "publisher": "전남일보|진일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T14:02+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94QWJWRHYtQXVIV3d5bi03UkNZdkl2aGxXcWdIcVdFUm81SFR4QUFuVDU2TGU3U3NCc3VITTJYYWNXSHRTRzN3Z0VhVVJjS09UOHF1TmJEekV5QUQwLXNsbmc0R3p3ZGp1aGxPN0VLcw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C281",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7640,7 +8398,7 @@
       ]
     },
     {
-      "id": "C260",
+      "id": "C282",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7661,7 +8419,7 @@
       ]
     },
     {
-      "id": "C261",
+      "id": "C283",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7682,7 +8440,7 @@
       ]
     },
     {
-      "id": "C262",
+      "id": "C284",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7703,7 +8461,7 @@
       ]
     },
     {
-      "id": "C263",
+      "id": "C285",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7724,28 +8482,7 @@
       ]
     },
     {
-      "id": "C264",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "에듀동아"
-      ],
-      "articles": [
-        {
-          "title": "광주교육대학교, ‘유보마중 & GROW+ 2.0’ 성과공유회 개최",
-          "publisher": "에듀동아",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T13:36+09:00",
-          "dateOnly": false,
-          "url": "https://edu.donga.com/news/articleView.html?idxno=114461",
-          "direct": true,
-          "summary": "광주교육대학교(총장 허승준)는 지난 14일 풍향문화관 하정웅아트홀에서 ‘2026 전남광주통합특별시교육청-광주교육대학교 연계 광주형 유보통합 미래교육 연수 유보마중 & GROW+ 2.0 성과공유회’를 개최했다. 광주교육대학교 교육연수원(원장 이광성)이 주최하고 영유아교육원(특임교수 박은영)이 주관한 이번 행사는 ‘배움에서 실천으로, 실천에서 성장으로! K-영 ..."
-        }
-      ]
-    },
-    {
-      "id": "C265",
+      "id": "C286",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7766,7 +8503,7 @@
       ]
     },
     {
-      "id": "C266",
+      "id": "C287",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7787,7 +8524,7 @@
       ]
     },
     {
-      "id": "C267",
+      "id": "C288",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7803,12 +8540,12 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sYTltUEczb21JZDhkbXhrMU1kd2UyNFRHMFhTLXVWWExFUXdFUDc5M3RXWmNFYzdJYUFPaXF4SV9kQkZKaFlfbVhjTVctc3A2Q0dBVlk1NTVXUQ?oc=5",
           "direct": false,
-          "summary": ""
+          "summary": "[파이낸셜뉴스] 전국 중·고등학생 대표들이 인공지능(AI) 시대의 학교생활기록부 평가 기준 마련부터 고교학점제 보완, 청소년 관련 법안 의견 수렴 의무화까지 총 26건의 교육정책을 정부에 공식 제안한다. 입시와 학사 제도, 디지털 환경 변화 속에서 교실 현장이 겪는 불편과 개선 과제를 정책 당사자인 학생들이 직접 발굴해 내놓은 것이다. 16일 교육부에 따르 ..."
         }
       ]
     },
     {
-      "id": "C268",
+      "id": "C289",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7829,7 +8566,7 @@
       ]
     },
     {
-      "id": "C269",
+      "id": "C290",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7850,7 +8587,7 @@
       ]
     },
     {
-      "id": "C270",
+      "id": "C291",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7871,7 +8608,49 @@
       ]
     },
     {
-      "id": "C271",
+      "id": "C292",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴스인뉴스"
+      ],
+      "articles": [
+        {
+          "title": "대전시의회, 제300회 정례회 폐회…2027년 본예산 77억 8천여만 원 삭감 의결",
+          "publisher": "뉴스인뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T13:08+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WU2djTHJNZFZUZVpKRXpNbjRFS3RBMFI4VUFUY1FGeFFsQzVIR3ZTX3Y1MkJnOU1QdUxHVDJfNXJ4VmdWYnJUR0lOOG5MUTF1UGhxaERSZG5sTXVtOFhVcU5peUxPMlhJdDN5cw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C293",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "동방일보"
+      ],
+      "articles": [
+        {
+          "title": "“수능 수학 7문항 교육과정 이탈…영어는 21%”",
+          "publisher": "동방일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T12:57+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnRlBnM3lUb1didXV0TWxWb3ZvVTRQQVI5TEdRT3JweFBoeGxJSmpUc254WWVwZy1oQmFlTjRNaWttRUZfbHN2YnRwM2VRZEh2VUxaSnFQaTNPNTBrZzJrWlJYVnJ3czAtWEtBVzVTc19MLXM?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C294",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7892,7 +8671,7 @@
       ]
     },
     {
-      "id": "C272",
+      "id": "C295",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7913,7 +8692,7 @@
       ]
     },
     {
-      "id": "C273",
+      "id": "C296",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7934,7 +8713,7 @@
       ]
     },
     {
-      "id": "C274",
+      "id": "C297",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7955,7 +8734,7 @@
       ]
     },
     {
-      "id": "C275",
+      "id": "C298",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7976,7 +8755,7 @@
       ]
     },
     {
-      "id": "C276",
+      "id": "C299",
       "size": 1,
       "official": false,
       "publishers": [
@@ -7997,7 +8776,7 @@
       ]
     },
     {
-      "id": "C277",
+      "id": "C300",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8018,7 +8797,7 @@
       ]
     },
     {
-      "id": "C278",
+      "id": "C301",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8039,7 +8818,7 @@
       ]
     },
     {
-      "id": "C279",
+      "id": "C302",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8060,7 +8839,7 @@
       ]
     },
     {
-      "id": "C280",
+      "id": "C303",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8081,7 +8860,7 @@
       ]
     },
     {
-      "id": "C281",
+      "id": "C304",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8102,7 +8881,7 @@
       ]
     },
     {
-      "id": "C282",
+      "id": "C305",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8123,7 +8902,28 @@
       ]
     },
     {
-      "id": "C283",
+      "id": "C306",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "아이뉴스24 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "부산교육청, 내년 AI 선도학교 90곳·중점학교 69곳 운영",
+          "publisher": "아이뉴스24 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T11:47+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/news/other/%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EC%B2%AD-%EB%82%B4%EB%85%84-ai-%EC%84%A0%EB%8F%84%ED%95%99%EA%B5%90-90%EA%B3%B3-%EC%A4%91%EC%A0%90%ED%95%99%EA%B5%90-69%EA%B3%B3-%EC%9A%B4%EC%98%81/ar-AA2jDNI0",
+          "direct": false,
+          "summary": "부산시교육청이 내년부터 인공지능(AI) 교육을 학교 교육과정 전반으로 확대한다. AI 교육 선도학교 90곳과 AI 중점학교 69곳을 운영하고, 교사 동아리 250팀과 디지털튜터 150명을 지원해 학생들의 AI 활용 역량을 체계적으로 키운 ..."
+        }
+      ]
+    },
+    {
+      "id": "C307",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8144,7 +8944,7 @@
       ]
     },
     {
-      "id": "C284",
+      "id": "C308",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8165,7 +8965,7 @@
       ]
     },
     {
-      "id": "C285",
+      "id": "C309",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8186,7 +8986,7 @@
       ]
     },
     {
-      "id": "C286",
+      "id": "C310",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8207,7 +9007,7 @@
       ]
     },
     {
-      "id": "C287",
+      "id": "C311",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8228,7 +9028,7 @@
       ]
     },
     {
-      "id": "C288",
+      "id": "C312",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8249,7 +9049,7 @@
       ]
     },
     {
-      "id": "C289",
+      "id": "C313",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8270,7 +9070,7 @@
       ]
     },
     {
-      "id": "C290",
+      "id": "C314",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8291,7 +9091,7 @@
       ]
     },
     {
-      "id": "C291",
+      "id": "C315",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8312,7 +9112,7 @@
       ]
     },
     {
-      "id": "C292",
+      "id": "C316",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8333,7 +9133,7 @@
       ]
     },
     {
-      "id": "C293",
+      "id": "C317",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8354,7 +9154,7 @@
       ]
     },
     {
-      "id": "C294",
+      "id": "C318",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8375,7 +9175,7 @@
       ]
     },
     {
-      "id": "C295",
+      "id": "C319",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8396,7 +9196,7 @@
       ]
     },
     {
-      "id": "C296",
+      "id": "C320",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8417,7 +9217,7 @@
       ]
     },
     {
-      "id": "C297",
+      "id": "C321",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8438,7 +9238,7 @@
       ]
     },
     {
-      "id": "C298",
+      "id": "C322",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8459,7 +9259,7 @@
       ]
     },
     {
-      "id": "C299",
+      "id": "C323",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8480,7 +9280,7 @@
       ]
     },
     {
-      "id": "C300",
+      "id": "C324",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8501,7 +9301,7 @@
       ]
     },
     {
-      "id": "C301",
+      "id": "C325",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8522,7 +9322,7 @@
       ]
     },
     {
-      "id": "C302",
+      "id": "C326",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8543,7 +9343,28 @@
       ]
     },
     {
-      "id": "C303",
+      "id": "C327",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "국제뉴스"
+      ],
+      "articles": [
+        {
+          "title": "대전시교육청, 재정운용 성과 인정…특별교부금 20억 원 확보",
+          "publisher": "국제뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T10:42+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYTUhMUjJic094WWxHT2VEdHBGMUFOOUNQMHVfR1dZT1FBem1CSXFySTBOM3FBWHFrbFRral9tR1FGOVZNRWluNXJSZlptZGg4TFFqRlZKQmc3SXVSa0Fwb2hpSlpMNEZCejFRcUR3?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C328",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8564,7 +9385,7 @@
       ]
     },
     {
-      "id": "C304",
+      "id": "C329",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8585,28 +9406,7 @@
       ]
     },
     {
-      "id": "C305",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "에듀동아"
-      ],
-      "articles": [
-        {
-          "title": "2028학년도 대입 개편 대비… 재수생 맞춤 학습전략 설명회 19일 개최",
-          "publisher": "에듀동아",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T10:26+09:00",
-          "dateOnly": false,
-          "url": "https://edu.donga.com/news/articleView.html?idxno=114445",
-          "direct": true,
-          "summary": "2028학년도 입시제도 변화로 대입을 준비하는 수험생들에게 달라진 수능 체제에 대한 정확한 이해와 체계적인 학습 계획 수립이 중요해지고 있다. 이에 이투스 목동학원은 오는 12월 19일(토) 오전 11시 학원에서 ‘2028 재수정규 시즌ZERO 설명회’를 개최한다고 밝혔다. 이번 설명회에서는 2028학년도 대입 개편에 따른 수능의 주요 변화를 짚어보고, 기 ..."
-        }
-      ]
-    },
-    {
-      "id": "C306",
+      "id": "C330",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8627,7 +9427,7 @@
       ]
     },
     {
-      "id": "C307",
+      "id": "C331",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8648,7 +9448,7 @@
       ]
     },
     {
-      "id": "C308",
+      "id": "C332",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8669,7 +9469,7 @@
       ]
     },
     {
-      "id": "C309",
+      "id": "C333",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8690,7 +9490,7 @@
       ]
     },
     {
-      "id": "C310",
+      "id": "C334",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8711,7 +9511,7 @@
       ]
     },
     {
-      "id": "C311",
+      "id": "C335",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8732,7 +9532,7 @@
       ]
     },
     {
-      "id": "C312",
+      "id": "C336",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8753,7 +9553,7 @@
       ]
     },
     {
-      "id": "C313",
+      "id": "C337",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8769,12 +9569,12 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45WkI5VHpmdFRUdDhaQlNXVmdDWU94YjMxZmVLX2xrUUEyeUVhRXFabWtsNW1mbFNUaDRQYnFSYTNjckRmU0Qzb3VmM1EzdTdZQlZvdnh4NU5Xb2paeTBWTjdBMnpMWFBlU0HSAW9BVV95cUxPMmZadU9JckJEYjBvSF8xRHVVSjNUYUJSaFBxRGVHcFAyeGZUalZDWm8yUkdnSlg4Vk1GVUJkS0NrdjYxamY5V0pEUDZhOTQxX1VYZXR1OHZ3d0FQeno4UlI4OXZRVlNIeFFlODlCYWM?oc=5",
           "direct": false,
-          "summary": ""
+          "summary": "2028년부터 10년간 적용될 국가교육위원회(국교위)의 '국가교육발전계획'(교육계획) 시안이 오는 18일 사실상 확정될 것으로 예상된다. 가장 쟁점이 되는 대입제도 개편안은 사회적 합의가 더 필요하다고 판단해 이번 시안에는 담지 않고 내년 초까지 협의를 이어나갈 전망이다. 16일 교육계에 따르면 국교위는 오는 18일 비공개 임시회의를 열고 교육계획 시안에 ..."
         }
       ]
     },
     {
-      "id": "C314",
+      "id": "C338",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8795,7 +9595,7 @@
       ]
     },
     {
-      "id": "C315",
+      "id": "C339",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8816,7 +9616,7 @@
       ]
     },
     {
-      "id": "C316",
+      "id": "C340",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8837,7 +9637,28 @@
       ]
     },
     {
-      "id": "C317",
+      "id": "C341",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "이투데이 on MSN"
+      ],
+      "articles": [
+        {
+          "title": "외국인 연말 위험자산 축소 움직임⋯\"1340원 안착 시도\" [환율전망]",
+          "publisher": "이투데이 on MSN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:51+09:00",
+          "dateOnly": false,
+          "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EC%99%B8%EA%B5%AD%EC%9D%B8-%EC%97%B0%EB%A7%90-%EC%9C%84%ED%97%98%EC%9E%90%EC%82%B0-%EC%B6%95%EC%86%8C-%EC%9B%80%EC%A7%81%EC%9E%84-1340%EC%9B%90-%EC%95%88%EC%B0%A9-%EC%8B%9C%EB%8F%84-%ED%99%98%EC%9C%A8%EC%A0%84%EB%A7%9D/ar-AA2jDy2r",
+          "direct": false,
+          "summary": "16일 원·달러환율 장중 범위 1335~1350원 전망 원·달러환율이 외국인 순매도와 역송금에 1340원 안착을 시도할 것이라는 전망이 나왔다. 민경원 우리은행 선임연구원은 16일 원·달러환율에 대해 \"위험선호 심리 위축과 연말을 앞둔 외국인 원화 위험자산 포지션 축소, 역외 역송금 유입에 환율 상승이 예상된다\"고 전망했다. 장중 환율 예상 범위는 1335 ..."
+        }
+      ]
+    },
+    {
+      "id": "C342",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8851,14 +9672,14 @@
           "kind": "news",
           "published": "2026-12-16T09:50+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GNGRibjJMREtwTTN1Q0xfWWVhT0xlcnVjbGxxaFUyZFd2RGFkeGFSakdibUE3ZlZRblM5dll6aTRTYzMxaS1IUE5TZjZLd3FtSTg5c1ZfUWtoU0p2UXVpcdIBYEFVX3lxTE9GNGRibjJMREtwTTN1Q0xfWWVhT0xlcnVjbGxxaFUyZFd2RGFkeGFSakdibUE3ZlZRblM5dll6aTRTYzMxaS1IUE5TZjZLd3FtSTg5c1ZfUWtoU0p2UXVpcQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ReDJrOUt0eWJ4UGE0RWp5YlVjeUNzTTJzTk5aTmJWU2FseTZ6dmc5T2RoWktQQ1U1b3FLajJHV1Q3eGxyYnNYdl9pYlhEWkIyOVZTNHJ6Yzd3UUXSAWBBVV95cUxPRjRkYm4yTERLcE0zdUNMX1llYU9MZXJ1Y2xscWhVMmRXdkRhZHhhUmpHYm1BN2ZWUW5TOXZZemk0U2MzMWktSFBOU2Y2S3dxbUk4OXNWX1FraFNKdlF1aXE?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C318",
+      "id": "C343",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8879,7 +9700,7 @@
       ]
     },
     {
-      "id": "C319",
+      "id": "C344",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8900,7 +9721,7 @@
       ]
     },
     {
-      "id": "C320",
+      "id": "C345",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8921,7 +9742,7 @@
       ]
     },
     {
-      "id": "C321",
+      "id": "C346",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8942,7 +9763,28 @@
       ]
     },
     {
-      "id": "C322",
+      "id": "C347",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "뉴시스"
+      ],
+      "articles": [
+        {
+          "title": "대전시교육청, 지방교육재정 평가 최우수…인센티브 20억",
+          "publisher": "뉴시스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:38+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnUDFBWE5ONW13QVhZLV9OOV83RjBPR3BhajFMQTRXQ0YwclJCMFF4U0RoYV9tOGlfUVJmbGw1YlFnczZaemtkajA1enZqZ0xDdDItdkZoSGJvUktMelBsR9IBeEFVX3lxTFAxLThuVXc1MzJzWGlqR0tJZkxTZE9iMGk5dDF2MWlHcmVpQWlNalNZZldGeVBWcWJ0TDdXWDZ4YTgyQUpzMTJ3VmFzUU1mYmdjb3duT0RRWVRqQ3o4YXhfM1I4RFZvck5jZXlNM2tkZnIzbmZCZjBGRg?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C348",
       "size": 1,
       "official": false,
       "publishers": [
@@ -8963,49 +9805,28 @@
       ]
     },
     {
-      "id": "C323",
+      "id": "C349",
       "size": 1,
       "official": false,
       "publishers": [
-        "유스연합"
+        "뉴스세상"
       ],
       "articles": [
         {
-          "title": "대한민국교육감협의회, 지방교육재정교부금 개정에 교육청 참여 보장 촉구",
-          "publisher": "유스연합",
+          "title": "대전시교육청, 교육재정 7년 연속 최우수…3년간 65억 확보",
+          "publisher": "뉴스세상",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T09:33+09:00",
+          "published": "2026-12-16T09:35+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xYVFjYk5tMjZidHBmZ0w1R0Y4QmxWeUV5TkVGdmd0bjd0bFZpMGRiaTBjN1FKdllRNmNRWHI0N0FGczlQajRrc2RQVnZ4S2xXbHVj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TUQ2MS1BQ0hiQjZOUUFUb2k3QjNCLWpSRnlGb2ZZNFFFbWJBNWFtQVc3QzFpTDc3UklUcjFQdGloSUh4a2haMmpTc01WSGFFSWdUVHFOakltczExU1k1SnlpRW5DMGJCS1ozNtIBb0FVX3lxTE9YdFVHWV9BZU9XYmtPeUQ3R3JkR2VpWF9HWHBmN1hQNVplTnhWRFFrdXFiRjREendmUDJyeFZiaXVUSVBYYUNqa2d2b0ljZ2lzcDJUUjBqMjZjRnd0TlF3M0hqU3V0OE5PeFdwYmV6QQ?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C324",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "타임뉴스"
-      ],
-      "articles": [
-        {
-          "title": "이나영 대전시의회 의원, 유보통합 3법 처리·재정지원 법제화 촉구",
-          "publisher": "타임뉴스",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T09:30+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bzd4VGozMlh0c1dleWxMMS1BUGVBSDFFMm9kbHJ0MHJydDV4SHpVNVNFNHlGSldtY1RoSTVXX2hqS1pLYTdhZmJNdzlMMDRXRm9yXw?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C325",
+      "id": "C350",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9026,7 +9847,7 @@
       ]
     },
     {
-      "id": "C326",
+      "id": "C351",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9047,28 +9868,7 @@
       ]
     },
     {
-      "id": "C327",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "타임뉴스"
-      ],
-      "articles": [
-        {
-          "title": "대전시의회, 내년도 예산안 등 88건 처리… 정례회 폐회",
-          "publisher": "타임뉴스",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T09:19+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTDQwbElKS1lpbjVlb01HcDFaTnBqSTVCRFZDTlllZ3B1M0JnMVA1ZFYwaXBkdDFxV2s5T1dfMWZCS3M0bXN2YzJ2MnFuUTZZNFQyeA?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C328",
+      "id": "C352",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9089,7 +9889,7 @@
       ]
     },
     {
-      "id": "C329",
+      "id": "C353",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9110,7 +9910,28 @@
       ]
     },
     {
-      "id": "C330",
+      "id": "C354",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "한국시사경제"
+      ],
+      "articles": [
+        {
+          "title": "행정안전부 장관, 서울 서대문구 주택 화재 관련 긴급 지시",
+          "publisher": "한국시사경제",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T09:10+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vaUhENmd3R0ZaS0tTMUU3UEZpR1dNTWh5T21VR2FRY2o4VkZPeGdsanVqcEt4SFRJTmpoUWRsMk9xVjB2ekZpS0ZOQXluYnNYSW53QWlTZ3VpcllBeVFnSXdRTGtsRXhvaGc?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C355",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9131,49 +9952,7 @@
       ]
     },
     {
-      "id": "C331",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "대전일보 on MSN"
-      ],
-      "articles": [
-        {
-          "title": "대전교육청, 지방교육재정 운용 성과평가 최우수 교육청",
-          "publisher": "대전일보 on MSN",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T09:07+09:00",
-          "dateOnly": false,
-          "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EB%8C%80%EC%A0%84%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%A7%80%EB%B0%A9%EA%B5%90%EC%9C%A1%EC%9E%AC%EC%A0%95-%EC%9A%B4%EC%9A%A9-%EC%84%B1%EA%B3%BC%ED%8F%89%EA%B0%80-%EC%B5%9C%EC%9A%B0%EC%88%98-%EA%B5%90%EC%9C%A1%EC%B2%AD/ar-AA2jEU9a",
-          "direct": false,
-          "summary": "대전시교육청은 2026년도 지방교육재정 분석 평가 결과 최우수교육청으로 선정됐다고 16일 밝혔다.해당 평가는 교육부가 지방교육재정의 건전성과 효율성을 높이기 위해 매년 실시해 재정 운용 성과를 종합적으로 분석하고, 우수교육청을 선정하여 재정 인센티브를 부여하고 있다.이번 평가에서 시교육청은 예산의 편성, 집행, 결산, 재정개선 노력 등 25개 정량·정성 지 ..."
-        }
-      ]
-    },
-    {
-      "id": "C332",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "포인트데일리"
-      ],
-      "articles": [
-        {
-          "title": "경기도교육청, ‘사람 중심 AI 교육’ 대전환... 미래교육 새판 짠다",
-          "publisher": "포인트데일리",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T09:00+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CNjRTSkl4dUpPMDhJZ0l6SWliUU8xclhlbnZTSjBMMXpmb1BWTGJhM1o5Wk1xdmdueU1BWFBPVk9RYlhadnEzMTY3S3kxN2doUkFMWVVYZERvbk1VdmsyMS03NFg3ZDg2VDFIYUlVdlDSAXRBVV95cUxOa3YybHNSWFg3dUVaT1RiYWNoa3NxSGxFdGNIN3liMThtQXdZLXNraWdkY3BxQ2pqbkFpYlFEbk93SDVvS3ozUERUb05jdFlTR3d4ZXRwODh1OXFkZkYtSGZvT0R3LXlua3oxdHM3RDk4QlZ6Ng?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C333",
+      "id": "C356",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9194,7 +9973,7 @@
       ]
     },
     {
-      "id": "C334",
+      "id": "C357",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9215,7 +9994,7 @@
       ]
     },
     {
-      "id": "C335",
+      "id": "C358",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9236,7 +10015,7 @@
       ]
     },
     {
-      "id": "C336",
+      "id": "C359",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9257,7 +10036,7 @@
       ]
     },
     {
-      "id": "C337",
+      "id": "C360",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9278,7 +10057,7 @@
       ]
     },
     {
-      "id": "C338",
+      "id": "C361",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9299,7 +10078,70 @@
       ]
     },
     {
-      "id": "C339",
+      "id": "C362",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "CTN"
+      ],
+      "articles": [
+        {
+          "title": "예산교육지원청, 예산경찰서 합동 악성민원 비상대응 모의훈련 진행",
+          "publisher": "CTN",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T08:35+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9faHJzb3M3Qy1oQ3pqc2J1OGZFcmxPTkZZVG01UU5oOTR1WEt1ZTV2S2xNWjcxdFFnbkJBSmFKUWRhTGtia0V1RkFpNUNSSm8x?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C363",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "데일리대구경북뉴스"
+      ],
+      "articles": [
+        {
+          "title": "경북교육청, 2026년 계약업무 유공자 교육감 표창 수여",
+          "publisher": "데일리대구경북뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T08:34+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cW55bXRhVTk3T01mZ004WW9KWTJBVThldDY2M0ZnMlZzTkx0QXVGallVN2MtZXpPdHV2czhGZ0t4cGU0ZmtlTnBVOTVMUTNFRkl6Y2t3MW8xLUpiUHZHcTdybDFydw?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C364",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "중도일보"
+      ],
+      "articles": [
+        {
+          "title": "오석진 교육감 주요 사업 줄줄이 '칼질'…IB·예술교육 예산도 반토막",
+          "publisher": "중도일보",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T08:33+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLNUtHQXRCc3JRY3FVNnpLbVVDMjFKRzNUcVU4Q29LMnFRZkY4T3VDRjl2Q2VZVU5SNGpUYlliMkRaNU51UlluQnk3ZE5VLVFhWHVQak45WkJkUFZfcFM4d05lY3U?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C365",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9320,7 +10162,7 @@
       ]
     },
     {
-      "id": "C340",
+      "id": "C366",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9341,7 +10183,7 @@
       ]
     },
     {
-      "id": "C341",
+      "id": "C367",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9362,7 +10204,7 @@
       ]
     },
     {
-      "id": "C342",
+      "id": "C368",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9383,7 +10225,7 @@
       ]
     },
     {
-      "id": "C343",
+      "id": "C369",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9404,7 +10246,7 @@
       ]
     },
     {
-      "id": "C344",
+      "id": "C370",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9425,7 +10267,7 @@
       ]
     },
     {
-      "id": "C345",
+      "id": "C371",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9446,7 +10288,28 @@
       ]
     },
     {
-      "id": "C346",
+      "id": "C372",
+      "size": 1,
+      "official": false,
+      "publishers": [
+        "부산경남대표방송 KNN 뉴스"
+      ],
+      "articles": [
+        {
+          "title": "KNN 모닝와이드",
+          "publisher": "부산경남대표방송 KNN 뉴스",
+          "org": "",
+          "kind": "news",
+          "published": "2026-12-16T08:03+09:00",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyRkozV2NlRnBYM1VlZFBOZWExZjIyU3FmbXpqQUNjeWsyVGNELUQ2ZWNjcEpFYi1OZUZsaWRkWHBfZmtibXBOMTFCY2txUVU?oc=5",
+          "direct": false,
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "id": "C373",
       "size": 1,
       "official": false,
       "publishers": [
@@ -9467,49 +10330,28 @@
       ]
     },
     {
-      "id": "C347",
+      "id": "C374",
       "size": 1,
       "official": false,
       "publishers": [
-        "매일경제"
+        "베이비뉴스"
       ],
       "articles": [
         {
-          "title": "“수능 다시 절대평가로”…AI 커닝사태에 서술·논술평가도 도입추진",
-          "publisher": "매일경제",
+          "title": "충남도의회, 학교복합시설 운영비 국비 지원 촉구…\"교육재정 부담\"",
+          "publisher": "베이비뉴스",
           "org": "",
           "kind": "news",
-          "published": "2026-12-16T07:47+09:00",
+          "published": "2026-12-16T07:49+09:00",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zZGxQeW1KOVdfOXBZaWo0MWN3aVNyQjVvS3AtU3RkTUpHVUkyajduN3RVemhXbGlfenlvQl9GN1JtenV2OW5NcFo5RXFtUnBBaHR1NQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBT0taemM2RUR3WDNvLWZxVFptY1NSUUpBUlVaWVdvcmptaXVfakdKdC12clJLaG41aHNzZTBZcTFkMEtVZC1lTW1VU3BCRVptRE5BOVd5eG83Wk1zU3FWTzRPd3NIOUJJeml0cA?oc=5",
           "direct": false,
           "summary": ""
         }
       ]
     },
     {
-      "id": "C348",
-      "size": 1,
-      "official": false,
-      "publishers": [
-        "전남매거진"
-      ],
-      "articles": [
-        {
-          "title": "[양지승 칼럼] 아이들에게 쓰는 돈은 선심이고, 학교를 없애는 돈은 투자인가?",
-          "publisher": "전남매거진",
-          "org": "",
-          "kind": "news",
-          "published": "2026-12-16T07:46+09:00",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YV2FWcUpUSWFiQUtSYTdNYWlhSThlSG13eGZxZmc4LVU1aTZpNlJwODhURnZkcnh0S3o4Q3h4d0x6aFJ5dHlmYVBHTjlyalJNZU4tbWZoeENaUERSMnkyaGwxONIBZkFVX3lxTE96Tk10c0R3blVBcTRJVHdqNEp2UkpNYl9uWDRRclhOclFuNlkzNWR6bm40WnYyRU90bmJJSlZVZUxJTVdsNXhVVGd4VlJiU1QtOUxoR3ZTWkItZV90MndVbmI5a1lvZw?oc=5",
-          "direct": false,
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "C349",
+      "id": "C375",
       "size": 1,
       "official": false,
       "publishers": [
