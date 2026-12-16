@@ -1,0 +1,102 @@
+{
+  "briefing": "ai_data",
+  "title": "AI·데이터 브리핑",
+  "date": "2026-12-17",
+  "dateLabel": "2026.12.17.(목)",
+  "window": {
+    "start": "2026-12-16T07:00+09:00",
+    "end": "2026-12-17T07:00+09:00",
+    "hours": 24
+  },
+  "generatedAt": "2026-12-17T07:10+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 2,
+    "prompt": 38371,
+    "completion": 10539,
+    "total": 48910
+  },
+  "stats": {
+    "raw": 1299,
+    "official": 11,
+    "inWindow": 1098,
+    "excludedByRule": 13,
+    "unique": 919,
+    "clusters": 533,
+    "failedQueries": 0,
+    "sources": {
+      "news": true,
+      "korea_kr": false,
+      "edu_news_alert": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C010",
+      "title": "‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표",
+      "publisher": "교육부",
+      "org": "교육부",
+      "kind": "official",
+      "published": "2026-12-16T12:00+09:00",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108103&lev=0&m=020402&s=moe",
+      "relatedCount": 8,
+      "headline": "교육부 교육분야 인공지능 윤리원칙 개정안 시안 공개",
+      "stars": 3
+    },
+    {
+      "clusterId": "C009",
+      "title": "제주교육, ‘공공데이터 품질’로 행정안전부 장관상 수상",
+      "publisher": "제주특별자치도교육청",
+      "org": "제주특별자치도교육청",
+      "kind": "official",
+      "published": "2026-12-16T12:00+09:00",
+      "url": "https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489927",
+      "relatedCount": 8,
+      "headline": "제주도교육청 공공데이터 품질진단 평가 행안부 장관상 수상",
+      "stars": 3
+    },
+    {
+      "clusterId": "C140",
+      "title": "경남교육청, 24시간 민원 챗봇으로 더 편리해진 민원 행정",
+      "publisher": "경상남도교육청",
+      "org": "경상남도교육청",
+      "kind": "official",
+      "published": "2026-12-16T12:00+09:00",
+      "url": "https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261216150953899",
+      "relatedCount": 1,
+      "headline": "경남교육청 카카오톡 기반 민원 챗봇 및 분석시스템 도입",
+      "stars": 3
+    },
+    {
+      "clusterId": "C064",
+      "title": "[미래교육정보과]경북교육청, 인공지능(AI)으로 일하는 방식을 바꾸고 교육행정의 역량을 높이다",
+      "publisher": "경상북도교육청",
+      "org": "경상북도교육청",
+      "kind": "official",
+      "published": "2026-12-16T12:00+09:00",
+      "url": "https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672879&bbsId=4744&mi=17643&searchCate=761",
+      "relatedCount": 2,
+      "headline": "경북교육청 일반직공무원 대상 실습 중심 AI 업무 연수 실시",
+      "stars": 2
+    },
+    {
+      "clusterId": "C019",
+      "title": "모든 학생이 AI를 배우는 학교, 부산교육청이 앞장선다",
+      "publisher": "부산광역시교육청",
+      "org": "부산광역시교육청",
+      "kind": "official",
+      "published": "2026-12-16T12:00+09:00",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186553&bbsId=2286&mi=30397",
+      "relatedCount": 6,
+      "headline": "부산교육청 내년 AI 정책학교 백오십구개교 운영 계획 발표",
+      "stars": 2
+    }
+  ],
+  "text": "📚 AI·데이터 브리핑\n2026.12.17.(목)\n\n📌 오늘 한 줄\n교육 분야 AI 윤리원칙 개정과 시도교육청의 데이터 품질 및 AI 행정 혁신 가속화\n\n🏷 키워드\n#AI윤리원칙 #공공데이터품질 #민원챗봇 #AI행정혁신 #AI보편교육\n\n📈 정책 흐름\n교육부의 교육분야 AI 윤리원칙 개정 추진과 시도교육청별 공공데이터 품질 제고 및 AI 기반 행정 서비스 도입 활성화 현상. 행정업무 효율화를 위한 일반직 공무원의 AI 활용 역량 강화와 민원 처리 자동화 시스템 구축의 구체화 흐름.\n\n⭐⭐⭐ ① 교육부 교육분야 인공지능 윤리원칙 개정안 시안 공개\n(교육부, 12.16.)\n기사 핵심\n• 교육부의 영유아부터 평생교육까지 적용되는 교육분야 인공지능 윤리원칙 개정안 시안 발표\n• 인간중심성, 교육의 공공선, 교육의 지속가능성을 3대 핵심 가치로 한 9개 기본원칙 제시\n• 시도교육청 의견 수렴을 거쳐 내년 1학기 전 최종안 확정 및 학교 현장 보급 예정\n📌 왜 중요한가\n• 교육 현장의 급격한 AI 도입에 따른 부작용 예방 및 안전한 활용 기준 제공\n• 과제나 교육자료 작성 시 AI 활용 범위 명시 등 구체적인 실천 지침의 기반 마련\n🔗 https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108103&lev=0&m=020402&s=moe\n\n⭐⭐⭐ ② 제주도교육청 공공데이터 품질진단 평가 행안부 장관상 수상\n(제주특별자치도교육청, 12.16.)\n기사 핵심\n• 제주도교육청의 전국 696개 기관 대상 공공데이터 품질진단 평가 우수기관 선정 및 행정안전부 장관상 수상\n• 데이터 관리 기준 준수와 데이터 값의 정확성 및 오류 개선 노력에 대한 종합적 인정\n• 학교 학사정보를 오픈 API 방식으로 개방하기 위한 국가중점데이터 개방사업 준비\n📌 왜 중요한가\n• 교육행정 데이터의 신뢰성과 정확성 확보를 통한 데이터 기반 의사결정 토대 마련\n• 공공데이터 개방 확대를 통한 교육 데이터의 민간 활용성 제고 및 행정 투명성 강화\n🔗 https://www.jje.go.kr/pro/board/view.jje?boardId=BBS_0000215&menuCd=DOM_000000203000000000&paging=ok&startPage=1&dataSid=1489927\n\n⭐⭐⭐ ③ 경남교육청 카카오톡 기반 민원 챗봇 및 분석시스템 도입\n(경상남도교육청, 12.16.)\n기사 핵심\n• 교육 수요자 편의 제고를 위한 카카오톡 기반의 24시간 민원 챗봇 서비스 도입\n• 자체 개발한 국민신문고 민원분석시스템 보급을 통한 민원 분석 업무 효율화\n• 전화 및 면담 1회 권장 시간 20분 이내 제한 등 민원 담당자 보호 조치 병행\n📌 왜 중요한가\n• 단순 반복 민원의 자동 처리를 통한 행정 비용 절감 및 상시 대응 체계 구축\n• 자체 데이터 분석 도구 활용을 통한 민원 동향의 선제적 파악 및 정책 반영\n🔗 https://www.gne.go.kr/pr/user/bbs/BD_selectBbs.do?q_bbsSn=1350&q_bbsDocNo=20261216150953899\n\n⭐⭐ ④ 경북교육청 일반직공무원 대상 실습 중심 AI 업무 연수 실시\n(경상북도교육청, 12.16.)\n기사 핵심\n• 도내 일반직공무원 240명 대상 생성형 AI 활용 업무역량 강화 권역별 연수 완료\n• 행정문서 및 민원 답변 작성에 필요한 프롬프트 설계와 노트북LM 기반 보고서 작성 실습 진행\n• 설문 자동 생성 및 결과 분석 등 반복적인 행정업무 자동화 도구 활용법 교육\n📌 왜 중요한가\n• 교육행정 공무원의 디지털 전환 적응력 제고 및 실질적인 업무 효율화 도모\n• 단순 행정업무 부담 경감을 통한 교육활동 지원 등 고부가가치 업무 집중 환경 조성\n🔗 https://www.gbe.kr/news/na/ntt/selectNttInfo.do?nttSn=1672879&bbsId=4744&mi=17643&searchCate=761\n\n⭐⭐ ⑤ 부산교육청 내년 AI 정책학교 백오십구개교 운영 계획 발표\n(부산광역시교육청, 12.16.)\n기사 핵심\n• 내년부터 AI 교육 선도학교 90교와 AI 중점학교 69교를 포함한 AI 정책학교 운영\n• AI 디지털 교사 동아리 250팀 육성 및 디지털튜터 150명의 학교 현장 지원\n• 모든 학생이 AI의 원리와 한계를 이해하고 책임 있게 활용하는 보편교육 체계 구축\n📌 왜 중요한가\n• 디지털 소양을 모든 교과의 기초 체력으로 육성하여 미래 인재 양성의 기반 마련\n• 교사 동아리와 튜터 지원을 통한 학교 현장의 AI 교육 실행력의 실질적 담보\n🔗 https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186553&bbsId=2286&mi=30397\n\n💡 인사이트\n• 교육부의 교육분야 AI 윤리원칙 개정 방향에 맞춘 도내 학교 현장의 생성형 AI 활용 가이드라인 선제적 정비 필요성\n• 타 시도교육청의 공공데이터 품질 우수 사례 벤치마킹을 통한 교육행정 데이터 표준화 및 오류 정비 체계 강화\n• 일반직 공무원 대상의 실무형 AI 활용 교육 확대 및 민원 분석 등 행정업무 자동화 모델 발굴을 통한 업무 효율성 제고\n"
+}
