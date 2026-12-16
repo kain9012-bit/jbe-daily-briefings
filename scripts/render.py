@@ -8,7 +8,7 @@ from __future__ import annotations
 from datetime import date, datetime
 from typing import Any
 
-from common import korean_date_label
+from common import clean_publisher, korean_date_label
 
 CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩"
 
@@ -70,7 +70,7 @@ def render_edu_policy(config: dict[str, Any], day: date, draft: dict[str, Any], 
         article = pick_article(cluster, preferred)
         stars = "⭐⭐⭐" if int(item["stars"]) >= 3 else "⭐⭐"
         lines.append(f"{stars} {CIRCLED[index]} {item['headline'].strip()}")
-        lines.append(f"({article['publisher']}, {short_date(article['published'])})")
+        lines.append(f"({clean_publisher(article['publisher'])}, {short_date(article['published'])})")
         lines.append("기사 핵심")
         lines += [f"• {c.strip()}" for c in item["core"]]
         lines.append("📌 왜 중요한가")

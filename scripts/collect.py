@@ -25,7 +25,7 @@ from typing import Any
 import requests
 from bs4 import BeautifulSoup
 
-from common import KST, clean_text, collection_window, data_path, load_config, now_kst, write_json
+from common import KST, clean_publisher, clean_text, collection_window, data_path, load_config, now_kst, write_json
 
 GOOGLE_RSS = "https://news.google.com/rss/search"
 BING_RSS = "https://www.bing.com/news/search"
@@ -64,10 +64,17 @@ def unwrap_bing(link: str) -> str:
 
 
 def fetch(session: requests.Session, url: str, params: dict[str, str] | None = None) -> str | None:
-    try:
-        response = session.get(url, params=params, timeout=TIMEOUT)
-    except requests.RequestException as exc:
-        print(f"  요청 실패: {exc}", file=sys.stderr)
+    # 한 번 끊겨도 한 번 더 시도한다(정책브리핑 접속 지연으로 그 출처가 통째로 빠진 일, 2026-12-17)
+    response = None
+    for attempt in (1, 2):
+        try:
+            response = session.get(url, params=params, timeout=TIMEOUT if attempt == 1 else (15, 30))
+            break
+        except requests.RequestException as exc:
+            print(f"  요청 실패({attempt}회): {exc}", file=sys.stderr)
+            if attempt == 1:
+                time.sleep(5)
+    if response is None:
         return None
     if response.status_code != 200:
         print(f"  응답 코드 {response.status_code}: {url}", file=sys.stderr)
@@ -80,7 +87,7 @@ def fetch(session: requests.Session, url: str, params: dict[str, str] | None = N
 def article(title: str, publisher: str, published: datetime | None, url: str, summary: str,
             kind: str, query: str, org: str = "", date_only: bool = False) -> dict[str, Any]:
     return {
-        "title": clean_text(title), "publisher": publisher, "published": published, "url": url,
+        "title": clean_text(title), "publisher": clean_publisher(publisher), "published": published, "url": url,
         "summary": summary, "kind": kind, "query": query, "org": org, "dateOnly": date_only,
     }
 

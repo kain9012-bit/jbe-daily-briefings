@@ -74,5 +74,17 @@ def clean_text(value: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def clean_publisher(name: str) -> str:
+    """언론사 이름 자리에 주소가 오면 도메인만 남긴다.
+
+    구글 뉴스 RSS가 언론사 이름 대신 'https://www.didimkorea.net/' 같은 주소를 줄 때가 있다.
+    그대로 두면 카톡 글의 '(언론사, 날짜)' 자리에 주소가 들어가고, 수집하지 않은 주소로
+    검증에 걸려 브리핑 전체가 발행되지 않았다(2026-12-17).
+    """
+    text = (name or "").strip()
+    match = re.match(r"^https?://(?:www\.)?([^/\s]+)", text)
+    return match.group(1) if match else text
+
+
 def korean_date_label(day: date) -> str:
     return f"{day.year}.{day.month:02d}.{day.day:02d}.({WEEKDAYS[day.weekday()]})"
