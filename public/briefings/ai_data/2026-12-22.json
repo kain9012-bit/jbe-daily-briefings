@@ -1,0 +1,102 @@
+{
+  "briefing": "ai_data",
+  "title": "AI·데이터 브리핑",
+  "date": "2026-12-22",
+  "dateLabel": "2026.12.22.(화)",
+  "window": {
+    "start": "2026-12-21T07:00+09:00",
+    "end": "2026-12-22T07:00+09:00",
+    "hours": 24
+  },
+  "generatedAt": "2026-12-22T07:11+09:00",
+  "model": "google/gemini-3.5-flash",
+  "usage": {
+    "requests": 2,
+    "prompt": 42147,
+    "completion": 12406,
+    "total": 54553
+  },
+  "stats": {
+    "raw": 1333,
+    "official": 23,
+    "inWindow": 1160,
+    "excludedByRule": 10,
+    "unique": 952,
+    "clusters": 583,
+    "failedQueries": 0,
+    "sources": {
+      "news": true,
+      "korea_kr": true,
+      "edu_news_alert": true
+    },
+    "shortlisted": 12,
+    "published": 5
+  },
+  "verify": {
+    "passed": true,
+    "notes": []
+  },
+  "items": [
+    {
+      "clusterId": "C019",
+      "title": "부산교육청,‘교육특화형 AI’시범교육청 선정",
+      "publisher": "부산광역시교육청",
+      "org": "부산광역시교육청",
+      "kind": "official",
+      "published": "2026-12-21T12:00+09:00",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186838&bbsId=2286&mi=30397",
+      "relatedCount": 6,
+      "headline": "부산교육청 교육특화형 AI 시범교육청 선정",
+      "stars": 3
+    },
+    {
+      "clusterId": "C009",
+      "title": "개인정보위, 각 부처 개인정보보호책임자(CPO)들과 공공부문 개인정보 유출 대응 강화",
+      "publisher": "개인정보보호위원회",
+      "org": "개인정보보호위원회",
+      "kind": "official",
+      "published": "2026-12-21T12:00+09:00",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794705",
+      "relatedCount": 9,
+      "headline": "공공부문 개인정보 유출 대응 및 긴급점검 강화",
+      "stars": 3
+    },
+    {
+      "clusterId": "C004",
+      "title": "강원특별자치도교육청, 인공지능(AI)·에듀테크 활용 강원형 가이드라인 배포",
+      "publisher": "강원특별자치도교육청",
+      "org": "강원특별자치도교육청",
+      "kind": "official",
+      "published": "2026-12-21T12:00+09:00",
+      "url": "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58833&key=bTI2MTEwMjkzMzg2NjA%3D",
+      "relatedCount": 11,
+      "headline": "강원교육청 AI 및 에듀테크 활용 가이드라인 배포",
+      "stars": 3
+    },
+    {
+      "clusterId": "C045",
+      "title": "충남교육청, 충남교육청노조 ‘인공지능 충실이’와 연계한 ‘2026년도 업무 자동화 추진단 성과 보고회’ 실시",
+      "publisher": "충청남도교육청",
+      "org": "충청남도교육청",
+      "kind": "official",
+      "published": "2026-12-21T12:00+09:00",
+      "url": "https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=831153",
+      "relatedCount": 3,
+      "headline": "충남교육청 인공지능 활용 업무 자동화 성과 공유",
+      "stars": 2
+    },
+    {
+      "clusterId": "C005",
+      "title": "경기도교육청, 인공지능(AI) 시대 학생 건강 중심의 학​교급식 방향 모색",
+      "publisher": "경기도교육청",
+      "org": "경기도교육청",
+      "kind": "official",
+      "published": "2026-12-21T12:00+09:00",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2386135&bbsId=1922&mi=10102",
+      "relatedCount": 10,
+      "headline": "경기도교육청 AI 기반 학생 건강 중심 학교급식 모색",
+      "stars": 2
+    }
+  ],
+  "text": "📚 AI·데이터 브리핑\n2026.12.22.(화)\n\n📌 오늘 한 줄\n교육특화형 AI 시범 도입과 공공부문 개인정보 보호 및 행정 자동화 추진 동향\n\n🏷 키워드\n#교육특화AI #개인정보보호 #AI가이드라인 #업무자동화 #미래형급식\n\n📈 정책 흐름\n교육부의 한국형 AI 교육 서비스 시범 운영과 시도교육청의 AI 활용 가이드라인 배포 등 교육 현장의 AI 도입 본격화. 이와 함께 공공부문의 개인정보 유출 예방을 위한 긴급 점검 강화 및 교육행정 업무 자동화, 맞춤형 학교급식 등 행정 서비스 전반의 AI 기술 적용 확대 흐름.\n\n⭐⭐⭐ ① 부산교육청 교육특화형 AI 시범교육청 선정\n(부산광역시교육청, 12.21.)\n기사 핵심\n• 교육부 추진 교육특화형 AI 시범교육청에 부산교육청이 선정되어 2028학년도 전국 도입 예정인 K 교육 AI 시범 운영 실시\n• 전국에서 유일하게 AI 튜터, 워크스페이스, 서논술형 평가 AI 등 3개 핵심 영역 모두를 시범 운영하며 교실 활용 모델 구축 예정\n📌 왜 중요한가\n• 국산 소버린 AI 기반의 교육 서비스 현장 검증을 통해 공교육 맞춤형 AI 학습 지원 체계의 안전성과 효과성 확인 가능\n🔗 https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?nttSn=1186838&bbsId=2286&mi=30397\n\n⭐⭐⭐ ② 공공부문 개인정보 유출 대응 및 긴급점검 강화\n(개인정보보호위원회, 12.21.)\n기사 핵심\n• 개인정보보호위원회가 50개 관계부처 CPO와 정책협의회를 개최하고 2026년 12월부터 내년 2월까지 부기관장 중심의 긴급대응체계 운영 요청\n• 올해 11월까지 공공부문 해킹 신고가 전년 대비 2배 이상 증가했으며 유출 사고의 61%가 홈페이지 게시 및 문서 오발송 등 업무과실에 의한 유출 다수\n📌 왜 중요한가\n• 교육행정 시스템의 보안 취약점을 선제적으로 점검하고 업무 담당자의 과실로 인한 개인정보 노출 방지 대책 마련 필요성 증대\n🔗 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794705\n\n⭐⭐⭐ ③ 강원교육청 AI 및 에듀테크 활용 가이드라인 배포\n(강원특별자치도교육청, 12.21.)\n기사 핵심\n• 학교와 가정에서 안전하게 생성형 AI를 활용할 수 있도록 교육적 성장, 인간의 최종 판단, 안전성 등 6대 실천 원칙 제시\n• 초중고 학교급별 실천 방안과 학생 스스로 점검할 수 있는 질문 및 가정 내 대화용 질문 수록\n📌 왜 중요한가\n• 생성형 AI 확산에 따른 표절, 저작권 침해, 개인정보 유출 등 부작용을 예방하고 학생의 주체적 판단 능력을 함양하는 기준 제공\n🔗 https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58833&key=bTI2MTEwMjkzMzg2NjA%3D\n\n⭐⭐ ④ 충남교육청 인공지능 활용 업무 자동화 성과 공유\n(충청남도교육청, 12.21.)\n기사 핵심\n• 충남교육청노동조합이 개발한 교육행정 특화 AI 서비스 인공지능 충실이를 통해 계약 공고문 작성, 여비 정산서 자동 생성 등 실무 기능 제공\n• 재무과 주관 업무 자동화 추진단 운영을 통해 저경력 공무원의 복잡한 행정 업무 부담 경감 도구 개발\n📌 왜 중요한가\n• 반복적이고 복잡한 교육행정 업무를 AI로 자동화하여 행정 효율성을 극대화하고 저경력 직원의 업무 적응을 지원하는 우수 사례\n🔗 https://news.cne.go.kr/news/view.do?bbs_id=S2N1&bbs_seq=831153\n\n⭐⭐ ⑤ 경기도교육청 AI 기반 학생 건강 중심 학교급식 모색\n(경기도교육청, 12.21.)\n기사 핵심\n• AI 기술 발전과 식생활 변화에 대응하여 단위학교 자율성 중심에서 학생 건강 중심으로 학교급식 정책 전환 추진\n• 자율선택급식 확대에 따른 영양 불균형과 채소 과일 섭취 부족 문제를 해결하기 위해 AI 기반 맞춤형 급식관리 및 식생활 교육 강화 제언\n📌 왜 중요한가\n• 학생 개인별 건강 데이터와 AI 기술을 융합하여 맞춤형 식단을 제공하고 지속 가능한 식생활 교육 기반을 구축하는 계기 마련\n🔗 https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?nttSn=2386135&bbsId=1922&mi=10102\n\n💡 인사이트\n• K 교육 AI 시범 운영 사례를 모니터링하여 전북형 AI 교수학습 플랫폼 및 서논술형 평가 지원 체계 구축에 벤치마킹 필요\n• 공공부문 개인정보 유출의 상당수가 업무과실에서 비롯됨에 따라 도교육청 및 산하기관의 문서 발송 및 홈페이지 게시물 상시 모니터링 체계 강화 필요\n• 교육행정 특화 AI 및 업무 자동화 도구 개발 사례를 참고하여 단순 반복 행정 업무를 경감할 수 있는 자체 AI 비서 서비스 도입 검토 필요\n"
+}
